@@ -1,4 +1,4 @@
-# Bot report (generated 2026-11-29 23:33 UTC)
+# Bot report (generated 2026-11-29 23:34 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 11-29 23:33 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
-| USD/JPY | 11-29 23:33 | 34 | 1 | 0 | 49 | 33 | -0.72 |  |
-| GBP/USD | 11-29 23:33 | 34 | 1 | 0 | 42 | 31 | -0.13 | yes |
-| EUR/USD | 11-29 23:33 | 34 | 1 | 0 | 44 | 41 | +0.39 | yes |
-| EUR/GBP | 11-29 23:33 | 34 | 0 | 0 | 43 | 26 | -0.78 |  |
+| Bitcoin 15m | 11-29 23:34 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
+| USD/JPY | 11-29 23:34 | 35 | 1 | 0 | 49 | 33 | -0.72 |  |
+| GBP/USD | 11-29 23:34 | 35 | 1 | 0 | 42 | 31 | -0.13 | yes |
+| EUR/USD | 11-29 23:34 | 35 | 1 | 0 | 44 | 41 | +0.39 | yes |
+| EUR/GBP | 11-29 23:34 | 35 | 0 | 0 | 43 | 26 | -0.78 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 11-29 23:31 price 59498.36 holding -0.4%
 - Bitcoin 15m 11-29 23:32 price 59719.01 holding -0.0%
 - Bitcoin 15m 11-29 23:33 price 59599.08 holding -0.2%
-- USD/JPY 11-29 23:31 price 159.563 no_trade re-entry cooldown
+- Bitcoin 15m 11-29 23:34 price 59610.05 holding -0.2%
 - USD/JPY 11-29 23:32 price 159.563 no_trade re-entry cooldown
 - USD/JPY 11-29 23:33 price 159.563 no_trade re-entry cooldown
-- GBP/USD 11-29 23:31 price 1.30949 holding -0.0%
+- USD/JPY 11-29 23:34 price 159.563 no_trade re-entry cooldown
 - GBP/USD 11-29 23:32 price 1.30949 holding -0.0%
 - GBP/USD 11-29 23:33 price 1.30949 holding -0.0%
-- EUR/USD 11-29 23:31 price 1.09331 holding SHORT 0.0%
+- GBP/USD 11-29 23:34 price 1.30949 holding -0.0%
 - EUR/USD 11-29 23:32 price 1.09331 holding SHORT 0.0%
 - EUR/USD 11-29 23:33 price 1.09331 holding SHORT 0.0%
-- EUR/GBP 11-29 23:31 price 0.83493 no_trade max 3 open positions reached
+- EUR/USD 11-29 23:34 price 1.09331 holding SHORT 0.0%
 - EUR/GBP 11-29 23:32 price 0.83493 no_trade max 3 open positions reached
 - EUR/GBP 11-29 23:33 price 0.83493 no_trade max 3 open positions reached
+- EUR/GBP 11-29 23:34 price 0.83493 no_trade max 3 open positions reached
