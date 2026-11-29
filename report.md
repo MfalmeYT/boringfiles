@@ -1,4 +1,4 @@
-# Bot report (generated 2026-11-29 23:01 UTC)
+# Bot report (generated 2026-11-29 23:02 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 11-29 23:01 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
-| USD/JPY | 11-29 23:01 | 2 | 1 | 0 | 48 | 33 | -0.68 | yes |
-| GBP/USD | 11-29 23:01 | 2 | 0 | 0 | 42 | 31 | -0.13 |  |
-| EUR/USD | 11-29 23:01 | 2 | 1 | 0 | 44 | 41 | +0.39 | yes |
-| EUR/GBP | 11-29 23:01 | 2 | 0 | 0 | 43 | 26 | -0.78 |  |
+| Bitcoin 15m | 11-29 23:02 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
+| USD/JPY | 11-29 23:02 | 3 | 1 | 0 | 48 | 33 | -0.68 | yes |
+| GBP/USD | 11-29 23:02 | 3 | 0 | 0 | 42 | 31 | -0.13 |  |
+| EUR/USD | 11-29 23:02 | 3 | 1 | 0 | 44 | 41 | +0.39 | yes |
+| EUR/GBP | 11-29 23:02 | 3 | 0 | 0 | 43 | 26 | -0.78 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 11-29 22:59 price 59288.17 holding -0.7%
 - Bitcoin 15m 11-29 23:00 price 59326.05 holding -0.7%
 - Bitcoin 15m 11-29 23:01 price 59331.23 holding -0.7%
-- USD/JPY 11-27 21:58 price 159.577 no_trade no new entries before weekend
+- Bitcoin 15m 11-29 23:02 price 59362.45 holding -0.6%
 - USD/JPY 11-29 23:00 price 159.476 short conf 4: Downtrend intact with crossover; but momentum nearing oversold territory
 - USD/JPY 11-29 23:01 price 159.476 holding SHORT -0.0%
-- GBP/USD 11-27 21:58 price 1.30946 no_trade no new entries before weekend
+- USD/JPY 11-29 23:02 price 159.476 holding SHORT -0.0%
 - GBP/USD 11-29 23:00 price 1.31038 no_trade spread 0.00074 too wide vs target
 - GBP/USD 11-29 23:01 price 1.31038 no_trade max 3 open positions reached
-- EUR/USD 11-27 21:58 price 1.09322 no_trade no new entries before weekend
+- GBP/USD 11-29 23:02 price 1.31038 no_trade max 3 open positions reached
 - EUR/USD 11-29 23:00 price 1.09338 short conf 4: Favorable trend alignment and RSI; but momentum is slowing after pullback | 5000 u
 - EUR/USD 11-29 23:01 price 1.09338 holding SHORT 0.0%
-- EUR/GBP 11-27 21:58 price 0.83486 no_trade no new entries before weekend
+- EUR/USD 11-29 23:02 price 1.09338 holding SHORT 0.0%
 - EUR/GBP 11-29 23:00 price 0.83454 no_trade max 3 open positions reached
 - EUR/GBP 11-29 23:01 price 0.83454 no_trade max 3 open positions reached
+- EUR/GBP 11-29 23:02 price 0.83454 no_trade max 3 open positions reached
