@@ -19477,3 +19477,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-11-27 21:57,159.577,3,,no,no_trade,no new entries before weekend
 2026-11-27 21:58,159.577,3,,no,no_trade,no new entries before weekend
 2026-11-29 23:00,159.476,3,,no,short,conf 4: Downtrend intact with crossover; but momentum nearing oversold territory
+2026-11-29 23:01,159.476,3,,yes,holding,SHORT -0.0%
