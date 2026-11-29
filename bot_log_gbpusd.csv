@@ -19478,3 +19478,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-11-29 23:14,1.31038,2,price_above_trend_ema,no,no_trade,max 3 open positions reached
 2026-11-29 23:15,1.3098,2,price_above_trend_ema,no,no_trade,max 3 open positions reached
 2026-11-29 23:16,1.3098,2,price_above_trend_ema,no,no_trade,max 3 open positions reached
+2026-11-29 23:17,1.3098,2,price_above_trend_ema,no,buy,conf 3: Price below EMAs and momentum fading despite positive fast crossover | 5000 units (reduced for margin)

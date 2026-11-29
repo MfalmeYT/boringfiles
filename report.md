@@ -1,4 +1,4 @@
-# Bot report (generated 2026-11-29 23:16 UTC)
+# Bot report (generated 2026-11-29 23:17 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 11-29 23:16 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
-| USD/JPY | 11-29 23:16 | 17 | 1 | 0 | 48 | 33 | -0.68 | yes |
-| GBP/USD | 11-29 23:16 | 17 | 0 | 0 | 42 | 31 | -0.13 |  |
-| EUR/USD | 11-29 23:16 | 17 | 1 | 0 | 44 | 41 | +0.39 | yes |
-| EUR/GBP | 11-29 23:16 | 17 | 0 | 0 | 43 | 26 | -0.78 |  |
+| Bitcoin 15m | 11-29 23:17 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
+| USD/JPY | 11-29 23:17 | 18 | 1 | 0 | 49 | 33 | -0.72 |  |
+| GBP/USD | 11-29 23:17 | 18 | 1 | 0 | 42 | 31 | -0.13 | yes |
+| EUR/USD | 11-29 23:17 | 18 | 1 | 0 | 44 | 41 | +0.39 | yes |
+| EUR/GBP | 11-29 23:17 | 18 | 0 | 0 | 43 | 26 | -0.78 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -38,12 +38,12 @@
 - Bitcoin 15m: long -2.45%
 - Bitcoin 15m: long +2.73%
 - Bitcoin 15m: long -2.64%
-- USD/JPY: long -0.06%
 - USD/JPY: short -0.05%
 - USD/JPY: long +0.11%
 - USD/JPY: long -0.06%
 - USD/JPY: long +0.01%
-- USD/JPY totals: long 24 trades -0.49%, short 24 trades -0.20%
+- USD/JPY: short -0.04%
+- USD/JPY totals: long 24 trades -0.49%, short 25 trades -0.24%
 - GBP/USD: long -0.10%
 - GBP/USD: short -0.03%
 - GBP/USD: long -0.02%
@@ -68,21 +68,21 @@
 - 2026-11-29 23:09 UTC Oanda: balance 684.4854, equity 680.8923, free 71.5253
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-11-27 18:37,USD/JPY,buy,2761,159.545,159.541,-0.0025,5000.0,,5000,filled,conf 4
-- 2026-11-27 18:37,GBP/USD,cover,broker,,1.30943,,,,,filled,closed by broker stop/TP; P/L 10.8000
 - 2026-11-27 21:30,USD/JPY,sell,2767,159.565,159.555,-0.0063,5000.0,5000.0,,filled,WEEKEND FLATTEN (0.0%)
 - 2026-11-27 21:30,EUR/USD,cover,2771,1.09336,1.09352,0.0146,2500.0,2500.0,,filled,WEEKEND FLATTEN (0.0%)
 - 2026-11-27 21:30,EUR/GBP,cover,2775,0.83504,0.83512,0.0096,5000.0,5000.0,,filled,WEEKEND FLATTEN (-0.0%)
 - 2026-11-29 13:24,Bitcoin 15m,buy,92d37001-a3f2-47e9-a79b-50291a0010f5,59673.099,59731.816,0.0984,0.000738919,,45,filled,conf 4
 - 2026-11-29 23:00,USD/JPY,short,2777,159.476,159.462,-0.0088,10000.0,,10000,filled,conf 4
 - 2026-11-29 23:00,EUR/USD,short,2783,1.09338,1.09347,0.0082,5000.0,,5000,filled,conf 4
+- 2026-11-29 23:17,USD/JPY,cover,broker,,159.538,,,,,filled,closed by broker stop/TP; P/L -4.8116
+- 2026-11-29 23:17,GBP/USD,buy,2791,1.3098,1.30991,0.0084,5000.0,,5000,filled,conf 3
 
 ## Recent Gemini decisions
-- 2026-11-27 16:30,EUR/USD,short,short,1.09387,0.00015,1.094288,1.094946,1.095817,33.1,0.000657,3,4,a 0.18% fall (take profit) or a 0.12% rise (stop loss); set from recent volatility,Strong downtrend in
 - 2026-11-27 18:37,USD/JPY,buy,long,159.545,0.013,159.5221,159.513,159.4677,57.7,0.0484,3,4,+0.09% (take profit) or -0.06% (stop loss); set from recent volatility,Bullish alignment and positive momentum
 - 2026-11-29 13:24,Bitcoin 15m,buy,long,59673.1,20.88,58995.865,58926.638,59024.377,68.9,266.11,3,4,+3.00% (take profit) or -2.00% (stop loss),Strong breakout spike carries high risk of short-term exhau
 - 2026-11-29 23:00,USD/JPY,short,short,159.476,0.013,159.5343,159.5394,159.5088,38.7,0.0377,3,4,a 0.07% fall (take profit) or a 0.05% rise (stop loss); set from recent volatility,Downtrend intact with c
 - 2026-11-29 23:00,EUR/USD,short,short,1.09338,0.00022,1.093535,1.09364,1.094333,41.2,0.000341,3,4,a 0.09% fall (take profit) or a 0.06% rise (stop loss); set from recent volatility,Favorable trend alig
+- 2026-11-29 23:17,GBP/USD,buy,long,1.3098,0.00022,1.310058,1.309998,1.310451,45.7,0.000462,2,3,+0.11% (take profit) or -0.07% (stop loss); set from recent volatility,Price below EMAs and momentum fadin
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 11-29 23:14 price 58859.63 holding -1.5%
 - Bitcoin 15m 11-29 23:15 price 58905.4 holding -1.4%
 - Bitcoin 15m 11-29 23:16 price 58995.62 holding -1.2%
-- USD/JPY 11-29 23:14 price 159.476 holding SHORT -0.0%
+- Bitcoin 15m 11-29 23:17 price 59080.2 holding -1.1%
 - USD/JPY 11-29 23:15 price 159.524 holding SHORT -0.0%
 - USD/JPY 11-29 23:16 price 159.524 holding SHORT -0.0%
-- GBP/USD 11-29 23:14 price 1.31038 no_trade max 3 open positions reached
+- USD/JPY 11-29 23:17 price 159.538 cover closed by broker stop/TP; P/L -4.8116
 - GBP/USD 11-29 23:15 price 1.3098 no_trade max 3 open positions reached
 - GBP/USD 11-29 23:16 price 1.3098 no_trade max 3 open positions reached
-- EUR/USD 11-29 23:14 price 1.09338 holding SHORT 0.0%
+- GBP/USD 11-29 23:17 price 1.3098 buy conf 3: Price below EMAs and momentum fading despite positive fast crossover | 5000 units 
 - EUR/USD 11-29 23:15 price 1.09377 holding SHORT -0.0%
 - EUR/USD 11-29 23:16 price 1.09377 holding SHORT -0.0%
-- EUR/GBP 11-29 23:14 price 0.83454 no_trade max 3 open positions reached
+- EUR/USD 11-29 23:17 price 1.09377 holding SHORT -0.0%
 - EUR/GBP 11-29 23:15 price 0.83508 no_trade max 3 open positions reached
 - EUR/GBP 11-29 23:16 price 0.83508 no_trade max 3 open positions reached
+- EUR/GBP 11-29 23:17 price 0.83508 no_trade max 3 open positions reached
