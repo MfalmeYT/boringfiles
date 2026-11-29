@@ -19445,3 +19445,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-11-29 23:33,0.83493,3,,no,no_trade,max 3 open positions reached
 2026-11-29 23:34,0.83493,3,,no,no_trade,max 3 open positions reached
 2026-11-29 23:35,0.83493,3,,no,short,conf 4: Favorable alignment and score; but RSI is neutral and momentum stalled.
+2026-11-29 23:36,0.83493,3,,yes,holding,SHORT -0.0%
