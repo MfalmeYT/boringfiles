@@ -19835,3 +19835,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-11-30 05:40,1.09196,3,,no,no_trade,max 3 open positions reached
 2026-11-30 05:41,1.09196,3,,no,no_trade,max 3 open positions reached
 2026-11-30 05:42,1.09196,3,,no,no_trade,max 3 open positions reached
+2026-11-30 05:43,1.09196,3,,no,short,conf 4: Downtrend alignment supported by EMAs and RSI; though recent momentum stalled.
