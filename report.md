@@ -1,4 +1,4 @@
-# Bot report (generated 2026-11-30 06:19 UTC)
+# Bot report (generated 2026-11-30 06:20 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 11-30 06:19 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
-| USD/JPY | 11-30 06:19 | 440 | 2 | 0 | 50 | 32 | -0.81 |  |
-| GBP/USD | 11-30 06:19 | 440 | 2 | 0 | 43 | 30 | -0.19 | yes |
-| EUR/USD | 11-30 06:19 | 440 | 2 | 0 | 45 | 42 | +0.48 | yes |
-| EUR/GBP | 11-30 06:19 | 440 | 1 | 0 | 44 | 27 | -0.68 |  |
+| Bitcoin 15m | 11-30 06:20 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
+| USD/JPY | 11-30 06:20 | 441 | 2 | 0 | 50 | 32 | -0.81 |  |
+| GBP/USD | 11-30 06:20 | 441 | 2 | 0 | 43 | 30 | -0.19 | yes |
+| EUR/USD | 11-30 06:20 | 441 | 2 | 0 | 45 | 42 | +0.48 | yes |
+| EUR/GBP | 11-30 06:20 | 441 | 1 | 0 | 44 | 27 | -0.68 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 11-30 06:17 price 59885.54 holding 0.3%
 - Bitcoin 15m 11-30 06:18 price 59933.36 holding 0.3%
 - Bitcoin 15m 11-30 06:19 price 59942.78 holding 0.4%
-- USD/JPY 11-30 06:17 price 159.587 no_trade re-entry cooldown
+- Bitcoin 15m 11-30 06:20 price 59964.9 holding 0.4%
 - USD/JPY 11-30 06:18 price 159.587 no_trade re-entry cooldown
 - USD/JPY 11-30 06:19 price 159.587 no_trade re-entry cooldown
-- GBP/USD 11-30 06:17 price 1.30827 holding SHORT 0.0%
+- USD/JPY 11-30 06:20 price 159.587 no_trade re-entry cooldown
 - GBP/USD 11-30 06:18 price 1.30827 holding SHORT 0.0%
 - GBP/USD 11-30 06:19 price 1.30827 holding SHORT 0.0%
-- EUR/USD 11-30 06:17 price 1.09162 holding SHORT 0.0%
+- GBP/USD 11-30 06:20 price 1.30827 holding SHORT 0.0%
 - EUR/USD 11-30 06:18 price 1.09162 holding SHORT 0.0%
 - EUR/USD 11-30 06:19 price 1.09162 holding SHORT 0.0%
-- EUR/GBP 11-30 06:17 price 0.8344 no_trade max 3 open positions reached
+- EUR/USD 11-30 06:20 price 1.09162 holding SHORT 0.0%
 - EUR/GBP 11-30 06:18 price 0.8344 no_trade max 3 open positions reached
 - EUR/GBP 11-30 06:19 price 0.8344 no_trade max 3 open positions reached
+- EUR/GBP 11-30 06:20 price 0.8344 no_trade max 3 open positions reached
