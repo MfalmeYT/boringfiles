@@ -20186,3 +20186,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-11-30 11:02,1.30626,3,,no,no_trade,re-entry cooldown
 2026-11-30 11:03,1.30626,3,,no,short,conf 4: Strong downtrend intact; but low RSI creates mild rebound risk. | 5000 units (reduced for margin)
 2026-11-30 11:04,1.30626,3,,yes,holding,SHORT 0.0%
+2026-11-30 11:05,1.30626,3,,yes,holding,SHORT 0.0%
