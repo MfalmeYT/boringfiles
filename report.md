@@ -1,4 +1,4 @@
-# Bot report (generated 2026-11-30 02:16 UTC)
+# Bot report (generated 2026-11-30 02:17 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 11-30 02:16 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
-| USD/JPY | 11-30 02:16 | 197 | 1 | 0 | 49 | 33 | -0.72 |  |
-| GBP/USD | 11-30 02:16 | 197 | 1 | 0 | 43 | 30 | -0.19 |  |
-| EUR/USD | 11-30 02:16 | 197 | 1 | 0 | 45 | 42 | +0.48 |  |
-| EUR/GBP | 11-30 02:16 | 197 | 1 | 0 | 44 | 27 | -0.68 |  |
+| Bitcoin 15m | 11-30 02:17 | 1440 | 1 | 0 | 6 | 33 | -4.29 | yes |
+| USD/JPY | 11-30 02:17 | 198 | 2 | 0 | 49 | 33 | -0.72 | yes |
+| GBP/USD | 11-30 02:17 | 198 | 1 | 0 | 43 | 30 | -0.19 |  |
+| EUR/USD | 11-30 02:17 | 198 | 1 | 0 | 45 | 42 | +0.48 |  |
+| EUR/GBP | 11-30 02:17 | 198 | 1 | 0 | 44 | 27 | -0.68 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -68,7 +68,6 @@
 - 2026-11-30 02:06 UTC Oanda: balance 690.4507, equity 690.4507, free 690.4507
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-11-29 23:00,USD/JPY,short,2777,159.476,159.462,-0.0088,10000.0,,10000,filled,conf 4
 - 2026-11-29 23:00,EUR/USD,short,2783,1.09338,1.09347,0.0082,5000.0,,5000,filled,conf 4
 - 2026-11-29 23:17,USD/JPY,cover,broker,,159.538,,,,,filled,closed by broker stop/TP; P/L -4.8116
 - 2026-11-29 23:17,GBP/USD,buy,2791,1.3098,1.30991,0.0084,5000.0,,5000,filled,conf 3
@@ -76,13 +75,14 @@
 - 2026-11-29 23:35,EUR/GBP,short,2797,0.83493,0.83488,-0.006,10000.0,,10000,filled,conf 4
 - 2026-11-30 01:01,EUR/USD,cover,broker,,1.09246,,,,,filled,closed by broker stop/TP; P/L 5.0500
 - 2026-11-30 02:04,EUR/GBP,cover,broker,,0.83409,,,,,filled,closed by broker stop/TP; P/L 10.2269
+- 2026-11-30 02:17,USD/JPY,short,2805,159.428,159.428,0.0,10000.0,,10000,filled,conf 5
 
 ## Recent Gemini decisions
-- 2026-11-29 13:24,Bitcoin 15m,buy,long,59673.1,20.88,58995.865,58926.638,59024.377,68.9,266.11,3,4,+3.00% (take profit) or -2.00% (stop loss),Strong breakout spike carries high risk of short-term exhau
 - 2026-11-29 23:00,USD/JPY,short,short,159.476,0.013,159.5343,159.5394,159.5088,38.7,0.0377,3,4,a 0.07% fall (take profit) or a 0.05% rise (stop loss); set from recent volatility,Downtrend intact with c
 - 2026-11-29 23:00,EUR/USD,short,short,1.09338,0.00022,1.093535,1.09364,1.094333,41.2,0.000341,3,4,a 0.09% fall (take profit) or a 0.06% rise (stop loss); set from recent volatility,Favorable trend alig
 - 2026-11-29 23:17,GBP/USD,buy,long,1.3098,0.00022,1.310058,1.309998,1.310451,45.7,0.000462,2,3,+0.11% (take profit) or -0.07% (stop loss); set from recent volatility,Price below EMAs and momentum fadin
 - 2026-11-29 23:35,EUR/GBP,short,short,0.83493,0.00012,0.834849,0.834895,0.835085,50.3,0.000265,3,4,a 0.10% fall (take profit) or a 0.06% rise (stop loss); set from recent volatility,Favorable alignment
+- 2026-11-30 02:17,USD/JPY,short,short,159.428,0.014,159.4904,159.5174,159.513,39.6,0.0731,3,5,a 0.14% fall (take profit) or a 0.09% rise (stop loss); set from recent volatility,Strong downtrend; full i
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 11-30 02:14 price 59887.24 holding 0.3%
 - Bitcoin 15m 11-30 02:15 price 59886.97 holding 0.3%
 - Bitcoin 15m 11-30 02:16 price 59945.25 holding 0.4%
-- USD/JPY 11-30 02:14 price 159.502 no_trade re-entry cooldown
+- Bitcoin 15m 11-30 02:17 price 59844.75 holding 0.2%
 - USD/JPY 11-30 02:15 price 159.428 no_trade re-entry cooldown
 - USD/JPY 11-30 02:16 price 159.428 no_trade re-entry cooldown
-- GBP/USD 11-30 02:14 price 1.30749 no_trade re-entry cooldown
+- USD/JPY 11-30 02:17 price 159.428 short conf 5: Strong downtrend; full indicator alignment; and RSI has room to fall
 - GBP/USD 11-30 02:15 price 1.30796 no_trade re-entry cooldown
 - GBP/USD 11-30 02:16 price 1.30796 no_trade re-entry cooldown
-- EUR/USD 11-30 02:14 price 1.09074 no_trade re-entry cooldown
+- GBP/USD 11-30 02:17 price 1.30796 no_trade re-entry cooldown
 - EUR/USD 11-30 02:15 price 1.09087 no_trade re-entry cooldown
 - EUR/USD 11-30 02:16 price 1.09087 no_trade re-entry cooldown
-- EUR/GBP 11-30 02:14 price 0.83424 no_trade re-entry cooldown
+- EUR/USD 11-30 02:17 price 1.09087 no_trade re-entry cooldown
 - EUR/GBP 11-30 02:15 price 0.83404 no_trade re-entry cooldown
 - EUR/GBP 11-30 02:16 price 0.83404 no_trade re-entry cooldown
+- EUR/GBP 11-30 02:17 price 0.83404 no_trade re-entry cooldown
