@@ -19874,3 +19874,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-11-30 05:35,159.536,2,price_below_trend_ema,yes,holding,SHORT -0.1%
 2026-11-30 05:36,159.536,2,price_below_trend_ema,yes,holding,SHORT -0.1%
 2026-11-30 05:37,159.536,2,price_below_trend_ema,yes,holding,SHORT -0.1%
+2026-11-30 05:38,159.536,2,price_below_trend_ema,yes,holding,SHORT -0.1%
