@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-11-30 19:47",
+ "generated_utc": "2026-11-30 19:48",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-11-30 19:47",
+   "last_run_utc": "2026-11-30 19:48",
    "runs_24h": 1440,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,8 +26,8 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-11-30 19:47",
-   "runs_24h": 1248,
+   "last_run_utc": "2026-11-30 19:48",
+   "runs_24h": 1249,
    "entries_24h": 4,
    "errors_24h": 0,
    "closed_trades": 52,
@@ -48,8 +48,8 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-11-30 19:47",
-   "runs_24h": 1248,
+   "last_run_utc": "2026-11-30 19:48",
+   "runs_24h": 1249,
    "entries_24h": 4,
    "errors_24h": 0,
    "closed_trades": 46,
@@ -70,8 +70,8 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-11-30 19:47",
-   "runs_24h": 1248,
+   "last_run_utc": "2026-11-30 19:48",
+   "runs_24h": 1249,
    "entries_24h": 4,
    "errors_24h": 1,
    "closed_trades": 48,
@@ -92,8 +92,8 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-11-30 19:47",
-   "runs_24h": 1248,
+   "last_run_utc": "2026-11-30 19:48",
+   "runs_24h": 1249,
    "entries_24h": 4,
    "errors_24h": 0,
    "closed_trades": 46,
@@ -121,7 +121,7 @@
   }
  ],
  "account": {
-  "Oanda": "2026-11-30 18:49 UTC Oanda: balance 691.7103, equity 685.8365, free 158.6307",
-  "AlpacaCrypto": "2026-11-30 19:25 UTC AlpacaCrypto: balance 932.32, equity 977.09, free 932.32"
+  "AlpacaCrypto": "2026-11-30 19:25 UTC AlpacaCrypto: balance 932.32, equity 977.09, free 932.32",
+  "Oanda": "2026-11-30 19:48 UTC Oanda: balance 681.8580, equity 682.2819, free 546.1907"
  }
 }
