@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-11-30 22:59",
+ "generated_utc": "2026-11-30 23:00",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-11-30 22:59",
+   "last_run_utc": "2026-11-30 23:00",
    "runs_24h": 1440,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,9 +26,9 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-11-30 21:58",
+   "last_run_utc": "2026-11-30 23:00",
    "runs_24h": 1379,
-   "entries_24h": 4,
+   "entries_24h": 3,
    "errors_24h": 0,
    "closed_trades": 52,
    "win_pct": 31,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-11-30 21:58",
+   "last_run_utc": "2026-11-30 23:00",
    "runs_24h": 1379,
    "entries_24h": 5,
    "errors_24h": 0,
@@ -70,9 +70,9 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-11-30 21:58",
+   "last_run_utc": "2026-11-30 23:00",
    "runs_24h": 1379,
-   "entries_24h": 5,
+   "entries_24h": 4,
    "errors_24h": 1,
    "closed_trades": 48,
    "win_pct": 42,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-11-30 21:58",
+   "last_run_utc": "2026-11-30 23:00",
    "runs_24h": 1379,
    "entries_24h": 4,
    "errors_24h": 0,
