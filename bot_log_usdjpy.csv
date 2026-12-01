@@ -20979,3 +20979,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 01:01,159.606,3,,no,short,conf 4: Short indicators align; but price bounce off lows lowers confidence | 2500 units (reduced for margin)
 2026-12-01 01:02,159.606,3,,yes,holding,SHORT -0.0%
 2026-12-01 01:03,159.606,3,,yes,holding,SHORT -0.0%
+2026-12-01 01:04,159.606,3,,yes,holding,SHORT -0.0%
