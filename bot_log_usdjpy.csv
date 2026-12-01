@@ -20976,3 +20976,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 00:58,159.552,3,,no,no_trade,max 3 open positions reached
 2026-12-01 00:59,159.552,3,,no,no_trade,max 3 open positions reached
 2026-12-01 01:00,159.606,3,,no,no_trade,max 3 open positions reached
+2026-12-01 01:01,159.606,3,,no,short,conf 4: Short indicators align; but price bounce off lows lowers confidence | 2500 units (reduced for margin)
