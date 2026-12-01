@@ -21999,3 +21999,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 18:46,1.08661,3,,no,no_trade,re-entry cooldown
 2026-12-01 18:47,1.08661,3,,no,short,conf 4: Favorable trend alignment and RSI offset by recent small price bounce | 1250 units (reduced for margin)
 2026-12-01 18:48,1.08661,3,,yes,holding,SHORT -0.0%
+2026-12-01 18:49,1.08661,3,,yes,holding,SHORT -0.0%
