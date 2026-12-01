@@ -1,5 +1,5 @@
-# Status (2026-12-01 11:17 UTC)
-- last bot run: 2026-12-01 11:17 UTC (0 min ago)
+# Status (2026-12-01 11:18 UTC)
+- last bot run: 2026-12-01 11:18 UTC (0 min ago)
 - open now: Bitcoin 15m long, USD/JPY short, EUR/USD long
 - closed trades: 206, win 33%, sum of results -7.96% (sum of %, not account balance)
 - errors last 24h: 1 (OANDA 401: 0)
