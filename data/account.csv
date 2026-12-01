@@ -548,3 +548,4 @@ time_utc,broker,balance,equity,free_margin,extra
 2026-12-01 04:16,AlpacaCrypto,888.18,977.14,888.18,[{"id": "20261127000000000::efcbda99-33e5-4e55-8dfd-f3268b01cd7b"; "activity_type": "CFEE"; "date": "2026-11-27"; "created_at": "2026-11-27T05:20:56.053492Z"; "net_amount": "-0.12"; "description": "Coin Pair Transaction Fee (USD)"; "status": "executed"; "currency": "USD"}; {"id": "20261127000000000:
 2026-12-01 04:39,Oanda,679.6971,689.7971,145.6831,
 2026-12-01 05:15,AlpacaCrypto,888.18,976.78,888.18,[{"id": "20261127000000000::efcbda99-33e5-4e55-8dfd-f3268b01cd7b"; "activity_type": "CFEE"; "date": "2026-11-27"; "created_at": "2026-11-27T05:20:56.053492Z"; "net_amount": "-0.12"; "description": "Coin Pair Transaction Fee (USD)"; "status": "executed"; "currency": "USD"}; {"id": "20261127000000000:
+2026-12-01 05:38,Oanda,679.6971,692.9971,148.7821,
