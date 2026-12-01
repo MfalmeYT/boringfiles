@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-01 12:14 UTC)
+# Bot report (generated 2026-12-01 12:15 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-01 12:14 | 1439 | 1 | 0 | 7 | 29 | -6.75 | yes |
-| USD/JPY | 12-01 12:14 | 1378 | 4 | 0 | 54 | 30 | -1.08 | yes |
-| GBP/USD | 12-01 12:14 | 1378 | 3 | 0 | 48 | 33 | +0.09 |  |
-| EUR/USD | 12-01 12:14 | 1378 | 4 | 1 | 49 | 43 | +0.59 | yes |
-| EUR/GBP | 12-01 12:14 | 1378 | 3 | 0 | 48 | 25 | -0.81 |  |
+| Bitcoin 15m | 12-01 12:15 | 1439 | 1 | 0 | 7 | 29 | -6.75 | yes |
+| USD/JPY | 12-01 12:15 | 1378 | 4 | 0 | 54 | 30 | -1.08 | yes |
+| GBP/USD | 12-01 12:15 | 1378 | 3 | 0 | 48 | 33 | +0.09 |  |
+| EUR/USD | 12-01 12:15 | 1378 | 4 | 1 | 50 | 42 | +0.50 |  |
+| EUR/GBP | 12-01 12:15 | 1378 | 4 | 0 | 48 | 25 | -0.81 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -50,12 +50,12 @@
 - GBP/USD: long +0.15%
 - GBP/USD: long -0.11%
 - GBP/USD totals: long 24 trades -0.33%, short 24 trades +0.43%
-- EUR/USD: short +0.08%
 - EUR/USD: short -0.04%
 - EUR/USD: short +0.14%
 - EUR/USD: short -0.12%
 - EUR/USD: long +0.13%
-- EUR/USD totals: long 27 trades -0.25%, short 22 trades +0.84%
+- EUR/USD: long -0.09%
+- EUR/USD totals: long 28 trades -0.33%, short 22 trades +0.84%
 - EUR/GBP: short +0.10%
 - EUR/GBP: long -0.04%
 - EUR/GBP: long -0.06%
@@ -68,21 +68,21 @@
 - 2026-12-01 12:08 UTC AlpacaCrypto: balance 888.18, equity 978.04, free 888.18
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-01 07:39,GBP/USD,sell,broker,,1.30585,,,,,filled,closed by broker stop/TP; P/L 9.3000
-- 2026-12-01 07:39,EUR/GBP,buy,2944,0.8348,0.83501,0.0252,5000.0,,5000,filled,conf 4
 - 2026-12-01 07:45,USD/JPY,sell,broker,,159.741,,,,,filled,closed by broker stop/TP; P/L -3.2561
 - 2026-12-01 07:50,EUR/GBP,sell,broker,,0.83467,,,,,filled,closed by broker stop/TP; P/L -2.2434
 - 2026-12-01 10:32,EUR/USD,buy,2952,1.0925,1.09256,0.0055,10000.0,,10000,filled,conf 2
 - 2026-12-01 10:39,GBP/USD,buy,2958,1.30904,1.30882,-0.0168,5000.0,,5000,filled,conf 2
 - 2026-12-01 11:07,USD/JPY,short,2966,159.771,159.769,-0.0013,5000.0,,5000,filled,conf 3
 - 2026-12-01 11:07,GBP/USD,sell,broker,,1.30757,,,,,filled,closed by broker stop/TP; P/L -6.2500
+- 2026-12-01 12:15,EUR/USD,sell,broker,,1.09157,,,,,filled,closed by broker stop/TP; P/L -9.9000
+- 2026-12-01 12:15,EUR/GBP,buy,2974,0.83539,0.83543,0.0048,5000.0,,5000,filled,conf 4
 
 ## Recent Gemini decisions
-- 2026-12-01 07:32,USD/JPY,buy,long,159.868,0.014,159.869,159.7959,159.719,65.3,0.0511,3,4,+0.10% (take profit) or -0.06% (stop loss); set from recent volatility,Uptrend intact despite minor pullback; R
 - 2026-12-01 07:39,EUR/GBP,buy,long,0.8348,0.00012,0.8346,0.83458,0.834637,61.0,0.000169,3,4,+0.06% (take profit) or -0.04% (stop loss); set from recent volatility,Fresh bullish crossover with upward mo
 - 2026-12-01 10:32,EUR/USD,buy,long,1.0925,0.00015,1.091612,1.090839,1.090003,79.9,0.000493,2,2,+0.14% (take profit) or -0.09% (stop loss); set from recent volatility,RSI overbought at 79.9 indicates an
 - 2026-12-01 10:39,GBP/USD,buy,long,1.30904,0.00016,1.30791,1.30694,1.305923,81.7,0.000614,2,2,+0.14% (take profit) or -0.09% (stop loss); set from recent volatility,RSI at 81.7 indicates an overbought;
 - 2026-12-01 11:07,USD/JPY,short,short,159.771,0.015,159.7716,159.7763,159.7418,50.1,0.0635,2,3,a 0.12% fall (take profit) or a 0.08% rise (stop loss); set from recent volatility,Price above 50 EMA and 
+- 2026-12-01 12:15,EUR/GBP,buy,long,0.83539,0.00012,0.835151,0.834941,0.834806,63.9,0.000306,3,4,+0.11% (take profit) or -0.07% (stop loss); set from recent volatility,Strong trend alignment offset by l
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-01 12:12 price 61271.53 holding 1.6%
 - Bitcoin 15m 12-01 12:13 price 61241.21 holding 1.6%
 - Bitcoin 15m 12-01 12:14 price 61231.21 holding 1.6%
-- USD/JPY 12-01 12:12 price 159.806 holding SHORT -0.0%
+- Bitcoin 15m 12-01 12:15 price 61237.87 holding 1.6%
 - USD/JPY 12-01 12:13 price 159.806 holding SHORT -0.0%
 - USD/JPY 12-01 12:14 price 159.806 holding SHORT -0.0%
-- GBP/USD 12-01 12:12 price 1.30712 no_trade re-entry cooldown
+- USD/JPY 12-01 12:15 price 159.795 holding SHORT -0.0%
 - GBP/USD 12-01 12:13 price 1.30712 no_trade re-entry cooldown
 - GBP/USD 12-01 12:14 price 1.30712 no_trade re-entry cooldown
-- EUR/USD 12-01 12:12 price 1.09203 holding -0.0%
+- GBP/USD 12-01 12:15 price 1.30677 no_trade re-entry cooldown
 - EUR/USD 12-01 12:13 price 1.09203 holding -0.0%
 - EUR/USD 12-01 12:14 price 1.09203 holding -0.0%
-- EUR/GBP 12-01 12:12 price 0.83546 no_trade max 3 open positions reached
+- EUR/USD 12-01 12:15 price 1.09157 sell closed by broker stop/TP; P/L -9.9000
 - EUR/GBP 12-01 12:13 price 0.83546 no_trade max 3 open positions reached
 - EUR/GBP 12-01 12:14 price 0.83546 no_trade max 3 open positions reached
+- EUR/GBP 12-01 12:15 price 0.83539 buy conf 4: Strong trend alignment offset by lack of fresh crossover momentum | 5000 units (re
