@@ -21321,3 +21321,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 07:50,0.83467,3,,no,sell,closed by broker stop/TP; P/L -2.2434
 2026-12-01 07:51,0.83492,3,,no,no_trade,re-entry cooldown
 2026-12-01 07:52,0.83492,3,,no,no_trade,re-entry cooldown
+2026-12-01 07:53,0.83492,3,,no,no_trade,re-entry cooldown
