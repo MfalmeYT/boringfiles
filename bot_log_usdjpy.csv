@@ -21246,3 +21246,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 05:28,159.758,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-01 05:29,159.758,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-01 05:30,159.776,2,rsi_in_range,no,no_trade,re-entry cooldown
+2026-12-01 05:31,159.776,2,rsi_in_range,no,no_trade,max 3 open positions reached
