@@ -16040,3 +16040,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 02:29,60237.85,2,rsi_in_range,no,no_trade,max 3 open positions reached
 2026-12-01 02:30,60323.01,2,rsi_in_range,no,no_trade,max 3 open positions reached
 2026-12-01 02:31,60259.79,3,,no,no_trade,max 3 open positions reached
+2026-12-01 02:32,60254.6,3,,no,buy,conf 4: Strong bullish momentum but RSI nearing overbought area near peak
