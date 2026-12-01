@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-01 18:49 UTC)
+# Bot report (generated 2026-12-01 18:50 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-01 18:49 | 1439 | 1 | 0 | 7 | 29 | -6.75 | yes |
-| USD/JPY | 12-01 18:49 | 1378 | 3 | 0 | 55 | 29 | -1.14 |  |
-| GBP/USD | 12-01 18:49 | 1378 | 3 | 0 | 48 | 33 | +0.09 | yes |
-| EUR/USD | 12-01 18:49 | 1378 | 4 | 0 | 51 | 41 | +0.36 | yes |
-| EUR/GBP | 12-01 18:49 | 1378 | 3 | 0 | 49 | 24 | -0.88 |  |
+| Bitcoin 15m | 12-01 18:50 | 1439 | 1 | 0 | 7 | 29 | -6.75 | yes |
+| USD/JPY | 12-01 18:50 | 1378 | 3 | 0 | 55 | 29 | -1.14 |  |
+| GBP/USD | 12-01 18:50 | 1378 | 3 | 0 | 48 | 33 | +0.09 | yes |
+| EUR/USD | 12-01 18:50 | 1378 | 4 | 0 | 51 | 41 | +0.36 | yes |
+| EUR/GBP | 12-01 18:50 | 1378 | 3 | 0 | 49 | 24 | -0.88 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-01 18:47 price 60784.55 holding 0.8%
 - Bitcoin 15m 12-01 18:48 price 60813.47 holding 0.9%
 - Bitcoin 15m 12-01 18:49 price 60803.06 holding 0.9%
-- USD/JPY 12-01 18:47 price 160.748 no_trade Gemini cooldown
+- Bitcoin 15m 12-01 18:50 price 60827.94 holding 0.9%
 - USD/JPY 12-01 18:48 price 160.748 no_trade max 3 open positions reached
 - USD/JPY 12-01 18:49 price 160.748 no_trade max 3 open positions reached
-- GBP/USD 12-01 18:47 price 1.30213 holding SHORT 0.1%
+- USD/JPY 12-01 18:50 price 160.748 no_trade max 3 open positions reached
 - GBP/USD 12-01 18:48 price 1.30213 holding SHORT 0.1%
 - GBP/USD 12-01 18:49 price 1.30213 holding SHORT 0.1%
-- EUR/USD 12-01 18:47 price 1.08661 short conf 4: Favorable trend alignment and RSI offset by recent small price bounce | 1250 units
+- GBP/USD 12-01 18:50 price 1.30213 holding SHORT 0.1%
 - EUR/USD 12-01 18:48 price 1.08661 holding SHORT -0.0%
 - EUR/USD 12-01 18:49 price 1.08661 holding SHORT -0.0%
-- EUR/GBP 12-01 18:47 price 0.83449 no_trade max 3 open positions reached
+- EUR/USD 12-01 18:50 price 1.08661 holding SHORT -0.0%
 - EUR/GBP 12-01 18:48 price 0.83449 no_trade max 3 open positions reached
 - EUR/GBP 12-01 18:49 price 0.83449 no_trade max 3 open positions reached
+- EUR/GBP 12-01 18:50 price 0.83449 no_trade max 3 open positions reached
