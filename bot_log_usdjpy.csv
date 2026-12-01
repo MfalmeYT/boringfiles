@@ -21694,3 +21694,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 12:57,159.807,1,fast_below_slow|price_below_trend_ema,yes,holding,SHORT -0.0%
 2026-12-01 12:58,159.807,1,fast_below_slow|price_below_trend_ema,yes,holding,SHORT -0.0%
 2026-12-01 12:59,159.807,1,fast_below_slow|price_below_trend_ema,yes,holding,SHORT -0.0%
+2026-12-01 13:00,159.868,0,fast_below_slow|price_below_trend_ema|rsi_in_short_range,yes,cover,SIGNAL EXIT; score 0/3 (-0.1%)
