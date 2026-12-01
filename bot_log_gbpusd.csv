@@ -21541,3 +21541,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 10:39,1.30904,2,rsi_in_range,no,buy,conf 2: RSI at 81.7 indicates an overbought; exhausted price spike. | 5000 units (reduced for margin)
 2026-12-01 10:40,1.30904,2,rsi_in_range,yes,holding,0.0%
 2026-12-01 10:41,1.30904,2,rsi_in_range,yes,holding,0.0%
+2026-12-01 10:42,1.30904,2,rsi_in_range,yes,holding,0.0%
