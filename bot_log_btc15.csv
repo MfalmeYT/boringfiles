@@ -16713,3 +16713,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 13:43,60651.14,2,rsi_in_range,yes,holding,0.6%
 2026-12-01 13:44,60627.38,2,rsi_in_range,yes,holding,0.6%
 2026-12-01 13:45,60609.72,2,rsi_in_range,yes,holding,0.5%
+2026-12-01 13:46,60679.3,1,fast_above_slow|rsi_in_range,yes,holding,0.7%
