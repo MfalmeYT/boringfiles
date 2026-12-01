@@ -21910,3 +21910,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 17:17,1.08618,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-01 17:18,1.08618,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-01 17:19,1.08618,2,rsi_in_short_range,no,no_trade,re-entry cooldown
+2026-12-01 17:20,1.08618,2,rsi_in_short_range,no,no_trade,re-entry cooldown
