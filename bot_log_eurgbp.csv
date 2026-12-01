@@ -21803,3 +21803,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-01 15:53,0.83477,3,,no,no_trade,re-entry cooldown
 2026-12-01 15:54,0.83477,3,,no,no_trade,re-entry cooldown
 2026-12-01 15:55,0.83477,3,,no,no_trade,re-entry cooldown
+2026-12-01 15:56,0.83477,3,,no,no_trade,no margin for a trade (balance 671; free margin 23)
