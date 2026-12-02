@@ -22533,3 +22533,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-02 04:42,1.08582,3,,yes,holding,SHORT 0.1%
 2026-12-02 04:43,1.08582,3,,yes,holding,SHORT 0.1%
 2026-12-02 04:44,1.08582,3,,yes,holding,SHORT 0.1%
+2026-12-02 04:45,1.08616,2,rsi_in_short_range,yes,holding,SHORT 0.0%
