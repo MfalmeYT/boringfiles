@@ -22665,3 +22665,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-02 07:17,0.83479,2,rsi_in_range,no,no_trade,spread 0.00014 too wide vs target
 2026-12-02 07:18,0.83479,2,rsi_in_range,no,no_trade,spread 0.00012 too wide vs target
 2026-12-02 07:19,0.83479,2,rsi_in_range,no,no_trade,spread 0.00015 too wide vs target
+2026-12-02 07:20,0.83479,2,rsi_in_range,no,no_trade,spread 0.00014 too wide vs target
