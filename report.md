@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-02 11:06 UTC)
+# Bot report (generated 2026-12-02 11:07 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-02 11:06 | 1439 | 0 | 0 | 7 | 29 | -6.75 | yes |
-| USD/JPY | 12-02 11:06 | 1378 | 2 | 0 | 56 | 30 | -0.99 |  |
-| GBP/USD | 12-02 11:06 | 1378 | 2 | 0 | 49 | 35 | +0.21 | yes |
-| EUR/USD | 12-02 11:06 | 1378 | 3 | 0 | 52 | 40 | +0.31 | yes |
-| EUR/GBP | 12-02 11:06 | 1378 | 2 | 0 | 50 | 24 | -0.93 |  |
+| Bitcoin 15m | 12-02 11:07 | 1439 | 0 | 0 | 7 | 29 | -6.75 | yes |
+| USD/JPY | 12-02 11:07 | 1378 | 1 | 0 | 56 | 30 | -0.99 |  |
+| GBP/USD | 12-02 11:07 | 1378 | 2 | 1 | 49 | 35 | +0.21 | yes |
+| EUR/USD | 12-02 11:07 | 1378 | 3 | 0 | 52 | 40 | +0.31 | yes |
+| EUR/GBP | 12-02 11:07 | 1378 | 2 | 0 | 50 | 24 | -0.93 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -27,7 +27,7 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- none
+- x1 GBP/USD: OANDA candles 504: temporary gateway error (HTML page)
 
 ## OANDA 401 errors, last 24h
 - count: 0
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-02 11:04 price 59663.45 holding -1.0%
 - Bitcoin 15m 12-02 11:05 price 59757.93 holding -0.9%
 - Bitcoin 15m 12-02 11:06 price 59676.89 holding -1.0%
-- USD/JPY 12-02 11:04 price 161.382 no_trade re-entry cooldown
+- Bitcoin 15m 12-02 11:07 price 59670.44 holding -1.0%
 - USD/JPY 12-02 11:05 price 161.382 no_trade re-entry cooldown
 - USD/JPY 12-02 11:06 price 161.382 no_trade re-entry cooldown
-- GBP/USD 12-02 11:04 price 1.30182 holding 0.0%
+- USD/JPY 12-02 11:07 price 161.382 no_trade re-entry cooldown
 - GBP/USD 12-02 11:05 price 1.30182 holding 0.0%
 - GBP/USD 12-02 11:06 price 1.30182 holding 0.0%
-- EUR/USD 12-02 11:04 price 1.08555 holding -0.1%
+- GBP/USD 12-02 11:07 price  error OANDA candles 504: temporary gateway error (HTML page)
 - EUR/USD 12-02 11:05 price 1.08555 holding -0.1%
 - EUR/USD 12-02 11:06 price 1.08555 holding -0.1%
-- EUR/GBP 12-02 11:04 price 0.83389 no_trade re-entry cooldown
+- EUR/USD 12-02 11:07 price 1.08555 holding -0.1%
 - EUR/GBP 12-02 11:05 price 0.83389 no_trade re-entry cooldown
 - EUR/GBP 12-02 11:06 price 0.83389 no_trade re-entry cooldown
+- EUR/GBP 12-02 11:07 price 0.83389 no_trade re-entry cooldown
