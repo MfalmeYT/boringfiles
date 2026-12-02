@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-02 13:32 UTC)
+# Bot report (generated 2026-12-02 13:33 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-02 13:32 | 1439 | 0 | 0 | 7 | 29 | -6.75 | yes |
-| USD/JPY | 12-02 13:32 | 1378 | 2 | 0 | 56 | 30 | -0.99 | yes |
-| GBP/USD | 12-02 13:32 | 1378 | 2 | 1 | 50 | 36 | +0.32 |  |
-| EUR/USD | 12-02 13:32 | 1378 | 3 | 0 | 53 | 40 | +0.28 |  |
-| EUR/GBP | 12-02 13:32 | 1378 | 2 | 0 | 50 | 24 | -0.93 | yes |
+| Bitcoin 15m | 12-02 13:33 | 1439 | 0 | 0 | 7 | 29 | -6.75 | yes |
+| USD/JPY | 12-02 13:33 | 1378 | 2 | 0 | 56 | 30 | -0.99 | yes |
+| GBP/USD | 12-02 13:33 | 1378 | 2 | 1 | 50 | 36 | +0.32 |  |
+| EUR/USD | 12-02 13:33 | 1378 | 3 | 0 | 53 | 40 | +0.28 |  |
+| EUR/GBP | 12-02 13:33 | 1378 | 2 | 0 | 50 | 24 | -0.93 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-02 13:30 price 59844.21 holding -0.7%
 - Bitcoin 15m 12-02 13:31 price 59805.49 holding -0.8%
 - Bitcoin 15m 12-02 13:32 price 59866.99 holding -0.7%
-- USD/JPY 12-02 13:30 price 161.198 no_trade max 3 open positions reached
+- Bitcoin 15m 12-02 13:33 price 59885.92 holding -0.7%
 - USD/JPY 12-02 13:31 price 161.198 buy conf 2: Sharp price drop below EMA9 and EMA21 signals strong downside momentum | 2500 unit
 - USD/JPY 12-02 13:32 price 161.198 holding 0.0%
-- GBP/USD 12-02 13:30 price 1.30204 no_trade re-entry cooldown
+- USD/JPY 12-02 13:33 price 161.198 holding 0.0%
 - GBP/USD 12-02 13:31 price 1.30204 no_trade re-entry cooldown
 - GBP/USD 12-02 13:32 price 1.30204 no_trade re-entry cooldown
-- EUR/USD 12-02 13:30 price 1.08573 sell SIGNAL EXIT; score 0/3 (-0.0%)
+- GBP/USD 12-02 13:33 price 1.30204 no_trade re-entry cooldown
 - EUR/USD 12-02 13:31 price 1.08573 no_trade re-entry cooldown
 - EUR/USD 12-02 13:32 price 1.08573 no_trade re-entry cooldown
-- EUR/GBP 12-02 13:30 price 0.83388 holding SHORT 0.0%
+- EUR/USD 12-02 13:33 price 1.08573 no_trade re-entry cooldown
 - EUR/GBP 12-02 13:31 price 0.83388 holding SHORT 0.0%
 - EUR/GBP 12-02 13:32 price 0.83388 holding SHORT 0.0%
+- EUR/GBP 12-02 13:33 price 0.83388 holding SHORT 0.0%
