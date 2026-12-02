@@ -23103,3 +23103,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-02 13:28,161.02,1,price_above_trend_ema|rsi_in_range,no,no_trade,no long or short setup
 2026-12-02 13:29,161.02,1,price_above_trend_ema|rsi_in_range,no,no_trade,no long or short setup
 2026-12-02 13:30,161.198,3,,no,no_trade,max 3 open positions reached
+2026-12-02 13:31,161.198,3,,no,buy,conf 2: Sharp price drop below EMA9 and EMA21 signals strong downside momentum | 2500 units (reduced for margin)
