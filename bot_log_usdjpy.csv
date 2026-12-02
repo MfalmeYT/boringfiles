@@ -22682,3 +22682,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-02 06:27,160.803,2,fast_above_slow,no,no_trade,no long or short setup
 2026-12-02 06:28,160.803,2,fast_above_slow,no,no_trade,no long or short setup
 2026-12-02 06:29,160.803,2,fast_above_slow,no,no_trade,no long or short setup
+2026-12-02 06:30,160.848,3,,no,no_trade,max 3 open positions reached
