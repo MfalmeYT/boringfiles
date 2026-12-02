@@ -22715,3 +22715,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-02 07:15,1.30224,0,fast_below_slow|price_below_trend_ema|rsi_in_short_range,yes,cover,SIGNAL EXIT; score 0/3 (0.1%)
 2026-12-02 07:16,1.30224,3,,no,no_trade,re-entry cooldown
 2026-12-02 07:17,1.30224,3,,no,no_trade,re-entry cooldown
+2026-12-02 07:18,1.30224,3,,no,no_trade,re-entry cooldown
