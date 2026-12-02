@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-02 19:22 | 1437 | 0 | 0 | 7 | 29 | -6.75 | yes |
+| Bitcoin 15m | 12-02 19:23 | 1437 | 0 | 0 | 7 | 29 | -6.75 | yes |
 | USD/JPY | 12-02 19:23 | 1376 | 3 | 0 | 57 | 30 | -1.15 | yes |
 | GBP/USD | 12-02 19:23 | 1376 | 2 | 1 | 51 | 37 | +0.44 |  |
 | EUR/USD | 12-02 19:23 | 1376 | 2 | 0 | 53 | 40 | +0.28 | yes |
@@ -94,7 +94,7 @@
 ## Latest log rows
 - Bitcoin 15m 12-02 19:20 price 59610.56 holding -1.1%
 - Bitcoin 15m 12-02 19:21 price 59645.26 holding -1.1%
-- Bitcoin 15m 12-02 19:22 price 59675.7 holding -1.0%
+- Bitcoin 15m 12-02 19:23 price 59662.29 holding -1.0%
 - USD/JPY 12-02 19:20 price 160.81 holding SHORT 0.0%
 - USD/JPY 12-02 19:21 price 160.81 holding SHORT 0.0%
 - USD/JPY 12-02 19:23 price 160.81 holding SHORT 0.0%
