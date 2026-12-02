@@ -23352,3 +23352,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-02 17:38,160.92,3,,no,no_trade,re-entry cooldown
 2026-12-02 17:39,160.92,3,,no,no_trade,re-entry cooldown
 2026-12-02 17:40,160.92,3,,no,short,conf 4: Trend indicators align short; though recent price action is sideways. | 5000 units (reduced for margin)
+2026-12-02 17:41,160.92,3,,yes,holding,SHORT -0.1%
