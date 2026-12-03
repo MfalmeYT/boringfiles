@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-03 16:52 UTC)
+# Bot report (generated 2026-12-03 16:53 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-03 16:52 | 1440 | 0 | 0 | 8 | 25 | -9.39 |  |
-| USD/JPY | 12-03 16:52 | 1379 | 3 | 0 | 60 | 30 | -1.32 |  |
-| GBP/USD | 12-03 16:52 | 1379 | 4 | 0 | 54 | 37 | +0.41 | yes |
-| EUR/USD | 12-03 16:52 | 1379 | 1 | 0 | 55 | 40 | +0.24 |  |
-| EUR/GBP | 12-03 16:52 | 1379 | 3 | 0 | 53 | 26 | -0.78 | yes |
+| Bitcoin 15m | 12-03 16:53 | 1440 | 0 | 0 | 8 | 25 | -9.39 |  |
+| USD/JPY | 12-03 16:53 | 1379 | 3 | 0 | 60 | 30 | -1.32 |  |
+| GBP/USD | 12-03 16:53 | 1379 | 4 | 0 | 54 | 37 | +0.41 | yes |
+| EUR/USD | 12-03 16:53 | 1379 | 1 | 0 | 55 | 40 | +0.24 |  |
+| EUR/GBP | 12-03 16:53 | 1379 | 3 | 0 | 53 | 26 | -0.78 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-03 16:50 price 54142.83 no_trade 1Hour trend not up
 - Bitcoin 15m 12-03 16:51 price 54149.65 no_trade 1Hour trend not up
 - Bitcoin 15m 12-03 16:52 price 54258.75 no_trade 1Hour trend not up
-- USD/JPY 12-03 16:50 price 160.916 no_trade re-entry cooldown
+- Bitcoin 15m 12-03 16:53 price 54193.7 no_trade 1Hour trend not up
 - USD/JPY 12-03 16:51 price 160.916 no_trade re-entry cooldown
 - USD/JPY 12-03 16:52 price 160.916 no_trade re-entry cooldown
-- GBP/USD 12-03 16:50 price 1.29657 holding -0.1%
+- USD/JPY 12-03 16:53 price 160.916 no_trade re-entry cooldown
 - GBP/USD 12-03 16:51 price 1.29657 holding -0.1%
 - GBP/USD 12-03 16:52 price 1.29657 holding -0.1%
-- EUR/USD 12-03 16:50 price 1.08151 no_trade Gemini cooldown
+- GBP/USD 12-03 16:53 price 1.29657 holding -0.1%
 - EUR/USD 12-03 16:51 price 1.08151 no_trade Gemini cooldown
 - EUR/USD 12-03 16:52 price 1.08151 no_trade Gemini cooldown
-- EUR/GBP 12-03 16:50 price 0.83414 holding SHORT -0.0%
+- EUR/USD 12-03 16:53 price 1.08151 no_trade Gemini cooldown
 - EUR/GBP 12-03 16:51 price 0.83414 holding SHORT -0.0%
 - EUR/GBP 12-03 16:52 price 0.83414 holding SHORT -0.0%
+- EUR/GBP 12-03 16:53 price 0.83414 holding SHORT -0.0%
