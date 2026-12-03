@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-03 13:33 UTC)
+# Bot report (generated 2026-12-03 13:34 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-03 13:33 | 1439 | 0 | 0 | 8 | 25 | -9.39 |  |
-| USD/JPY | 12-03 13:33 | 1378 | 3 | 0 | 59 | 31 | -1.22 | yes |
-| GBP/USD | 12-03 13:33 | 1378 | 4 | 0 | 54 | 37 | +0.41 |  |
-| EUR/USD | 12-03 13:33 | 1378 | 2 | 0 | 55 | 40 | +0.24 |  |
-| EUR/GBP | 12-03 13:33 | 1378 | 3 | 0 | 53 | 26 | -0.78 | yes |
+| Bitcoin 15m | 12-03 13:34 | 1439 | 0 | 0 | 8 | 25 | -9.39 |  |
+| USD/JPY | 12-03 13:34 | 1378 | 3 | 0 | 59 | 31 | -1.22 | yes |
+| GBP/USD | 12-03 13:34 | 1378 | 4 | 0 | 54 | 37 | +0.41 |  |
+| EUR/USD | 12-03 13:34 | 1378 | 2 | 0 | 55 | 40 | +0.24 |  |
+| EUR/GBP | 12-03 13:34 | 1378 | 3 | 0 | 53 | 26 | -0.78 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-03 13:31 price 51893.18 no_trade score below 2
 - Bitcoin 15m 12-03 13:32 price 51904.8 no_trade score below 2
 - Bitcoin 15m 12-03 13:33 price 51767.98 no_trade score below 2
-- USD/JPY 12-03 13:31 price 160.322 holding SHORT 0.0%
+- Bitcoin 15m 12-03 13:34 price 51875.25 no_trade score below 2
 - USD/JPY 12-03 13:32 price 160.322 holding SHORT 0.0%
 - USD/JPY 12-03 13:33 price 160.322 holding SHORT 0.0%
-- GBP/USD 12-03 13:31 price 1.29706 no_trade no long or short setup
+- USD/JPY 12-03 13:34 price 160.322 holding SHORT 0.0%
 - GBP/USD 12-03 13:32 price 1.29706 no_trade no long or short setup
 - GBP/USD 12-03 13:33 price 1.29706 no_trade no long or short setup
-- EUR/USD 12-03 13:31 price 1.08205 no_trade no long or short setup
+- GBP/USD 12-03 13:34 price 1.29706 no_trade no long or short setup
 - EUR/USD 12-03 13:32 price 1.08205 no_trade no long or short setup
 - EUR/USD 12-03 13:33 price 1.08205 no_trade no long or short setup
-- EUR/GBP 12-03 13:31 price 0.83408 holding SHORT -0.0%
+- EUR/USD 12-03 13:34 price 1.08205 no_trade no long or short setup
 - EUR/GBP 12-03 13:32 price 0.83408 holding SHORT -0.0%
 - EUR/GBP 12-03 13:33 price 0.83408 holding SHORT -0.0%
+- EUR/GBP 12-03 13:34 price 0.83408 holding SHORT -0.0%
