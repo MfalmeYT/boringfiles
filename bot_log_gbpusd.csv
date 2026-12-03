@@ -23902,3 +23902,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-03 04:04,1.29716,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-03 04:05,1.29716,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-03 04:06,1.29716,2,rsi_in_short_range,no,no_trade,re-entry cooldown
+2026-12-03 04:07,1.29716,2,rsi_in_short_range,no,short,conf 2: RSI at 19.2 indicates extreme oversold conditions; risking a reversal | 5000 units (reduced for margin)
