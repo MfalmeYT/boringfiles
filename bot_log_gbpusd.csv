@@ -24989,3 +24989,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-03 23:14,1.29742,3,,no,no_trade,Gemini cooldown
 2026-12-03 23:15,1.29722,2,price_above_trend_ema,no,buy,conf 4: Fresh EMA crossover supports upside; though price sits just below EMA50. | 1250 units (reduced for margin)
 2026-12-03 23:16,1.29722,2,price_above_trend_ema,yes,holding,-0.0%
+2026-12-03 23:17,1.29722,2,price_above_trend_ema,yes,holding,-0.0%
