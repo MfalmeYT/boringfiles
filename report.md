@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-03 03:27 UTC)
+# Bot report (generated 2026-12-03 03:28 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-03 03:27 | 1439 | 0 | 0 | 8 | 25 | -9.39 |  |
-| USD/JPY | 12-03 03:27 | 1378 | 3 | 0 | 58 | 31 | -1.14 |  |
-| GBP/USD | 12-03 03:27 | 1378 | 3 | 1 | 52 | 38 | +0.56 |  |
-| EUR/USD | 12-03 03:27 | 1378 | 2 | 0 | 53 | 40 | +0.28 | yes |
-| EUR/GBP | 12-03 03:27 | 1378 | 3 | 0 | 52 | 27 | -0.72 |  |
+| Bitcoin 15m | 12-03 03:28 | 1439 | 0 | 0 | 8 | 25 | -9.39 |  |
+| USD/JPY | 12-03 03:28 | 1378 | 3 | 0 | 58 | 31 | -1.14 |  |
+| GBP/USD | 12-03 03:28 | 1378 | 3 | 1 | 52 | 38 | +0.56 |  |
+| EUR/USD | 12-03 03:28 | 1378 | 2 | 0 | 53 | 40 | +0.28 | yes |
+| EUR/GBP | 12-03 03:28 | 1378 | 3 | 0 | 52 | 27 | -0.72 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 31 trades -0.64%, short 21 trades -0.08%
 
 ## Account (latest hourly snapshot)
-- 2026-12-03 02:29 UTC AlpacaCrypto: balance 931.12, equity 976.13, free 931.12
 - 2026-12-03 02:52 UTC Oanda: balance 719.8771, equity 729.3771, free 512.8771
+- 2026-12-03 03:28 UTC AlpacaCrypto: balance 931.12, equity 975.79, free 931.12
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-02 16:56,GBP/USD,cover,broker,,1.30042,,,,,filled,closed by broker stop/TP; P/L 2.4750
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-03 03:25 price 59323.91 no_trade paused after 3 losses in a row
 - Bitcoin 15m 12-03 03:26 price 59258.96 no_trade paused after 3 losses in a row
 - Bitcoin 15m 12-03 03:27 price 59265.5 no_trade paused after 3 losses in a row
-- USD/JPY 12-03 03:25 price 160.778 no_trade re-entry cooldown
+- Bitcoin 15m 12-03 03:28 price 59281.68 no_trade paused after 3 losses in a row
 - USD/JPY 12-03 03:26 price 160.778 no_trade re-entry cooldown
 - USD/JPY 12-03 03:27 price 160.778 no_trade re-entry cooldown
-- GBP/USD 12-03 03:25 price 1.29831 no_trade re-entry cooldown
+- USD/JPY 12-03 03:28 price 160.778 no_trade re-entry cooldown
 - GBP/USD 12-03 03:26 price 1.29831 no_trade re-entry cooldown
 - GBP/USD 12-03 03:27 price 1.29831 no_trade re-entry cooldown
-- EUR/USD 12-03 03:25 price 1.0826 holding SHORT 0.1%
+- GBP/USD 12-03 03:28 price 1.29831 no_trade re-entry cooldown
 - EUR/USD 12-03 03:26 price 1.0826 holding SHORT 0.1%
 - EUR/USD 12-03 03:27 price 1.0826 holding SHORT 0.1%
-- EUR/GBP 12-03 03:25 price 0.83386 no_trade re-entry cooldown
+- EUR/USD 12-03 03:28 price 1.0826 holding SHORT 0.1%
 - EUR/GBP 12-03 03:26 price 0.83386 no_trade re-entry cooldown
 - EUR/GBP 12-03 03:27 price 0.83386 no_trade re-entry cooldown
+- EUR/GBP 12-03 03:28 price 0.83386 no_trade re-entry cooldown
