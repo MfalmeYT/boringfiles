@@ -24600,3 +24600,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-03 15:42,1.29818,2,fast_above_slow,no,no_trade,no long or short setup
 2026-12-03 15:43,1.29818,2,fast_above_slow,no,no_trade,no long or short setup
 2026-12-03 15:44,1.29818,2,fast_above_slow,no,no_trade,no long or short setup
+2026-12-03 15:45,1.29776,2,price_above_trend_ema,no,buy,conf 4: Fresh bullish crossover with neutral RSI offsets price below EMA50 | 2500 units (reduced for margin)
