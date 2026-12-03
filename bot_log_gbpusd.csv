@@ -24692,3 +24692,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-03 17:14,1.29722,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.1%
 2026-12-03 17:15,1.29725,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.1%
 2026-12-03 17:16,1.29725,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.1%
+2026-12-03 17:17,1.29725,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.1%
