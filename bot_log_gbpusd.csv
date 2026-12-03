@@ -24292,3 +24292,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-03 10:34,1.29802,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-03 10:35,1.29802,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-03 10:36,1.29802,2,rsi_in_short_range,no,short,conf 2: Price is rising with RSI over 50 and no fresh crossover
+2026-12-03 10:37,1.29802,2,rsi_in_short_range,yes,holding,SHORT 0.0%
