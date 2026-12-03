@@ -24378,3 +24378,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-03 12:52,0.83418,3,,no,no_trade,Gemini cooldown
 2026-12-03 12:53,0.83418,3,,no,no_trade,Gemini cooldown
 2026-12-03 12:54,0.83418,3,,no,no_trade,Gemini cooldown
+2026-12-03 12:55,0.83418,3,,no,short,conf 4: Fresh EMA crossover and score 3/3 support short; but RSI near neutral.
