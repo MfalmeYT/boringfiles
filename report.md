@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-03 04:07 UTC)
+# Bot report (generated 2026-12-03 04:08 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-03 04:07 | 1439 | 0 | 0 | 8 | 25 | -9.39 |  |
-| USD/JPY | 12-03 04:07 | 1378 | 3 | 0 | 58 | 31 | -1.14 |  |
-| GBP/USD | 12-03 04:07 | 1378 | 4 | 1 | 52 | 38 | +0.56 | yes |
-| EUR/USD | 12-03 04:07 | 1378 | 2 | 0 | 53 | 40 | +0.28 | yes |
-| EUR/GBP | 12-03 04:07 | 1378 | 3 | 0 | 52 | 27 | -0.72 |  |
+| Bitcoin 15m | 12-03 04:08 | 1439 | 0 | 0 | 8 | 25 | -9.39 |  |
+| USD/JPY | 12-03 04:08 | 1378 | 3 | 0 | 58 | 31 | -1.14 |  |
+| GBP/USD | 12-03 04:08 | 1378 | 4 | 1 | 52 | 38 | +0.56 | yes |
+| EUR/USD | 12-03 04:08 | 1378 | 2 | 0 | 53 | 40 | +0.28 | yes |
+| EUR/GBP | 12-03 04:08 | 1378 | 3 | 0 | 52 | 27 | -0.72 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-03 04:05 price 59348.38 no_trade paused after 3 losses in a row
 - Bitcoin 15m 12-03 04:06 price 59303.57 no_trade paused after 3 losses in a row
 - Bitcoin 15m 12-03 04:07 price 59272.44 no_trade paused after 3 losses in a row
-- USD/JPY 12-03 04:05 price 160.794 no_trade re-entry cooldown
+- Bitcoin 15m 12-03 04:08 price 59330.85 no_trade paused after 3 losses in a row
 - USD/JPY 12-03 04:06 price 160.794 no_trade re-entry cooldown
 - USD/JPY 12-03 04:07 price 160.794 no_trade re-entry cooldown
-- GBP/USD 12-03 04:05 price 1.29716 no_trade re-entry cooldown
+- USD/JPY 12-03 04:08 price 160.794 no_trade re-entry cooldown
 - GBP/USD 12-03 04:06 price 1.29716 no_trade re-entry cooldown
 - GBP/USD 12-03 04:07 price 1.29716 short conf 2: RSI at 19.2 indicates extreme oversold conditions; risking a reversal | 5000 units
-- EUR/USD 12-03 04:05 price 1.08192 holding SHORT 0.2%
+- GBP/USD 12-03 04:08 price 1.29716 holding SHORT -0.0%
 - EUR/USD 12-03 04:06 price 1.08192 holding SHORT 0.2%
 - EUR/USD 12-03 04:07 price 1.08192 holding SHORT 0.2%
-- EUR/GBP 12-03 04:05 price 0.83406 no_trade re-entry cooldown
+- EUR/USD 12-03 04:08 price 1.08192 holding SHORT 0.2%
 - EUR/GBP 12-03 04:06 price 0.83406 no_trade re-entry cooldown
 - EUR/GBP 12-03 04:07 price 0.83406 no_trade re-entry cooldown
+- EUR/GBP 12-03 04:08 price 0.83406 no_trade re-entry cooldown
