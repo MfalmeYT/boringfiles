@@ -25344,3 +25344,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 05:34,160.746,3,,no,no_trade,max 3 open positions reached
 2026-12-04 05:35,160.746,3,,no,short,conf 4: Downtrend intact with high setup score; but RSI nears oversold | 5000 units (reduced for margin)
 2026-12-04 05:36,160.746,3,,yes,holding,SHORT -0.0%
+2026-12-04 05:37,160.746,3,,yes,holding,SHORT -0.0%
