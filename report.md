@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-04 21:32 UTC)
+# Bot report (generated 2026-12-04 21:33 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-04 21:32 | 1395 | 0 | 0 | 8 | 25 | -9.39 |  |
-| USD/JPY | 12-04 21:32 | 1334 | 4 | 0 | 64 | 30 | -1.41 |  |
-| GBP/USD | 12-04 21:32 | 1334 | 4 | 0 | 59 | 36 | +0.19 |  |
-| EUR/USD | 12-04 21:32 | 1334 | 2 | 0 | 58 | 40 | +0.06 |  |
-| EUR/GBP | 12-04 21:32 | 1334 | 3 | 1 | 57 | 28 | -0.70 |  |
+| Bitcoin 15m | 12-04 21:33 | 1395 | 0 | 0 | 8 | 25 | -9.39 |  |
+| USD/JPY | 12-04 21:33 | 1334 | 4 | 0 | 64 | 30 | -1.41 |  |
+| GBP/USD | 12-04 21:33 | 1334 | 4 | 0 | 59 | 36 | +0.19 |  |
+| EUR/USD | 12-04 21:33 | 1334 | 2 | 0 | 58 | 40 | +0.06 |  |
+| EUR/GBP | 12-04 21:33 | 1334 | 3 | 1 | 57 | 28 | -0.70 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-04 21:30 price 47925.81 no_trade score below 2
 - Bitcoin 15m 12-04 21:31 price 47859.62 no_trade score below 2
 - Bitcoin 15m 12-04 21:32 price 47962.5 no_trade score below 2
-- USD/JPY 12-04 21:30 price 160.691 cover WEEKEND FLATTEN (-0.0%)
+- Bitcoin 15m 12-04 21:33 price 48005.93 no_trade score below 2
 - USD/JPY 12-04 21:31 price 160.691 no_trade no new entries before weekend
 - USD/JPY 12-04 21:32 price 160.691 no_trade no new entries before weekend
-- GBP/USD 12-04 21:30 price 1.29898 sell WEEKEND FLATTEN (0.1%)
+- USD/JPY 12-04 21:33 price 160.691 no_trade no new entries before weekend
 - GBP/USD 12-04 21:31 price 1.29898 no_trade no new entries before weekend
 - GBP/USD 12-04 21:32 price 1.29898 no_trade no new entries before weekend
-- EUR/USD 12-04 21:30 price 1.0829 sell WEEKEND FLATTEN (-0.1%)
+- GBP/USD 12-04 21:33 price 1.29898 no_trade no new entries before weekend
 - EUR/USD 12-04 21:31 price 1.0829 no_trade no new entries before weekend
 - EUR/USD 12-04 21:32 price 1.0829 no_trade no new entries before weekend
-- EUR/GBP 12-04 21:30 price 0.83366 no_trade no new entries before weekend
+- EUR/USD 12-04 21:33 price 1.0829 no_trade no new entries before weekend
 - EUR/GBP 12-04 21:31 price 0.83366 no_trade no new entries before weekend
 - EUR/GBP 12-04 21:32 price 0.83366 no_trade no new entries before weekend
+- EUR/GBP 12-04 21:33 price 0.83366 no_trade no new entries before weekend
