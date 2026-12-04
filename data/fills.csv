@@ -309,3 +309,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-04 05:37,GBP/USD,cover,broker,,1.29467,,,,,filled,closed by broker stop/TP; P/L 7.2500
 2026-12-04 06:39,USD/JPY,cover,broker,,160.87,,,,,filled,closed by broker stop/TP; P/L -4.6148
 2026-12-04 08:35,EUR/GBP,buy,3747,0.83508,0.83506,-0.0024,10000.0,,10000,filled,conf 4
+2026-12-04 09:39,USD/JPY,buy,3797,161.056,161.064,0.005,1250.0,,1250,filled,conf 4
