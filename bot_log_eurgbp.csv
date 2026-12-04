@@ -26241,3 +26241,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 21:43,0.83366,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
 2026-12-04 21:44,0.83366,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
 2026-12-04 21:45,0.83366,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
+2026-12-04 21:46,0.83366,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
