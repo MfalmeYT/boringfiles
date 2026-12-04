@@ -1,10 +1,10 @@
-# Status (2026-12-04 21:29 UTC)
-- last bot run: 2026-12-04 21:29 UTC (0 min ago)
-- open now: USD/JPY short, GBP/USD long, EUR/USD long
-- closed trades: 243, win 33%, sum of results -11.10% (sum of %, not account balance)
+# Status (2026-12-04 21:30 UTC)
+- last bot run: 2026-12-04 21:30 UTC (0 min ago)
+- open now: none
+- closed trades: 246, win 33%, sum of results -11.25% (sum of %, not account balance)
 - errors last 24h: 1 (OANDA 401: 0)
-- per market (trades / win% / total after fees): Bitcoin 15m 8/25%/-9.39%; USD/JPY 63/30%/-1.38%; GBP/USD 58/36%/+0.21%; EUR/USD 57/40%/+0.16%; EUR/GBP 57/28%/-0.70%
+- per market (trades / win% / total after fees): Bitcoin 15m 8/25%/-9.39%; USD/JPY 64/30%/-1.41%; GBP/USD 59/36%/+0.19%; EUR/USD 58/40%/+0.06%; EUR/GBP 57/28%/-0.70%
 - 2026-12-04 20:51 UTC AlpacaCrypto: balance 931.12, equity 977.57, free 931.12
 - 2026-12-04 21:09 UTC Oanda: balance 722.9392, equity 728.8377, free 0.0000
-- latest closed: EUR/USD short -0.25%
+- latest closed: USD/JPY short -0.03%
 - full report: https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.md
