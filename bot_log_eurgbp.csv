@@ -25964,3 +25964,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 17:06,0.83356,3,,no,no_trade,Gemini cooldown
 2026-12-04 17:07,0.83356,3,,no,no_trade,Gemini cooldown
 2026-12-04 17:08,0.83356,3,,no,no_trade,Gemini cooldown
+2026-12-04 17:09,0.83356,3,,no,no_trade,max 3 open positions reached
