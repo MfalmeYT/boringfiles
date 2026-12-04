@@ -26293,3 +26293,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 21:28,160.666,3,,yes,holding,SHORT -0.0%
 2026-12-04 21:29,160.666,3,,yes,holding,SHORT -0.0%
 2026-12-04 21:30,160.691,3,,yes,cover,WEEKEND FLATTEN (-0.0%)
+2026-12-04 21:31,160.691,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
