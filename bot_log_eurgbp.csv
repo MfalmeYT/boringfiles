@@ -25010,3 +25010,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 00:27,0.834,3,,no,no_trade,re-entry cooldown
 2026-12-04 00:28,0.834,3,,no,no_trade,re-entry cooldown
 2026-12-04 00:29,0.834,3,,no,no_trade,re-entry cooldown
+2026-12-04 00:30,0.83398,3,,no,buy,conf 3: Price is flat with zero momentum; making exit hit a tossup | 1250 units (reduced for margin)
