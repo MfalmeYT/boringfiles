@@ -25711,3 +25711,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 12:48,0.83438,3,,no,no_trade,re-entry cooldown
 2026-12-04 12:49,0.83438,3,,no,no_trade,re-entry cooldown
 2026-12-04 12:50,0.83438,3,,no,short,conf 4: Downtrend intact with max score; but RSI near oversold risks bounce
+2026-12-04 12:51,0.83438,3,,yes,holding,SHORT -0.0%
