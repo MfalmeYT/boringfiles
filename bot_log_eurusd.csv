@@ -25803,3 +25803,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 13:57,1.08504,0,fast_below_slow|price_below_trend_ema|rsi_in_short_range,yes,holding,SHORT 0.0%
 2026-12-04 13:58,1.08504,0,fast_below_slow|price_below_trend_ema|rsi_in_short_range,yes,holding,SHORT 0.0%
 2026-12-04 13:59,1.08504,0,fast_below_slow|price_below_trend_ema|rsi_in_short_range,yes,holding,SHORT 0.0%
+2026-12-04 14:00,1.08355,0,fast_below_slow|price_below_trend_ema|rsi_in_short_range,yes,holding,SHORT 0.1%
