@@ -25192,3 +25192,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 03:15,1.29604,3,,no,no_trade,re-entry cooldown
 2026-12-04 03:16,1.29604,3,,no,no_trade,re-entry cooldown
 2026-12-04 03:17,1.29604,3,,no,short,conf 4: Downtrend intact with low RSI; but recent momentum shows minor bounce | 5000 units (reduced for margin)
+2026-12-04 03:18,1.29604,3,,yes,holding,SHORT 0.0%
