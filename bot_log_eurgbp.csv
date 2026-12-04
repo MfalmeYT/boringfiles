@@ -25753,3 +25753,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 13:30,0.83502,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,cover,closed by broker stop/TP; P/L -13.3449
 2026-12-04 13:31,0.83421,3,,no,no_trade,re-entry cooldown
 2026-12-04 13:32,0.83421,3,,no,no_trade,re-entry cooldown
+2026-12-04 13:33,0.83421,3,,no,no_trade,re-entry cooldown
