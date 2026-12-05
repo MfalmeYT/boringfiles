@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-05 15:49 UTC)
+# Bot report (generated 2026-12-05 15:50 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-05 15:49 | 1440 | 0 | 0 | 8 | 25 | -9.39 |  |
-| USD/JPY | 12-04 21:58 | 369 | 1 | 0 | 64 | 30 | -1.41 |  |
-| GBP/USD | 12-04 21:58 | 369 | 0 | 0 | 59 | 36 | +0.19 |  |
-| EUR/USD | 12-04 21:58 | 369 | 1 | 0 | 58 | 40 | +0.06 |  |
-| EUR/GBP | 12-04 21:58 | 369 | 0 | 0 | 57 | 28 | -0.70 |  |
+| Bitcoin 15m | 12-05 15:50 | 1440 | 0 | 0 | 8 | 25 | -9.39 |  |
+| USD/JPY | 12-04 21:58 | 368 | 1 | 0 | 64 | 30 | -1.41 |  |
+| GBP/USD | 12-04 21:58 | 368 | 0 | 0 | 59 | 36 | +0.19 |  |
+| EUR/USD | 12-04 21:58 | 368 | 1 | 0 | 58 | 40 | +0.06 |  |
+| EUR/GBP | 12-04 21:58 | 368 | 0 | 0 | 57 | 28 | -0.70 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 34 trades -0.54%, short 23 trades -0.16%
 
 ## Account (latest hourly snapshot)
-- 2026-12-05 14:51 UTC Oanda: balance 729.7596, equity 729.7596, free 729.7596
 - 2026-12-05 15:32 UTC AlpacaCrypto: balance 931.12, equity 977.43, free 931.12
+- 2026-12-05 15:50 UTC Oanda: balance 729.7596, equity 729.7596, free 729.7596
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-04 13:42,EUR/USD,short,3821,1.0805,1.08512,0.4276,10000.0,,10000,filled,conf 4
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-05 15:47 price 42490.0 no_trade score below 2
 - Bitcoin 15m 12-05 15:48 price 42510.3 no_trade score below 2
 - Bitcoin 15m 12-05 15:49 price 42377.85 no_trade score below 2
+- Bitcoin 15m 12-05 15:50 price 42354.07 no_trade score below 2
 - USD/JPY 12-04 21:56 price 160.748 no_trade no new entries before weekend
 - USD/JPY 12-04 21:57 price 160.748 no_trade no new entries before weekend
 - USD/JPY 12-04 21:58 price 160.748 no_trade no new entries before weekend
