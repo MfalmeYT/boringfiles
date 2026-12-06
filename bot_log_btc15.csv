@@ -23808,3 +23808,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-06 12:49,46744.53,2,rsi_in_range,no,no_trade,Gemini cooldown
 2026-12-06 12:50,46812.83,2,rsi_in_range,no,no_trade,Gemini cooldown
 2026-12-06 12:51,46717.82,2,rsi_in_range,no,no_trade,Gemini cooldown
+2026-12-06 12:52,46620.56,2,rsi_in_range,no,no_trade,Gemini cooldown
