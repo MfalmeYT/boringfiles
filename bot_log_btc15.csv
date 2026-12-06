@@ -23789,3 +23789,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-06 12:30,45753.97,2,rsi_in_range,no,no_trade,1Hour trend not up
 2026-12-06 12:31,45835.25,2,rsi_in_range,no,gemini_hold,conf 2: RSI extremely overbought at 81.8 after a steep upward spike
 2026-12-06 12:32,46402.02,2,rsi_in_range,no,no_trade,Gemini cooldown
+2026-12-06 12:33,46373.01,2,rsi_in_range,no,no_trade,Gemini cooldown
