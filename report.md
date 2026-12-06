@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-06 23:05 UTC)
+# Bot report (generated 2026-12-06 23:06 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-06 23:05 | 1438 | 1 | 0 | 8 | 25 | -9.39 | yes |
-| USD/JPY | 12-06 23:05 | 6 | 1 | 0 | 64 | 30 | -1.41 | yes |
-| GBP/USD | 12-06 23:05 | 6 | 0 | 0 | 59 | 36 | +0.19 |  |
-| EUR/USD | 12-06 23:05 | 6 | 1 | 0 | 58 | 40 | +0.06 | yes |
-| EUR/GBP | 12-06 23:05 | 6 | 0 | 0 | 57 | 28 | -0.70 |  |
+| Bitcoin 15m | 12-06 23:06 | 1438 | 1 | 0 | 8 | 25 | -9.39 | yes |
+| USD/JPY | 12-06 23:06 | 7 | 1 | 0 | 64 | 30 | -1.41 | yes |
+| GBP/USD | 12-06 23:06 | 7 | 0 | 0 | 59 | 36 | +0.19 |  |
+| EUR/USD | 12-06 23:06 | 7 | 1 | 0 | 58 | 40 | +0.06 | yes |
+| EUR/GBP | 12-06 23:06 | 7 | 0 | 0 | 57 | 28 | -0.70 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-06 23:03 price 45915.35 holding -0.7%
 - Bitcoin 15m 12-06 23:04 price 45897.55 holding -0.7%
 - Bitcoin 15m 12-06 23:05 price 46019.04 holding -0.5%
-- USD/JPY 12-06 23:03 price 160.691 buy conf 4: Short-term momentum is bullish; but longer 50-EMA caps upside.
+- Bitcoin 15m 12-06 23:06 price 46102.6 holding -0.3%
 - USD/JPY 12-06 23:04 price 160.691 holding -0.0%
 - USD/JPY 12-06 23:05 price 160.691 holding -0.0%
-- GBP/USD 12-06 23:03 price 1.29852 no_trade spread 0.00055 too wide vs target
+- USD/JPY 12-06 23:06 price 160.691 holding -0.0%
 - GBP/USD 12-06 23:04 price 1.29852 no_trade max 3 open positions reached
 - GBP/USD 12-06 23:05 price 1.29852 no_trade max 3 open positions reached
-- EUR/USD 12-06 23:03 price 1.08225 short conf 4: Downtrend intact with decent score; though momentum is slightly slowing
+- GBP/USD 12-06 23:06 price 1.29852 no_trade max 3 open positions reached
 - EUR/USD 12-06 23:04 price 1.08225 holding SHORT -0.0%
 - EUR/USD 12-06 23:05 price 1.08225 holding SHORT -0.0%
-- EUR/GBP 12-06 23:03 price 0.83342 no_trade max 3 open positions reached
+- EUR/USD 12-06 23:06 price 1.08225 holding SHORT -0.0%
 - EUR/GBP 12-06 23:04 price 0.83342 no_trade max 3 open positions reached
 - EUR/GBP 12-06 23:05 price 0.83342 no_trade max 3 open positions reached
+- EUR/GBP 12-06 23:06 price 0.83342 no_trade max 3 open positions reached
