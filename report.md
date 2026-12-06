@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-06 12:30 UTC)
+# Bot report (generated 2026-12-06 12:31 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-06 12:30 | 1438 | 0 | 0 | 8 | 25 | -9.39 |  |
+| Bitcoin 15m | 12-06 12:31 | 1438 | 0 | 0 | 8 | 25 | -9.39 |  |
 | USD/JPY | 12-04 21:58 | 0 | 0 | 0 | 64 | 30 | -1.41 |  |
 | GBP/USD | 12-04 21:58 | 0 | 0 | 0 | 59 | 36 | +0.19 |  |
 | EUR/USD | 12-04 21:58 | 0 | 0 | 0 | 58 | 40 | +0.06 |  |
@@ -78,11 +78,11 @@
 - 2026-12-04 21:30,EUR/USD,sell,3886,1.0829,1.08285,-0.0046,1250.0,1250.0,,filled,WEEKEND FLATTEN (-0.1%)
 
 ## Recent Gemini decisions
-- 2026-12-04 12:50,EUR/GBP,short,short,0.83438,0.00015,0.834626,0.834831,0.834706,41.0,0.000351,3,4,a 0.13% fall (take profit) or a 0.08% rise (stop loss); set from recent volatility,Downtrend intact wi
 - 2026-12-04 13:42,EUR/USD,short,short,1.0805,0.00015,1.080313,1.080349,1.08067,51.0,0.000617,3,4,a 0.17% fall (take profit) or a 0.11% rise (stop loss); set from recent volatility,Score is 3/3; but fla
 - 2026-12-04 14:23,GBP/USD,buy,long,1.29924,0.0002,1.29701,1.295639,1.295293,67.2,0.001222,3,4,+0.28% (take profit) or -0.19% (stop loss); set from recent volatility,Uptrend intact; but price slightly e
 - 2026-12-04 16:30,USD/JPY,short,short,160.635,0.014,160.6204,160.725,160.8183,42.5,0.1265,3,4,a 0.24% fall (take profit) or a 0.16% rise (stop loss); set from recent volatility,Favorable alignment and 
 - 2026-12-04 17:09,EUR/USD,buy,long,1.08404,0.00015,1.083598,1.082794,1.081935,61.0,0.000941,3,4,+0.26% (take profit) or -0.17% (stop loss); set from recent volatility,Solid uptrend alignment; but momen
+- 2026-12-06 12:31,Bitcoin 15m,gemini_hold,long,45835.25,10.61,45207.386,44755.491,44246.453,81.8,335.955,2,2,+3.00% (take profit) or -2.00% (stop loss),RSI extremely overbought at 81.8 after a steep up
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-06 12:28 price 45399.81 no_trade 1Hour trend not up
 - Bitcoin 15m 12-06 12:29 price 45510.21 no_trade 1Hour trend not up
 - Bitcoin 15m 12-06 12:30 price 45753.97 no_trade 1Hour trend not up
+- Bitcoin 15m 12-06 12:31 price 45835.25 gemini_hold conf 2: RSI extremely overbought at 81.8 after a steep upward spike
 - USD/JPY 12-04 21:56 price 160.748 no_trade no new entries before weekend
 - USD/JPY 12-04 21:57 price 160.748 no_trade no new entries before weekend
 - USD/JPY 12-04 21:58 price 160.748 no_trade no new entries before weekend
