@@ -23817,3 +23817,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-06 12:58,46672.77,2,rsi_in_range,no,no_trade,Gemini cooldown
 2026-12-06 12:59,46569.82,2,rsi_in_range,no,no_trade,Gemini cooldown
 2026-12-06 13:00,46450.3,2,rsi_in_range,no,no_trade,Gemini cooldown
+2026-12-06 13:01,46281.05,3,,no,buy,conf 4: Strong uptrend intact despite recent mild pull-back from peak

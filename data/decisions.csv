@@ -166,3 +166,4 @@ time_utc,market,action,side,price,spread,ema_fast,ema_slow,ema_trend,rsi,atr,sco
 2026-12-04 17:09,EUR/USD,buy,long,1.08404,0.00015,1.083598,1.082794,1.081935,61.0,0.000941,3,4,+0.26% (take profit) or -0.17% (stop loss); set from recent volatility,Solid uptrend alignment; but momentum is flat near recent highs
 2026-12-06 12:31,Bitcoin 15m,gemini_hold,long,45835.25,10.61,45207.386,44755.491,44246.453,81.8,335.955,2,2,+3.00% (take profit) or -2.00% (stop loss),RSI extremely overbought at 81.8 after a steep upward spike
 2026-12-06 12:46,Bitcoin 15m,gemini_hold,long,46993.97,10.291,45770.462,45065.217,44389.179,85.3,427.258,2,2,+3.00% (take profit) or -2.00% (stop loss),Extremely overbought RSI 85.3 after parabolic move signals exhaustion risk
+2026-12-06 13:01,Bitcoin 15m,buy,long,46281.05,14.004,45785.449,45130.694,44431.0,69.7,442.848,3,4,+3.00% (take profit) or -2.00% (stop loss),Strong uptrend intact despite recent mild pull-back from peak
