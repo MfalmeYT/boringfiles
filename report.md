@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-06 23:01 UTC)
+# Bot report (generated 2026-12-06 23:02 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-06 23:01 | 1438 | 1 | 0 | 8 | 25 | -9.39 | yes |
-| USD/JPY | 12-06 23:01 | 2 | 0 | 0 | 64 | 30 | -1.41 |  |
-| GBP/USD | 12-06 23:01 | 2 | 0 | 0 | 59 | 36 | +0.19 |  |
-| EUR/USD | 12-06 23:01 | 2 | 0 | 0 | 58 | 40 | +0.06 |  |
-| EUR/GBP | 12-06 23:01 | 2 | 0 | 0 | 57 | 28 | -0.70 |  |
+| Bitcoin 15m | 12-06 23:02 | 1438 | 1 | 0 | 8 | 25 | -9.39 | yes |
+| USD/JPY | 12-06 23:02 | 3 | 0 | 0 | 64 | 30 | -1.41 |  |
+| GBP/USD | 12-06 23:02 | 3 | 0 | 0 | 59 | 36 | +0.19 |  |
+| EUR/USD | 12-06 23:02 | 3 | 0 | 0 | 58 | 40 | +0.06 |  |
+| EUR/GBP | 12-06 23:02 | 3 | 0 | 0 | 57 | 28 | -0.70 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-06 22:59 price 45786.01 holding -1.0%
 - Bitcoin 15m 12-06 23:00 price 45776.36 holding -1.0%
 - Bitcoin 15m 12-06 23:01 price 45848.71 holding -0.8%
-- USD/JPY 12-04 21:58 price 160.748 no_trade no new entries before weekend
+- Bitcoin 15m 12-06 23:02 price 45778.98 holding -1.0%
 - USD/JPY 12-06 23:00 price 160.691 no_trade spread 0.114 too wide vs target
 - USD/JPY 12-06 23:01 price 160.691 no_trade spread 0.060 too wide vs target
-- GBP/USD 12-04 21:58 price 1.29866 no_trade no new entries before weekend
+- USD/JPY 12-06 23:02 price 160.691 no_trade spread 0.050 too wide vs target
 - GBP/USD 12-06 23:00 price 1.29852 no_trade spread 0.00097 too wide vs target
 - GBP/USD 12-06 23:01 price 1.29852 no_trade spread 0.00058 too wide vs target
-- EUR/USD 12-04 21:58 price 1.0826 no_trade no new entries before weekend
+- GBP/USD 12-06 23:02 price 1.29852 no_trade spread 0.00051 too wide vs target
 - EUR/USD 12-06 23:00 price 1.08225 no_trade spread 0.00066 too wide vs target
 - EUR/USD 12-06 23:01 price 1.08225 no_trade spread 0.00045 too wide vs target
-- EUR/GBP 12-04 21:58 price 0.83366 no_trade no new entries before weekend
+- EUR/USD 12-06 23:02 price 1.08225 no_trade spread 0.00037 too wide vs target
 - EUR/GBP 12-06 23:00 price 0.83342 no_trade spread 0.00064 too wide vs target
 - EUR/GBP 12-06 23:01 price 0.83342 no_trade spread 0.00048 too wide vs target
+- EUR/GBP 12-06 23:02 price 0.83342 no_trade spread 0.00030 too wide vs target
