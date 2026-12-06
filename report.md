@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-06 10:12 UTC)
+# Bot report (generated 2026-12-06 10:13 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-06 10:12 | 1438 | 0 | 0 | 8 | 25 | -9.39 |  |
+| Bitcoin 15m | 12-06 10:13 | 1438 | 0 | 0 | 8 | 25 | -9.39 |  |
 | USD/JPY | 12-04 21:58 | 0 | 0 | 0 | 64 | 30 | -1.41 |  |
 | GBP/USD | 12-04 21:58 | 0 | 0 | 0 | 59 | 36 | +0.19 |  |
 | EUR/USD | 12-04 21:58 | 0 | 0 | 0 | 58 | 40 | +0.06 |  |
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 34 trades -0.54%, short 23 trades -0.16%
 
 ## Account (latest hourly snapshot)
-- 2026-12-06 09:14 UTC AlpacaCrypto: balance 931.12, equity 977.01, free 931.12
 - 2026-12-06 09:32 UTC Oanda: balance 729.7596, equity 729.7596, free 729.7596
+- 2026-12-06 10:13 UTC AlpacaCrypto: balance 931.12, equity 977.06, free 931.12
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-04 13:42,EUR/USD,short,3821,1.0805,1.08512,0.4276,10000.0,,10000,filled,conf 4
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-06 10:10 price 44719.73 no_trade 1Hour trend not up
 - Bitcoin 15m 12-06 10:11 price 44618.1 no_trade 1Hour trend not up
 - Bitcoin 15m 12-06 10:12 price 44627.19 no_trade 1Hour trend not up
+- Bitcoin 15m 12-06 10:13 price 44692.9 no_trade 1Hour trend not up
 - USD/JPY 12-04 21:56 price 160.748 no_trade no new entries before weekend
 - USD/JPY 12-04 21:57 price 160.748 no_trade no new entries before weekend
 - USD/JPY 12-04 21:58 price 160.748 no_trade no new entries before weekend
