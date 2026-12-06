@@ -23724,3 +23724,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-06 11:25,45037.98,2,rsi_in_range,no,no_trade,1Hour trend not up
 2026-12-06 11:26,45025.97,2,rsi_in_range,no,no_trade,1Hour trend not up
 2026-12-06 11:27,44933.46,2,rsi_in_range,no,no_trade,1Hour trend not up
+2026-12-06 11:28,45021.88,2,rsi_in_range,no,no_trade,1Hour trend not up
