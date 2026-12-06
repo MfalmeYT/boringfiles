@@ -23804,3 +23804,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-06 12:45,47128.03,2,rsi_in_range,no,no_trade,Gemini cooldown
 2026-12-06 12:46,46993.97,2,rsi_in_range,no,gemini_hold,conf 2: Extremely overbought RSI 85.3 after parabolic move signals exhaustion risk
 2026-12-06 12:47,46853.2,2,rsi_in_range,no,no_trade,Gemini cooldown
+2026-12-06 12:48,46745.51,2,rsi_in_range,no,no_trade,Gemini cooldown
