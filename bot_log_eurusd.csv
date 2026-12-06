@@ -26277,3 +26277,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-04 21:56,1.0826,2,fast_above_slow,no,no_trade,no new entries before weekend
 2026-12-04 21:57,1.0826,2,fast_above_slow,no,no_trade,no new entries before weekend
 2026-12-04 21:58,1.0826,2,fast_above_slow,no,no_trade,no new entries before weekend
+2026-12-06 23:00,1.08225,3,,no,no_trade,spread 0.00066 too wide vs target

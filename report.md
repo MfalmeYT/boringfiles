@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-06 22:59 UTC)
+# Bot report (generated 2026-12-06 23:00 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-06 22:59 | 1438 | 1 | 0 | 8 | 25 | -9.39 | yes |
-| USD/JPY | 12-04 21:58 | 0 | 0 | 0 | 64 | 30 | -1.41 |  |
-| GBP/USD | 12-04 21:58 | 0 | 0 | 0 | 59 | 36 | +0.19 |  |
-| EUR/USD | 12-04 21:58 | 0 | 0 | 0 | 58 | 40 | +0.06 |  |
-| EUR/GBP | 12-04 21:58 | 0 | 0 | 0 | 57 | 28 | -0.70 |  |
+| Bitcoin 15m | 12-06 23:00 | 1438 | 1 | 0 | 8 | 25 | -9.39 | yes |
+| USD/JPY | 12-06 23:00 | 1 | 0 | 0 | 64 | 30 | -1.41 |  |
+| GBP/USD | 12-06 23:00 | 1 | 0 | 0 | 59 | 36 | +0.19 |  |
+| EUR/USD | 12-06 23:00 | 1 | 0 | 0 | 58 | 40 | +0.06 |  |
+| EUR/GBP | 12-06 23:00 | 1 | 0 | 0 | 57 | 28 | -0.70 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 34 trades -0.54%, short 23 trades -0.16%
 
 ## Account (latest hourly snapshot)
-- 2026-12-06 22:01 UTC AlpacaCrypto: balance 887, equity 977.57, free 887
 - 2026-12-06 22:19 UTC Oanda: balance 729.7596, equity 729.7596, free 729.7596
+- 2026-12-06 23:00 UTC AlpacaCrypto: balance 887, equity 976.67, free 887
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-04 14:09,EUR/USD,cover,broker,,1.08321,,,,,filled,closed by broker stop/TP; P/L 19.1000
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-06 22:57 price 45761.06 holding -1.0%
 - Bitcoin 15m 12-06 22:58 price 45764.61 holding -1.0%
 - Bitcoin 15m 12-06 22:59 price 45786.01 holding -1.0%
-- USD/JPY 12-04 21:56 price 160.748 no_trade no new entries before weekend
+- Bitcoin 15m 12-06 23:00 price 45776.36 holding -1.0%
 - USD/JPY 12-04 21:57 price 160.748 no_trade no new entries before weekend
 - USD/JPY 12-04 21:58 price 160.748 no_trade no new entries before weekend
-- GBP/USD 12-04 21:56 price 1.29866 no_trade no new entries before weekend
+- USD/JPY 12-06 23:00 price 160.691 no_trade spread 0.114 too wide vs target
 - GBP/USD 12-04 21:57 price 1.29866 no_trade no new entries before weekend
 - GBP/USD 12-04 21:58 price 1.29866 no_trade no new entries before weekend
-- EUR/USD 12-04 21:56 price 1.0826 no_trade no new entries before weekend
+- GBP/USD 12-06 23:00 price 1.29852 no_trade spread 0.00097 too wide vs target
 - EUR/USD 12-04 21:57 price 1.0826 no_trade no new entries before weekend
 - EUR/USD 12-04 21:58 price 1.0826 no_trade no new entries before weekend
-- EUR/GBP 12-04 21:56 price 0.83366 no_trade no new entries before weekend
+- EUR/USD 12-06 23:00 price 1.08225 no_trade spread 0.00066 too wide vs target
 - EUR/GBP 12-04 21:57 price 0.83366 no_trade no new entries before weekend
 - EUR/GBP 12-04 21:58 price 0.83366 no_trade no new entries before weekend
+- EUR/GBP 12-06 23:00 price 0.83342 no_trade spread 0.00064 too wide vs target
