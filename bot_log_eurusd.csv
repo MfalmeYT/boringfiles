@@ -26281,3 +26281,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-06 23:01,1.08225,3,,no,no_trade,spread 0.00045 too wide vs target
 2026-12-06 23:02,1.08225,3,,no,no_trade,spread 0.00037 too wide vs target
 2026-12-06 23:03,1.08225,3,,no,short,conf 4: Downtrend intact with decent score; though momentum is slightly slowing
+2026-12-06 23:04,1.08225,3,,yes,holding,SHORT -0.0%
