@@ -26380,3 +26380,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 00:11,1.29844,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-07 00:12,1.29844,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-07 00:13,1.29844,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
+2026-12-07 00:14,1.29844,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
