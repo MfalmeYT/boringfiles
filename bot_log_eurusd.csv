@@ -26675,3 +26675,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 05:35,1.08254,2,price_below_trend_ema,no,no_trade,Gemini cooldown
 2026-12-07 05:36,1.08254,2,price_below_trend_ema,no,no_trade,Gemini cooldown
 2026-12-07 05:37,1.08254,2,price_below_trend_ema,no,no_trade,Gemini cooldown
+2026-12-07 05:38,1.08254,2,price_below_trend_ema,no,no_trade,Gemini cooldown
