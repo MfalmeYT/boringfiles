@@ -26965,3 +26965,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 09:41,160.502,3,,no,no_trade,re-entry cooldown
 2026-12-07 09:42,160.502,3,,no,no_trade,re-entry cooldown
 2026-12-07 09:43,160.502,3,,no,no_trade,re-entry cooldown
+2026-12-07 09:44,160.502,3,,no,short,conf 5: Strong downtrend across EMAs and low RSI support further fall | 5000 units (reduced for margin)
