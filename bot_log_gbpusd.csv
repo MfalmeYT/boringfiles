@@ -27115,3 +27115,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 12:26,1.29982,3,,no,no_trade,max 3 open positions reached
 2026-12-07 12:27,1.29982,3,,no,no_trade,max 3 open positions reached
 2026-12-07 12:28,1.29982,3,,no,no_trade,max 3 open positions reached
+2026-12-07 12:29,1.29982,3,,no,buy,conf 3: Price below fast EMAs and RSI neutral; trend lacks strong momentum | 2500 units (reduced for margin)
