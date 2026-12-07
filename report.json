@@ -1,33 +1,33 @@
 {
- "generated_utc": "2026-12-07 05:11",
+ "generated_utc": "2026-12-07 05:12",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-07 05:11",
+   "last_run_utc": "2026-12-07 05:12",
    "runs_24h": 1439,
    "entries_24h": 1,
    "errors_24h": 0,
-   "closed_trades": 8,
-   "win_pct": 25,
-   "total_pct_after_fees": -9.39,
-   "open": "long",
-   "closed_today": 0,
-   "result_today_pct": 0,
+   "closed_trades": 9,
+   "win_pct": 33,
+   "total_pct_after_fees": -6.88,
+   "open": null,
+   "closed_today": 1,
+   "result_today_pct": 2.51,
    "entries_today": 0,
    "last_trades_pct": [
-    -2.45,
     2.73,
     -2.64,
     -2.46,
-    -2.64
+    -2.64,
+    2.51
    ]
   },
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-07 05:11",
-   "runs_24h": 372,
+   "last_run_utc": "2026-12-07 05:12",
+   "runs_24h": 373,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 65,
@@ -48,8 +48,8 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-07 05:11",
-   "runs_24h": 372,
+   "last_run_utc": "2026-12-07 05:12",
+   "runs_24h": 373,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 59,
@@ -70,8 +70,8 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-07 05:11",
-   "runs_24h": 372,
+   "last_run_utc": "2026-12-07 05:12",
+   "runs_24h": 373,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 59,
@@ -92,8 +92,8 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-07 05:11",
-   "runs_24h": 372,
+   "last_run_utc": "2026-12-07 05:12",
+   "runs_24h": 373,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 57,
@@ -115,7 +115,7 @@
  "oanda_401_24h": 0,
  "errors_24h": [],
  "account": {
-  "Oanda": "2026-12-07 04:13 UTC Oanda: balance 712.7660, equity 715.4479, free 12.0267",
-  "AlpacaCrypto": "2026-12-07 04:54 UTC AlpacaCrypto: balance 887, equity 977.79, free 887"
+  "AlpacaCrypto": "2026-12-07 04:54 UTC AlpacaCrypto: balance 887, equity 977.79, free 887",
+  "Oanda": "2026-12-07 05:12 UTC Oanda: balance 712.7660, equity 716.2921, free 13.0871"
  }
 }
