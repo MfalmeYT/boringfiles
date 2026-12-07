@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-07 23:51 UTC)
+# Bot report (generated 2026-12-07 23:52 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-07 23:51 | 1420 | 2 | 0 | 10 | 30 | -9.47 | yes |
-| USD/JPY | 12-07 23:51 | 1359 | 3 | 2 | 67 | 30 | -1.37 | yes |
-| GBP/USD | 12-07 23:51 | 1359 | 4 | 2 | 63 | 33 | -0.08 |  |
-| EUR/USD | 12-07 23:51 | 1359 | 3 | 0 | 61 | 39 | +0.10 | yes |
-| EUR/GBP | 12-07 23:51 | 1359 | 2 | 1 | 59 | 27 | -0.80 |  |
+| Bitcoin 15m | 12-07 23:52 | 1420 | 2 | 0 | 10 | 30 | -9.47 | yes |
+| USD/JPY | 12-07 23:52 | 1359 | 3 | 2 | 67 | 30 | -1.37 | yes |
+| GBP/USD | 12-07 23:52 | 1359 | 4 | 2 | 63 | 33 | -0.08 |  |
+| EUR/USD | 12-07 23:52 | 1359 | 3 | 0 | 61 | 39 | +0.10 | yes |
+| EUR/GBP | 12-07 23:52 | 1359 | 2 | 1 | 59 | 27 | -0.80 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -94,18 +94,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-07 23:49 price 47651.42 holding -0.9%
 - Bitcoin 15m 12-07 23:50 price 47705.68 holding -0.8%
 - Bitcoin 15m 12-07 23:51 price 47547.23 holding -1.1%
-- USD/JPY 12-07 23:49 price 160.36 holding -0.0%
+- Bitcoin 15m 12-07 23:52 price 47497.93 holding -1.2%
 - USD/JPY 12-07 23:50 price 160.36 holding -0.0%
 - USD/JPY 12-07 23:51 price 160.36 holding -0.0%
-- GBP/USD 12-07 23:49 price 1.29959 no_trade max 3 open positions reached
+- USD/JPY 12-07 23:52 price 160.36 holding -0.0%
 - GBP/USD 12-07 23:50 price 1.29959 no_trade max 3 open positions reached
 - GBP/USD 12-07 23:51 price 1.29959 no_trade max 3 open positions reached
-- EUR/USD 12-07 23:49 price 1.08688 holding 0.0%
+- GBP/USD 12-07 23:52 price 1.29959 no_trade max 3 open positions reached
 - EUR/USD 12-07 23:50 price 1.08688 holding 0.0%
 - EUR/USD 12-07 23:51 price 1.08688 holding 0.0%
-- EUR/GBP 12-07 23:49 price 0.83631 no_trade re-entry cooldown
+- EUR/USD 12-07 23:52 price 1.08688 holding 0.0%
 - EUR/GBP 12-07 23:50 price 0.83631 no_trade re-entry cooldown
 - EUR/GBP 12-07 23:51 price 0.83631 no_trade re-entry cooldown
+- EUR/GBP 12-07 23:52 price 0.83631 no_trade re-entry cooldown
