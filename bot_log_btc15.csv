@@ -25205,3 +25205,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 12:07,47353.95,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.8%
 2026-12-07 12:08,47319.19,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.8%
 2026-12-07 12:09,47345.99,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.8%
+2026-12-07 12:10,47322.54,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.8%
