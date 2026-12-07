@@ -26878,3 +26878,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 08:29,1.30079,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-07 08:30,1.30131,2,rsi_in_range,no,buy,conf 2: RSI overbought at 77.1 signals an exhausted upward spike | 2500 units (reduced for margin)
 2026-12-07 08:31,1.30131,2,rsi_in_range,yes,holding,-0.0%
+2026-12-07 08:32,1.30131,2,rsi_in_range,yes,holding,-0.0%
