@@ -26448,3 +26448,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 01:04,160.758,3,,yes,holding,0.0%
 2026-12-07 01:05,160.758,3,,yes,holding,0.0%
 2026-12-07 01:06,160.758,3,,yes,holding,0.0%
+2026-12-07 01:07,160.62,3,,no,sell,closed by broker stop/TP; P/L -7.2936
