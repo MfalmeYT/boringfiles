@@ -13,9 +13,9 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-07 09:45 | 1438 | 2 | 0 | 9 | 33 | -6.88 | yes |
-| USD/JPY | 12-07 09:45 | 646 | 3 | 2 | 66 | 29 | -1.53 | yes |
-| GBP/USD | 12-07 09:45 | 646 | 2 | 2 | 61 | 34 | +0.10 |  |
+| Bitcoin 15m | 12-07 09:46 | 1438 | 2 | 0 | 9 | 33 | -6.88 | yes |
+| USD/JPY | 12-07 09:46 | 646 | 3 | 2 | 66 | 29 | -1.53 | yes |
+| GBP/USD | 12-07 09:46 | 646 | 2 | 2 | 61 | 34 | +0.10 |  |
 | EUR/USD | 12-07 09:46 | 646 | 3 | 0 | 60 | 38 | -0.05 | yes |
 | EUR/GBP | 12-07 09:46 | 646 | 1 | 1 | 58 | 28 | -0.71 |  |
 
@@ -96,13 +96,13 @@
 ## Latest log rows
 - Bitcoin 15m 12-07 09:43 price 48197.01 holding -0.0%
 - Bitcoin 15m 12-07 09:44 price 48178.74 holding -0.0%
-- Bitcoin 15m 12-07 09:45 price 48124.83 holding -0.2%
+- Bitcoin 15m 12-07 09:46 price 48191.59 holding -0.0%
 - USD/JPY 12-07 09:43 price 160.502 no_trade re-entry cooldown
 - USD/JPY 12-07 09:44 price 160.502 short conf 5: Strong downtrend across EMAs and low RSI support further fall | 5000 units (reduce
-- USD/JPY 12-07 09:45 price 160.53 holding SHORT -0.0%
+- USD/JPY 12-07 09:46 price 160.53 holding SHORT -0.0%
 - GBP/USD 12-07 09:43 price 1.30085 no_trade re-entry cooldown
 - GBP/USD 12-07 09:44 price 1.30085 no_trade re-entry cooldown
-- GBP/USD 12-07 09:45 price 1.30024 no_trade re-entry cooldown
+- GBP/USD 12-07 09:46 price 1.30024 no_trade re-entry cooldown
 - EUR/USD 12-07 09:43 price 1.08555 holding -0.0%
 - EUR/USD 12-07 09:44 price 1.08555 holding -0.0%
 - EUR/USD 12-07 09:46 price 1.08533 holding -0.0%
