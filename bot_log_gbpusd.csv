@@ -26429,3 +26429,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 01:00,1.29868,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-07 01:01,1.29868,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-07 01:02,1.29868,2,price_below_trend_ema,no,short,conf 3: Mixed EMAs; neutral RSI; and flat recent price action show no trend. | 2500 units (reduced for margin)
+2026-12-07 01:03,1.29868,2,price_below_trend_ema,yes,holding,SHORT 0.0%
