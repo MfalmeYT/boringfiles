@@ -27326,3 +27326,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 15:57,1.2998,2,price_below_trend_ema,no,no_trade,re-entry cooldown
 2026-12-07 15:58,1.2998,2,price_below_trend_ema,no,no_trade,re-entry cooldown
 2026-12-07 15:59,1.2998,2,price_below_trend_ema,no,no_trade,re-entry cooldown
+2026-12-07 16:00,1.29947,2,price_below_trend_ema,no,short,conf 3: Price sits above EMA50 and EMA9 lies above EMA21; counter-trend. | 5000 units (reduced for margin)
