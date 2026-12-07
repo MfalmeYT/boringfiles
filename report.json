@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-07 07:02",
+ "generated_utc": "2026-12-07 07:03",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-07 07:02",
-   "runs_24h": 1438,
+   "last_run_utc": "2026-12-07 07:03",
+   "runs_24h": 1439,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 9,
@@ -26,10 +26,10 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-07 07:02",
-   "runs_24h": 482,
+   "last_run_utc": "2026-12-07 07:03",
+   "runs_24h": 484,
    "entries_24h": 2,
-   "errors_24h": 0,
+   "errors_24h": 1,
    "closed_trades": 66,
    "win_pct": 29,
    "total_pct_after_fees": -1.53,
@@ -48,8 +48,8 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-07 07:02",
-   "runs_24h": 482,
+   "last_run_utc": "2026-12-07 07:03",
+   "runs_24h": 484,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 60,
@@ -70,8 +70,8 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-07 07:02",
-   "runs_24h": 482,
+   "last_run_utc": "2026-12-07 07:03",
+   "runs_24h": 484,
    "entries_24h": 2,
    "errors_24h": 0,
    "closed_trades": 60,
@@ -92,8 +92,8 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-07 07:02",
-   "runs_24h": 482,
+   "last_run_utc": "2026-12-07 07:03",
+   "runs_24h": 484,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 57,
@@ -113,7 +113,13 @@
   }
  ],
  "oanda_401_24h": 0,
- "errors_24h": [],
+ "errors_24h": [
+  {
+   "market": "USD/JPY",
+   "text": "OANDA candles 504: temporary gateway error (HTML page)",
+   "count": 1
+  }
+ ],
  "account": {
   "Oanda": "2026-12-07 06:11 UTC Oanda: balance 712.3660, equity 714.2800, free 21.0725",
   "AlpacaCrypto": "2026-12-07 06:52 UTC AlpacaCrypto: balance 932.19, equity 977.91, free 932.19"
