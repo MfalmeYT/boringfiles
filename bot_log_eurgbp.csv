@@ -27019,3 +27019,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-07 11:42,0.83621,2,rsi_in_range,no,no_trade,max 3 open positions reached
 2026-12-07 11:43,0.83621,2,rsi_in_range,no,no_trade,max 3 open positions reached
 2026-12-07 11:44,0.83621,2,rsi_in_range,no,buy,conf 2: RSI at 85.9 indicates an overbought; exhausted price spike | 5000 units (reduced for margin)
+2026-12-07 11:45,0.83619,2,rsi_in_range,yes,holding,-0.0%
