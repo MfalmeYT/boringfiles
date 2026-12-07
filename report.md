@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-07 14:44 UTC)
+# Bot report (generated 2026-12-07 14:45 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-07 14:44 | 1440 | 1 | 0 | 10 | 30 | -9.47 |  |
-| USD/JPY | 12-07 14:44 | 945 | 3 | 2 | 66 | 29 | -1.53 | yes |
-| GBP/USD | 12-07 14:44 | 945 | 3 | 2 | 62 | 34 | -0.03 |  |
-| EUR/USD | 12-07 14:44 | 945 | 4 | 0 | 61 | 39 | +0.10 | yes |
-| EUR/GBP | 12-07 14:44 | 945 | 2 | 1 | 58 | 28 | -0.71 | yes |
+| Bitcoin 15m | 12-07 14:45 | 1440 | 1 | 0 | 10 | 30 | -9.47 |  |
+| USD/JPY | 12-07 14:45 | 946 | 3 | 2 | 66 | 29 | -1.53 | yes |
+| GBP/USD | 12-07 14:45 | 946 | 3 | 2 | 62 | 34 | -0.03 |  |
+| EUR/USD | 12-07 14:45 | 946 | 4 | 0 | 61 | 39 | +0.10 | yes |
+| EUR/GBP | 12-07 14:45 | 946 | 2 | 1 | 58 | 28 | -0.71 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -94,18 +94,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-07 14:42 price 46604.14 no_trade score below 2
 - Bitcoin 15m 12-07 14:43 price 46663.7 no_trade score below 2
 - Bitcoin 15m 12-07 14:44 price 46512.36 no_trade score below 2
-- USD/JPY 12-07 14:42 price 160.384 holding SHORT 0.1%
+- Bitcoin 15m 12-07 14:45 price 46595.08 no_trade score below 2
 - USD/JPY 12-07 14:43 price 160.384 holding SHORT 0.1%
 - USD/JPY 12-07 14:44 price 160.384 holding SHORT 0.1%
-- GBP/USD 12-07 14:42 price 1.29863 no_trade re-entry cooldown
+- USD/JPY 12-07 14:45 price 160.346 holding SHORT 0.1%
 - GBP/USD 12-07 14:43 price 1.29863 no_trade re-entry cooldown
 - GBP/USD 12-07 14:44 price 1.29863 no_trade re-entry cooldown
-- EUR/USD 12-07 14:42 price 1.08633 no_trade re-entry cooldown
+- GBP/USD 12-07 14:45 price 1.29904 no_trade re-entry cooldown
 - EUR/USD 12-07 14:43 price 1.08633 no_trade re-entry cooldown
 - EUR/USD 12-07 14:44 price 1.08633 buy conf 4: Bullish trend alignment offset by recent price dip and falling EMA9 | 5000 units (
-- EUR/GBP 12-07 14:42 price 0.83651 holding 0.0%
+- EUR/USD 12-07 14:45 price 1.08645 holding 0.0%
 - EUR/GBP 12-07 14:43 price 0.83651 holding 0.0%
 - EUR/GBP 12-07 14:44 price 0.83651 holding 0.0%
+- EUR/GBP 12-07 14:45 price 0.83636 holding 0.0%
