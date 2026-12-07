@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-07 08:08 UTC)
+# Bot report (generated 2026-12-07 08:09 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-07 08:08 | 1439 | 2 | 0 | 9 | 33 | -6.88 | yes |
-| USD/JPY | 12-07 08:08 | 549 | 2 | 1 | 66 | 29 | -1.53 |  |
-| GBP/USD | 12-07 08:08 | 549 | 1 | 1 | 60 | 35 | +0.17 |  |
-| EUR/USD | 12-07 08:08 | 549 | 2 | 0 | 60 | 38 | -0.05 |  |
-| EUR/GBP | 12-07 08:08 | 549 | 1 | 0 | 57 | 28 | -0.70 | yes |
+| Bitcoin 15m | 12-07 08:09 | 1439 | 2 | 0 | 9 | 33 | -6.88 | yes |
+| USD/JPY | 12-07 08:09 | 550 | 2 | 2 | 66 | 29 | -1.53 |  |
+| GBP/USD | 12-07 08:09 | 550 | 1 | 1 | 60 | 35 | +0.17 |  |
+| EUR/USD | 12-07 08:09 | 550 | 2 | 0 | 60 | 38 | -0.05 |  |
+| EUR/GBP | 12-07 08:09 | 550 | 1 | 0 | 57 | 28 | -0.70 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -27,7 +27,7 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- x1 USD/JPY: OANDA candles 504: temporary gateway error (HTML page)
+- x2 USD/JPY: OANDA candles 504: temporary gateway error (HTML page)
 - x1 GBP/USD: OANDA candles 504: temporary gateway error (HTML page)
 
 ## OANDA 401 errors, last 24h
@@ -65,8 +65,8 @@
 - EUR/GBP totals: long 34 trades -0.54%, short 23 trades -0.16%
 
 ## Account (latest hourly snapshot)
-- 2026-12-07 07:10 UTC Oanda: balance 709.2226, equity 710.9116, free 169.4616
 - 2026-12-07 07:51 UTC AlpacaCrypto: balance 888.06, equity 977.47, free 888.06
+- 2026-12-07 08:09 UTC Oanda: balance 709.2226, equity 711.1732, free 169.2582
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-07 01:07,EUR/GBP,short,3908,0.8336,0.8337,0.012,10000.0,,10000,filled,conf 3
@@ -93,18 +93,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-07 08:06 price 48048.75 holding -0.3%
 - Bitcoin 15m 12-07 08:07 price 48000.59 holding -0.4%
 - Bitcoin 15m 12-07 08:08 price 48076.7 holding -0.3%
-- USD/JPY 12-07 08:06 price 160.658 no_trade re-entry cooldown
+- Bitcoin 15m 12-07 08:09 price 48097.54 holding -0.2%
 - USD/JPY 12-07 08:07 price 160.658 no_trade re-entry cooldown
 - USD/JPY 12-07 08:08 price 160.658 no_trade re-entry cooldown
-- GBP/USD 12-07 08:06 price 1.29949 no_trade re-entry cooldown
+- USD/JPY 12-07 08:09 price  error OANDA candles 504: temporary gateway error (HTML page)
 - GBP/USD 12-07 08:07 price 1.29949 no_trade re-entry cooldown
 - GBP/USD 12-07 08:08 price 1.29949 no_trade re-entry cooldown
-- EUR/USD 12-07 08:06 price 1.08285 no_trade re-entry cooldown
+- GBP/USD 12-07 08:09 price 1.29949 no_trade re-entry cooldown
 - EUR/USD 12-07 08:07 price 1.08285 no_trade re-entry cooldown
 - EUR/USD 12-07 08:08 price 1.08285 no_trade re-entry cooldown
-- EUR/GBP 12-07 08:06 price 0.83328 holding SHORT 0.1%
+- EUR/USD 12-07 08:09 price 1.08285 no_trade re-entry cooldown
 - EUR/GBP 12-07 08:07 price 0.83328 holding SHORT 0.1%
 - EUR/GBP 12-07 08:08 price 0.83328 holding SHORT 0.1%
+- EUR/GBP 12-07 08:09 price 0.83328 holding SHORT 0.1%
