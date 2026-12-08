@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-08 02:02 UTC)
+# Bot report (generated 2026-12-08 02:03 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-08 02:02 | 1420 | 2 | 0 | 11 | 27 | -12.03 |  |
-| USD/JPY | 12-08 02:02 | 1359 | 3 | 2 | 68 | 29 | -1.43 |  |
-| GBP/USD | 12-08 02:02 | 1359 | 4 | 2 | 63 | 33 | -0.08 | yes |
-| EUR/USD | 12-08 02:02 | 1359 | 3 | 0 | 61 | 39 | +0.10 | yes |
-| EUR/GBP | 12-08 02:02 | 1359 | 2 | 1 | 59 | 27 | -0.80 | yes |
+| Bitcoin 15m | 12-08 02:03 | 1420 | 2 | 0 | 11 | 27 | -12.03 |  |
+| USD/JPY | 12-08 02:03 | 1359 | 3 | 2 | 68 | 29 | -1.43 |  |
+| GBP/USD | 12-08 02:03 | 1359 | 4 | 2 | 63 | 33 | -0.08 | yes |
+| EUR/USD | 12-08 02:03 | 1359 | 3 | 0 | 61 | 39 | +0.10 | yes |
+| EUR/GBP | 12-08 02:03 | 1359 | 2 | 1 | 59 | 27 | -0.80 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -94,18 +94,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-08 02:00 price 46846.87 no_trade score below 2
 - Bitcoin 15m 12-08 02:01 price 46928.18 no_trade score below 2
 - Bitcoin 15m 12-08 02:02 price 46914.24 no_trade score below 2
-- USD/JPY 12-08 02:00 price 160.283 no_trade re-entry cooldown
+- Bitcoin 15m 12-08 02:03 price 46925.28 no_trade score below 2
 - USD/JPY 12-08 02:01 price 160.283 no_trade re-entry cooldown
 - USD/JPY 12-08 02:02 price 160.283 no_trade re-entry cooldown
-- GBP/USD 12-08 02:00 price 1.2991 holding SHORT 0.1%
+- USD/JPY 12-08 02:03 price 160.283 no_trade re-entry cooldown
 - GBP/USD 12-08 02:01 price 1.2991 holding SHORT 0.1%
 - GBP/USD 12-08 02:02 price 1.2991 holding SHORT 0.1%
-- EUR/USD 12-08 02:00 price 1.0871 holding 0.1%
+- GBP/USD 12-08 02:03 price 1.2991 holding SHORT 0.1%
 - EUR/USD 12-08 02:01 price 1.0871 holding 0.1%
 - EUR/USD 12-08 02:02 price 1.0871 holding 0.1%
-- EUR/GBP 12-08 02:00 price 0.8368 buy conf 4: Solid bullish alignment but low volatility may limit quick upside momentum | 5000 
+- EUR/USD 12-08 02:03 price 1.0871 holding 0.1%
 - EUR/GBP 12-08 02:01 price 0.8368 holding -0.0%
 - EUR/GBP 12-08 02:02 price 0.8368 holding -0.0%
+- EUR/GBP 12-08 02:03 price 0.8368 holding -0.0%
