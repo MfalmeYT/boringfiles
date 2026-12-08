@@ -28634,3 +28634,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 15:58,0.83519,2,price_above_trend_ema,no,no_trade,re-entry cooldown
 2026-12-08 15:59,0.83519,2,price_above_trend_ema,no,no_trade,re-entry cooldown
 2026-12-08 16:00,0.83586,3,,no,buy,conf 4: Bullish momentum present; but price is near recent range high.
+2026-12-08 16:01,0.83586,3,,yes,holding,0.0%
