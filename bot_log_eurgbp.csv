@@ -28558,3 +28558,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 14:42,0.83584,3,,no,no_trade,re-entry cooldown
 2026-12-08 14:43,0.83584,3,,no,no_trade,re-entry cooldown
 2026-12-08 14:44,0.83584,3,,no,no_trade,re-entry cooldown
+2026-12-08 14:45,0.83544,2,price_above_trend_ema,no,no_trade,re-entry cooldown
