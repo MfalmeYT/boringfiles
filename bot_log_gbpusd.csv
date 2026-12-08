@@ -28244,3 +28244,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 08:36,1.29904,2,price_above_trend_ema,no,no_trade,re-entry cooldown
 2026-12-08 08:37,1.29904,2,price_above_trend_ema,no,buy,conf 3: Price sits below key EMAs with neutral RSI and no trend.
 2026-12-08 08:38,1.29904,2,price_above_trend_ema,yes,holding,0.0%
+2026-12-08 08:39,1.29904,2,price_above_trend_ema,yes,holding,0.0%
