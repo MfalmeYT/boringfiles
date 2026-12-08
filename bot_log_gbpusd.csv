@@ -28778,3 +28778,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 17:30,1.30127,3,,no,no_trade,re-entry cooldown
 2026-12-08 17:31,1.30127,3,,no,no_trade,re-entry cooldown
 2026-12-08 17:32,1.30127,3,,no,no_trade,re-entry cooldown
+2026-12-08 17:33,1.30127,3,,no,buy,conf 5: Strong EMA alignment; bullish momentum; and RSI in healthy buying zone. | 2500 units (reduced for margin)
