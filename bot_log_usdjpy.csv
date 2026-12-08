@@ -28841,3 +28841,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 18:18,160.74,3,,no,no_trade,Gemini cooldown
 2026-12-08 18:19,160.74,3,,no,no_trade,Gemini cooldown
 2026-12-08 18:20,160.74,3,,no,no_trade,Gemini cooldown
+2026-12-08 18:21,160.74,3,,no,buy,conf 4: Bullish alignment and momentum; but flat recent price action lacks impulse | 5000 units (reduced for margin)
