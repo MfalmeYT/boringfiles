@@ -26910,3 +26910,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 16:52,46378.36,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2026-12-08 16:53,46302.04,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2026-12-08 16:54,46347.35,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
+2026-12-08 16:55,46340.5,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
