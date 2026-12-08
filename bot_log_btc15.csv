@@ -26501,3 +26501,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 10:03,47438.47,2,price_above_trend_ema,yes,holding,0.4%
 2026-12-08 10:04,47439.07,2,price_above_trend_ema,yes,holding,0.4%
 2026-12-08 10:05,47436.98,2,price_above_trend_ema,yes,holding,0.4%
+2026-12-08 10:06,47379.09,2,price_above_trend_ema,yes,holding,0.3%
