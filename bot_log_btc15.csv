@@ -26235,3 +26235,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 05:37,47192.99,2,price_above_trend_ema,no,buy,conf 4: Fresh bullish EMA crossover offset by price below 50 EMA.
 2026-12-08 05:38,47175.32,2,price_above_trend_ema,yes,holding,-0.1%
 2026-12-08 05:39,47180.15,2,price_above_trend_ema,yes,holding,-0.1%
+2026-12-08 05:40,47202.35,2,price_above_trend_ema,yes,holding,-0.1%
