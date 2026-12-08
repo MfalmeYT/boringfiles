@@ -28050,3 +28050,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 05:51,1.08683,2,price_below_trend_ema,no,short,conf 2: Price jumped above all EMAs with bullish momentum and neutral RSI
 2026-12-08 05:52,1.08683,2,price_below_trend_ema,yes,holding,SHORT -0.0%
 2026-12-08 05:53,1.08683,2,price_below_trend_ema,yes,holding,SHORT -0.0%
+2026-12-08 05:54,1.08683,2,price_below_trend_ema,yes,holding,SHORT -0.0%
