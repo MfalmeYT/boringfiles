@@ -380,3 +380,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-08 13:24,GBP/USD,short,4134,1.29896,1.29884,-0.0092,2500.0,,2500,filled,conf 4
 2026-12-08 14:33,GBP/USD,cover,broker,,1.30026,,,,,filled,closed by broker stop/TP; P/L -3.5500
 2026-12-08 14:33,EUR/USD,buy,4140,1.0865,1.08666,0.0147,10000.0,,10000,filled,conf 5
+2026-12-08 14:50,EUR/USD,sell,broker,,1.08542,,,,,filled,closed by broker stop/TP; P/L -12.4000
