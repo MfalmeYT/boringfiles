@@ -28350,3 +28350,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 11:14,0.83451,2,rsi_in_short_range,no,short,conf 2: RSI at 16.2 indicates extreme oversold conditions and potential bounce | 2500 units (reduced for margin)
 2026-12-08 11:15,0.83452,2,rsi_in_short_range,yes,holding,SHORT -0.0%
 2026-12-08 11:16,0.83452,2,rsi_in_short_range,yes,holding,SHORT -0.0%
+2026-12-08 11:17,0.83452,2,rsi_in_short_range,yes,holding,SHORT -0.0%
