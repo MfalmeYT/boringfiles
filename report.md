@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-08 18:22 UTC)
+# Bot report (generated 2026-12-08 18:23 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-08 18:22 | 1420 | 2 | 0 | 12 | 25 | -14.44 |  |
-| USD/JPY | 12-08 18:22 | 1359 | 4 | 1 | 70 | 31 | -1.18 | yes |
-| GBP/USD | 12-08 18:22 | 1359 | 5 | 0 | 67 | 34 | -0.03 | yes |
-| EUR/USD | 12-08 18:22 | 1359 | 4 | 0 | 65 | 37 | -0.10 | yes |
-| EUR/GBP | 12-08 18:22 | 1359 | 3 | 0 | 62 | 26 | -1.00 |  |
+| Bitcoin 15m | 12-08 18:23 | 1420 | 2 | 0 | 12 | 25 | -14.44 |  |
+| USD/JPY | 12-08 18:23 | 1359 | 4 | 1 | 70 | 31 | -1.18 | yes |
+| GBP/USD | 12-08 18:23 | 1359 | 5 | 0 | 67 | 34 | -0.03 | yes |
+| EUR/USD | 12-08 18:23 | 1359 | 4 | 0 | 65 | 37 | -0.10 | yes |
+| EUR/GBP | 12-08 18:23 | 1359 | 3 | 0 | 62 | 26 | -1.00 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-08 18:20 price 47374.41 no_trade short-term trend not up
 - Bitcoin 15m 12-08 18:21 price 47309.68 no_trade short-term trend not up
 - Bitcoin 15m 12-08 18:22 price 47369.92 no_trade short-term trend not up
-- USD/JPY 12-08 18:20 price 160.74 no_trade Gemini cooldown
+- Bitcoin 15m 12-08 18:23 price 47387.38 no_trade short-term trend not up
 - USD/JPY 12-08 18:21 price 160.74 buy conf 4: Bullish alignment and momentum; but flat recent price action lacks impulse | 5000 
 - USD/JPY 12-08 18:22 price 160.74 holding -0.0%
-- GBP/USD 12-08 18:20 price 1.30086 holding -0.0%
+- USD/JPY 12-08 18:23 price 160.74 holding -0.0%
 - GBP/USD 12-08 18:21 price 1.30086 holding -0.0%
 - GBP/USD 12-08 18:22 price 1.30086 holding -0.0%
-- EUR/USD 12-08 18:20 price 1.0867 buy conf 4: Trend is bullish but recent price action has flattened out.
+- GBP/USD 12-08 18:23 price 1.30086 holding -0.0%
 - EUR/USD 12-08 18:21 price 1.0867 holding 0.0%
 - EUR/USD 12-08 18:22 price 1.0867 holding 0.0%
-- EUR/GBP 12-08 18:20 price 0.83513 sell closed by broker stop/TP; P/L -9.3295
+- EUR/USD 12-08 18:23 price 1.0867 holding 0.0%
 - EUR/GBP 12-08 18:21 price 0.83538 no_trade re-entry cooldown
 - EUR/GBP 12-08 18:22 price 0.83538 no_trade re-entry cooldown
+- EUR/GBP 12-08 18:23 price 0.83538 no_trade re-entry cooldown
