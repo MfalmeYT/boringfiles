@@ -27743,3 +27743,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 00:00,160.334,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.0%
 2026-12-08 00:01,160.275,1,fast_above_slow|price_above_trend_ema,no,sell,closed by broker stop/TP; P/L -6.6795
 2026-12-08 00:02,160.334,3,,no,no_trade,re-entry cooldown
+2026-12-08 00:03,160.334,3,,no,no_trade,re-entry cooldown

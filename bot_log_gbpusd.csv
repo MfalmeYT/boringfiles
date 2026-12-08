@@ -27728,3 +27728,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 00:00,1.2998,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-08 00:01,1.2998,2,price_below_trend_ema,no,short,conf 3: Price above EMA50 contradicts short entry despite favorable fast EMA signal | 5000 units (reduced for margin)
 2026-12-08 00:02,1.2998,2,price_below_trend_ema,yes,holding,SHORT -0.0%
+2026-12-08 00:03,1.2998,2,price_below_trend_ema,yes,holding,SHORT -0.0%
