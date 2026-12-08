@@ -28364,3 +28364,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-08 10:21,160.553,3,,no,no_trade,max 3 open positions reached
 2026-12-08 10:22,160.553,3,,no,no_trade,max 3 open positions reached
 2026-12-08 10:23,160.553,3,,no,no_trade,max 3 open positions reached
+2026-12-08 10:24,160.553,3,,no,buy,conf 4: Trend is bullish; but price is below EMA9 causing short consolidation
