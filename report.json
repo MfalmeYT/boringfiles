@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-09 22:05",
+ "generated_utc": "2026-12-09 22:06",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-09 22:05",
+   "last_run_utc": "2026-12-09 22:06",
    "runs_24h": 1438,
    "entries_24h": 2,
    "errors_24h": 0,
@@ -115,7 +115,7 @@
  "oanda_401_24h": 0,
  "errors_24h": [],
  "account": {
-  "Oanda": "2026-12-09 21:07 UTC Oanda: balance 680.8812, equity 664.1312, free 120.1562",
-  "AlpacaCrypto": "2026-12-09 21:48 UTC AlpacaCrypto: balance 928.87, equity 975.49, free 928.87"
+  "AlpacaCrypto": "2026-12-09 21:48 UTC AlpacaCrypto: balance 928.87, equity 975.49, free 928.87",
+  "Oanda": "2026-12-09 22:06 UTC Oanda: balance 658.2655, equity 652.6655, free 326.1980"
  }
 }
