@@ -28093,3 +28093,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 12:36,49002.98,2,rsi_in_range,yes,holding,2.9%
 2026-12-09 12:37,49076.03,2,rsi_in_range,yes,sell,TAKE PROFIT (3.1%)
 2026-12-09 12:38,49191.14,2,rsi_in_range,no,no_trade,re-entry cooldown
+2026-12-09 12:39,49366.46,2,rsi_in_range,no,no_trade,re-entry cooldown
