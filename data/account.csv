@@ -940,3 +940,4 @@ time_utc,broker,balance,equity,free_margin,extra
 2026-12-09 05:05,AlpacaCrypto,928.71,974.69,928.71,[{"id": "20261208000000000::3279ff6f-c58f-48e3-8971-a9eff8106395"; "activity_type": "CFEE"; "date": "2026-12-08"; "created_at": "2026-12-08T05:37:16.654782Z"; "net_amount": "0"; "description": "Coin Pair Transaction Fee (Non USD)"; "symbol": "BTCUSD"; "cusip": "BTC123456"; "qty": "-0.000002337"; "pr
 2026-12-09 05:23,Oanda,705.7522,700.9018,49.3511,
 2026-12-09 06:04,AlpacaCrypto,884.57,974.13,884.57,[{"id": "20261208000000000::3279ff6f-c58f-48e3-8971-a9eff8106395"; "activity_type": "CFEE"; "date": "2026-12-08"; "created_at": "2026-12-08T05:37:16.654782Z"; "net_amount": "0"; "description": "Coin Pair Transaction Fee (Non USD)"; "symbol": "BTCUSD"; "cusip": "BTC123456"; "qty": "-0.000002337"; "pr
+2026-12-09 06:22,Oanda,697.1907,699.5180,449.5180,
