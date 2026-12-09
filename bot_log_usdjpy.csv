@@ -29723,3 +29723,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 10:02,161.211,3,,no,no_trade,max 3 open positions reached
 2026-12-09 10:03,161.211,3,,no,no_trade,max 3 open positions reached
 2026-12-09 10:04,161.211,3,,no,no_trade,max 3 open positions reached
+2026-12-09 10:05,161.211,3,,no,buy,conf 4: Strong EMA alignment offset by flat momentum and close stop loss | 5000 units (reduced for margin)
