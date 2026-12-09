@@ -28503,3 +28503,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 19:27,49540.46,1,price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2026-12-09 19:28,49679.46,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-09 19:29,49635.57,2,rsi_in_range,no,no_trade,re-entry cooldown
+2026-12-09 19:30,49528.58,1,price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
