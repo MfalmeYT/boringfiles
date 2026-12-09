@@ -28280,3 +28280,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 15:43,50636.81,2,rsi_in_range,no,no_trade,max 3 open positions reached
 2026-12-09 15:44,50669.33,2,rsi_in_range,no,no_trade,max 3 open positions reached
 2026-12-09 15:45,50633.65,2,rsi_in_range,no,no_trade,max 3 open positions reached
+2026-12-09 15:46,50634.65,2,rsi_in_range,no,buy,conf 3: Extremely overbought RSI at 81.9 creates high short-term pullback risk
