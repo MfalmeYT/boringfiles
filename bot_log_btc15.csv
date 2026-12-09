@@ -28514,3 +28514,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 19:38,49629.82,1,fast_above_slow|rsi_in_range,no,no_trade,score below 2
 2026-12-09 19:39,49821.63,1,fast_above_slow|rsi_in_range,no,no_trade,score below 2
 2026-12-09 19:40,49800.68,1,fast_above_slow|rsi_in_range,no,no_trade,score below 2
+2026-12-09 19:41,49826.84,1,fast_above_slow|rsi_in_range,no,no_trade,score below 2
