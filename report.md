@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-09 09:59 UTC)
+# Bot report (generated 2026-12-09 10:00 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-09 09:59 | 1439 | 1 | 0 | 12 | 25 | -14.44 | yes |
-| USD/JPY | 12-09 09:59 | 1378 | 3 | 1 | 72 | 33 | -0.94 |  |
-| GBP/USD | 12-09 09:59 | 1378 | 3 | 0 | 68 | 35 | -0.03 | yes |
-| EUR/USD | 12-09 09:59 | 1378 | 4 | 0 | 67 | 36 | -0.22 | yes |
-| EUR/GBP | 12-09 09:59 | 1378 | 3 | 0 | 63 | 25 | -1.02 |  |
+| Bitcoin 15m | 12-09 10:00 | 1439 | 1 | 0 | 12 | 25 | -14.44 | yes |
+| USD/JPY | 12-09 10:00 | 1378 | 3 | 1 | 72 | 33 | -0.94 |  |
+| GBP/USD | 12-09 10:00 | 1378 | 3 | 0 | 68 | 35 | -0.03 | yes |
+| EUR/USD | 12-09 10:00 | 1378 | 4 | 0 | 67 | 36 | -0.22 | yes |
+| EUR/GBP | 12-09 10:00 | 1378 | 3 | 0 | 63 | 25 | -1.02 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 37 trades -0.77%, short 26 trades -0.25%
 
 ## Account (latest hourly snapshot)
-- 2026-12-09 09:01 UTC AlpacaCrypto: balance 884.57, equity 975.16, free 884.57
 - 2026-12-09 09:19 UTC Oanda: balance 702.9010, equity 699.0510, free 156.1630
+- 2026-12-09 10:00 UTC AlpacaCrypto: balance 884.57, equity 975.46, free 884.57
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-09 05:41,Bitcoin 15m,buy,d96f702a-9c86-4058-9d1d-4e3e6ebb53a6,47567.678,47609.922,0.0888,0.000927089,,45,filled,conf 4
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-09 09:57 price 48108.15 holding 1.0%
 - Bitcoin 15m 12-09 09:58 price 48128.38 holding 1.1%
 - Bitcoin 15m 12-09 09:59 price 48135.37 holding 1.1%
-- USD/JPY 12-09 09:57 price 161.226 no_trade max 3 open positions reached
+- Bitcoin 15m 12-09 10:00 price 48150.89 holding 1.1%
 - USD/JPY 12-09 09:58 price 161.226 no_trade max 3 open positions reached
 - USD/JPY 12-09 09:59 price 161.226 no_trade max 3 open positions reached
-- GBP/USD 12-09 09:57 price 1.30258 holding -0.0%
+- USD/JPY 12-09 10:00 price 161.211 no_trade max 3 open positions reached
 - GBP/USD 12-09 09:58 price 1.30258 holding -0.0%
 - GBP/USD 12-09 09:59 price 1.30258 holding -0.0%
-- EUR/USD 12-09 09:57 price 1.08634 holding SHORT -0.0%
+- GBP/USD 12-09 10:00 price 1.30256 holding -0.0%
 - EUR/USD 12-09 09:58 price 1.08634 holding SHORT -0.0%
 - EUR/USD 12-09 09:59 price 1.08634 holding SHORT -0.0%
-- EUR/GBP 12-09 09:57 price 0.83399 no_trade max 3 open positions reached
+- EUR/USD 12-09 10:00 price 1.08678 holding SHORT -0.1%
 - EUR/GBP 12-09 09:58 price 0.83399 no_trade max 3 open positions reached
 - EUR/GBP 12-09 09:59 price 0.83399 no_trade max 3 open positions reached
+- EUR/GBP 12-09 10:00 price 0.83434 no_trade max 3 open positions reached
