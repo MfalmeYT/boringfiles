@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-09 22:45",
+ "generated_utc": "2026-12-09 22:46",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-09 22:45",
+   "last_run_utc": "2026-12-09 22:46",
    "runs_24h": 1438,
-   "entries_24h": 2,
+   "entries_24h": 3,
    "errors_24h": 0,
    "closed_trades": 14,
    "win_pct": 29,
    "total_pct_after_fees": -14.3,
-   "open": null,
+   "open": "long",
    "closed_today": 2,
    "result_today_pct": 0.14,
-   "entries_today": 2,
+   "entries_today": 3,
    "last_trades_pct": [
     -2.59,
     -2.55,
