@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-09 12:36 UTC)
+# Bot report (generated 2026-12-09 12:37 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-09 12:36 | 1439 | 1 | 0 | 12 | 25 | -14.44 | yes |
-| USD/JPY | 12-09 12:36 | 1378 | 3 | 0 | 72 | 33 | -0.94 | yes |
-| GBP/USD | 12-09 12:36 | 1378 | 3 | 0 | 69 | 35 | -0.10 |  |
-| EUR/USD | 12-09 12:36 | 1378 | 4 | 0 | 68 | 35 | -0.28 |  |
-| EUR/GBP | 12-09 12:36 | 1378 | 3 | 0 | 63 | 25 | -1.02 | yes |
+| Bitcoin 15m | 12-09 12:37 | 1439 | 1 | 0 | 13 | 31 | -11.77 |  |
+| USD/JPY | 12-09 12:37 | 1378 | 3 | 0 | 72 | 33 | -0.94 | yes |
+| GBP/USD | 12-09 12:37 | 1378 | 3 | 0 | 69 | 35 | -0.10 |  |
+| EUR/USD | 12-09 12:37 | 1378 | 4 | 0 | 68 | 35 | -0.28 |  |
+| EUR/GBP | 12-09 12:37 | 1378 | 3 | 0 | 63 | 25 | -1.02 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -33,11 +33,11 @@
 - count: 0
 
 ## Latest closed trades
-- Bitcoin 15m: long -2.64%
 - Bitcoin 15m: long +2.51%
 - Bitcoin 15m: long -2.59%
 - Bitcoin 15m: long -2.55%
 - Bitcoin 15m: long -2.41%
+- Bitcoin 15m: long +2.67%
 - USD/JPY: long -0.05%
 - USD/JPY: long +0.14%
 - USD/JPY: long +0.11%
@@ -68,7 +68,6 @@
 - 2026-12-09 12:16 UTC Oanda: balance 689.7510, equity 691.7332, free 169.9957
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-09 06:15,EUR/GBP,cover,4235,0.83482,0.8349,0.0096,5000.0,5000.0,,filled,SIGNAL EXIT; score 0/3 (-0.0%)
 - 2026-12-09 06:53,USD/JPY,sell,broker,,161.23,,,,,filled,closed by broker stop/TP; P/L 5.7103
 - 2026-12-09 08:41,EUR/USD,short,4239,1.08632,1.08621,-0.0101,10000.0,,10000,filled,conf 3
 - 2026-12-09 08:45,GBP/USD,buy,4245,1.3026,1.30269,0.0069,5000.0,,5000,filled,conf 5
@@ -76,6 +75,7 @@
 - 2026-12-09 10:05,EUR/USD,cover,broker,,1.08701,,,,,filled,closed by broker stop/TP; P/L -8.0000
 - 2026-12-09 11:15,GBP/USD,sell,broker,,1.30166,,,,,filled,closed by broker stop/TP; P/L -5.1500
 - 2026-12-09 11:15,EUR/GBP,short,4261,0.83436,0.83432,-0.0048,5000.0,,5000,filled,conf 3
+- 2026-12-09 12:37,Bitcoin 15m,sell,df7f6e48-4b2d-410a-9769-86ccb85d3cff,49076.03,49071.951,-0.0083,0.000924771,0.000924771,,filled,TAKE PROFIT (3.1%)
 
 ## Recent Gemini decisions
 - 2026-12-09 05:46,USD/JPY,buy,long,161.036,0.014,160.9567,160.9069,160.8313,66.1,0.0621,3,5,+0.12% (take profit) or -0.08% (stop loss); set from recent volatility,Strong uptrend across EMAs with health
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-09 12:34 price 48961.04 holding 2.8%
 - Bitcoin 15m 12-09 12:35 price 48998.3 holding 2.9%
 - Bitcoin 15m 12-09 12:36 price 49002.98 holding 2.9%
-- USD/JPY 12-09 12:34 price 161.259 holding 0.0%
+- Bitcoin 15m 12-09 12:37 price 49076.03 sell TAKE PROFIT (3.1%)
 - USD/JPY 12-09 12:35 price 161.259 holding 0.0%
 - USD/JPY 12-09 12:36 price 161.259 holding 0.0%
-- GBP/USD 12-09 12:34 price 1.30361 no_trade re-entry cooldown
+- USD/JPY 12-09 12:37 price 161.259 holding 0.0%
 - GBP/USD 12-09 12:35 price 1.30361 no_trade re-entry cooldown
 - GBP/USD 12-09 12:36 price 1.30361 no_trade re-entry cooldown
-- EUR/USD 12-09 12:34 price 1.08716 no_trade re-entry cooldown
+- GBP/USD 12-09 12:37 price 1.30361 no_trade re-entry cooldown
 - EUR/USD 12-09 12:35 price 1.08716 no_trade re-entry cooldown
 - EUR/USD 12-09 12:36 price 1.08716 no_trade re-entry cooldown
-- EUR/GBP 12-09 12:34 price 0.83396 holding SHORT 0.0%
+- EUR/USD 12-09 12:37 price 1.08716 no_trade re-entry cooldown
 - EUR/GBP 12-09 12:35 price 0.83396 holding SHORT 0.0%
 - EUR/GBP 12-09 12:36 price 0.83396 holding SHORT 0.0%
+- EUR/GBP 12-09 12:37 price 0.83396 holding SHORT 0.0%
