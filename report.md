@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-09 22:52 UTC)
+# Bot report (generated 2026-12-09 22:53 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-09 22:52 | 1438 | 3 | 0 | 14 | 29 | -14.30 | yes |
+| Bitcoin 15m | 12-09 22:53 | 1438 | 3 | 0 | 14 | 29 | -14.30 | yes |
 | USD/JPY | 12-09 21:58 | 1377 | 3 | 0 | 74 | 34 | -0.88 |  |
 | GBP/USD | 12-09 21:58 | 1377 | 3 | 0 | 70 | 34 | -0.19 | yes |
 | EUR/USD | 12-09 21:58 | 1377 | 4 | 0 | 70 | 34 | -0.54 |  |
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-09 22:50 price 50348.99 holding 0.2%
 - Bitcoin 15m 12-09 22:51 price 50326.3 holding 0.1%
 - Bitcoin 15m 12-09 22:52 price 50314.69 holding 0.1%
+- Bitcoin 15m 12-09 22:53 price 50424.0 holding 0.3%
 - USD/JPY 12-09 21:56 price 161.068 no_trade re-entry cooldown
 - USD/JPY 12-09 21:57 price 161.068 no_trade re-entry cooldown
 - USD/JPY 12-09 21:58 price 161.068 no_trade re-entry cooldown
