@@ -27676,3 +27676,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 05:38,47575.05,3,,no,no_trade,max 3 open positions reached
 2026-12-09 05:39,47568.04,3,,no,no_trade,max 3 open positions reached
 2026-12-09 05:40,47572.65,3,,no,no_trade,max 3 open positions reached
+2026-12-09 05:41,47567.68,3,,no,buy,conf 4: Consistent higher closes above all EMAs with strong score; RSI neutral
