@@ -30090,3 +30090,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 17:17,0.8338,3,,no,no_trade,re-entry cooldown
 2026-12-09 17:18,0.8338,3,,no,no_trade,re-entry cooldown
 2026-12-09 17:19,0.8338,3,,no,short,conf 4: Favorable indicator alignment with 3/3 score; but recent price consolidated. | 5000 units (reduced for margin)
+2026-12-09 17:20,0.8338,3,,yes,holding,SHORT -0.0%
