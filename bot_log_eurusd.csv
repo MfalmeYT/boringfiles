@@ -30289,3 +30289,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-09 20:13,1.0884,2,fast_above_slow,no,no_trade,no long or short setup
 2026-12-09 20:14,1.0884,2,fast_above_slow,no,no_trade,no long or short setup
 2026-12-09 20:15,1.08732,2,price_below_trend_ema,no,short,conf 3: Price above EMA50 contradicts short entry despite positive EMA crossover.
+2026-12-09 20:16,1.08732,2,price_below_trend_ema,yes,holding,SHORT -0.0%
