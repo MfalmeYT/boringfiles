@@ -31474,3 +31474,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 17:26,0.83433,3,,no,no_trade,re-entry cooldown
 2026-12-10 17:27,0.83433,3,,no,no_trade,re-entry cooldown
 2026-12-10 17:28,0.83433,3,,no,no_trade,re-entry cooldown
+2026-12-10 17:29,0.83433,3,,no,buy,conf 4: Fresh bullish crossover supported by indicators; but momentum is relatively flat | 2500 units (reduced for margin)
