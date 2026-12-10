@@ -31746,3 +31746,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 21:58,0.83375,3,,no,no_trade,re-entry cooldown
 2026-12-10 23:00,0.834,2,price_below_trend_ema,no,short,conf 3: Price rose above all EMAs despite some bearish indicator alignment | 5000 units (reduced for margin)
 2026-12-10 23:01,0.834,2,price_below_trend_ema,yes,holding,SHORT -0.1%
+2026-12-10 23:02,0.834,2,price_below_trend_ema,yes,holding,SHORT -0.1%
