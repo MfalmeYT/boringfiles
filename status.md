@@ -1,6 +1,6 @@
-# Status (2026-12-10 14:50 UTC)
-- last bot run: 2026-12-10 14:50 UTC (0 min ago)
-- open now: Bitcoin 15m long
+# Status (2026-12-10 14:51 UTC)
+- last bot run: 2026-12-10 14:51 UTC (0 min ago)
+- open now: Bitcoin 15m long, GBP/USD short
 - closed trades: 305, win 31%, sum of results -19.89% (sum of %, not account balance)
 - errors last 24h: 0 (OANDA 401: 0)
 - per market (trades / win% / total after fees): Bitcoin 15m 15/27%/-16.82%; USD/JPY 76/33%/-1.02%; GBP/USD 73/34%/-0.34%; EUR/USD 73/34%/-0.55%; EUR/GBP 68/25%/-1.16%
