@@ -423,3 +423,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-09 22:46,Bitcoin 15m,buy,6c150056-23d7-4362-b939-b41bdfc302c6,50262.73,50271.3,0.0171,0.000877657,,45,filled,conf 5
 2026-12-09 23:00,USD/JPY,short,4320,161.05,161.03,-0.0124,5000.0,,5000,filled,conf 4
 2026-12-10 01:41,Bitcoin 15m,sell,68658818-0c7b-4ba3-9610-422961e4a982,49249.7265,49217.779,-0.0649,0.000875462,0.000875462,,filled,STOP LOSS (-2.0%)
+2026-12-10 01:42,EUR/USD,buy,4328,1.08816,1.08815,-0.0009,2500.0,,2500,filled,conf 3
