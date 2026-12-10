@@ -442,3 +442,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-10 13:05,Bitcoin 15m,buy,4187f482-255c-40be-92e1-5224322544f1,48489.5,48443.511,-0.0948,0.000911052,,45,filled,conf 4
 2026-12-10 13:30,USD/JPY,sell,broker,,161.047,,,,,filled,closed by broker stop/TP; P/L -9.2788
 2026-12-10 13:30,EUR/USD,cover,broker,,1.0876,,,,,filled,closed by broker stop/TP; P/L -7.3000
+2026-12-10 13:41,EUR/GBP,short,4430,0.83393,0.83385,-0.0096,10000.0,,10000,filled,conf 5
