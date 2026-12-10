@@ -31371,3 +31371,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 14:49,1.29608,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-10 14:50,1.29608,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-10 14:51,1.29608,2,rsi_in_short_range,no,short,conf 2: RSI 21.9 indicates heavily oversold conditions; risking a bullish bounce. | 5000 units (reduced for margin)
+2026-12-10 14:52,1.29608,2,rsi_in_short_range,yes,holding,SHORT -0.0%
