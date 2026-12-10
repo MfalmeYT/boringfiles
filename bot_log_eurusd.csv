@@ -30557,3 +30557,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 01:42,1.08816,3,,no,buy,conf 3: Weak momentum with price below EMA9 and EMA21 despite background trend | 2500 units (reduced for margin)
 2026-12-10 01:43,1.08816,3,,yes,holding,0.0%
 2026-12-10 01:44,1.08816,3,,yes,holding,0.0%
+2026-12-10 01:45,1.08863,3,,yes,holding,0.0%
