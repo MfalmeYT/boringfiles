@@ -31495,3 +31495,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 16:40,161.596,3,,yes,holding,-0.0%
 2026-12-10 16:41,161.596,3,,yes,holding,-0.0%
 2026-12-10 16:42,161.385,3,,no,sell,closed by broker stop/TP; P/L -7.0716
+2026-12-10 16:43,161.596,3,,no,no_trade,re-entry cooldown
