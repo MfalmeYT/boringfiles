@@ -439,3 +439,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-10 11:51,GBP/USD,sell,broker,,1.30202,,,,,filled,closed by broker stop/TP; P/L -14.5000
 2026-12-10 12:00,USD/JPY,buy,4416,161.195,161.195,0.0,10000.0,,10000,filled,conf 4
 2026-12-10 12:00,EUR/USD,short,4422,1.08611,1.08614,0.0028,5000.0,,5000,filled,conf 4
+2026-12-10 13:05,Bitcoin 15m,buy,4187f482-255c-40be-92e1-5224322544f1,48489.5,48443.511,-0.0948,0.000911052,,45,filled,conf 4
