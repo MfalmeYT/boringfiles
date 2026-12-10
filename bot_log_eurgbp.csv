@@ -31296,3 +31296,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 14:26,0.83401,3,,yes,holding,SHORT -0.0%
 2026-12-10 14:27,0.83401,3,,yes,holding,SHORT -0.0%
 2026-12-10 14:28,0.83401,3,,yes,holding,SHORT -0.0%
+2026-12-10 14:29,0.83445,1,fast_above_slow|price_above_trend_ema,no,cover,closed by broker stop/TP; P/L -7.8681
