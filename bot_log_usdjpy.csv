@@ -31674,3 +31674,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 19:39,161.626,3,,no,no_trade,re-entry cooldown
 2026-12-10 19:40,161.626,3,,no,no_trade,re-entry cooldown
 2026-12-10 19:41,161.626,3,,no,no_trade,re-entry cooldown
+2026-12-10 19:42,161.626,3,,no,buy,conf 4: Strong trend alignment offset by lack of fresh crossover momentum | 5000 units (reduced for margin)
