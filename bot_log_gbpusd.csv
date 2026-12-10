@@ -31651,3 +31651,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 19:31,1.29204,2,rsi_in_short_range,yes,holding,SHORT 0.3%
 2026-12-10 19:32,1.29196,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,cover,closed by broker stop/TP; P/L 19.9000
 2026-12-10 19:33,1.29204,2,rsi_in_short_range,no,no_trade,re-entry cooldown
+2026-12-10 19:34,1.29204,2,rsi_in_short_range,no,no_trade,re-entry cooldown
