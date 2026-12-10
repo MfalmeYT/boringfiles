@@ -30565,3 +30565,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 02:13,0.83482,3,,no,no_trade,max 3 open positions reached
 2026-12-10 02:14,0.83482,3,,no,no_trade,max 3 open positions reached
 2026-12-10 02:15,0.83475,3,,no,no_trade,max 3 open positions reached
+2026-12-10 02:16,0.83475,3,,no,buy,conf 4: Bullish EMA alignment and RSI support slight upward bias despite consolidation | 5000 units (reduced for margin)
