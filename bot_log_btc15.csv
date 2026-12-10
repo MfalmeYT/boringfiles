@@ -29559,3 +29559,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-10 13:04,48354.33,2,price_above_trend_ema,no,no_trade,1Hour trend not up
 2026-12-10 13:05,48489.5,2,price_above_trend_ema,no,buy,conf 4: Fresh EMA crossover supports upside despite price remaining below EMA50
 2026-12-10 13:06,48417.09,2,price_above_trend_ema,yes,holding,-0.1%
+2026-12-10 13:07,48300.96,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.3%
