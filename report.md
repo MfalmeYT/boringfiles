@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-11 10:15 UTC)
+# Bot report (generated 2026-12-11 10:16 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-11 10:15 | 1436 | 1 | 0 | 16 | 25 | -19.52 |  |
-| USD/JPY | 12-11 10:15 | 1375 | 5 | 1 | 80 | 32 | -1.16 |  |
-| GBP/USD | 12-11 10:15 | 1375 | 4 | 0 | 75 | 35 | -0.13 | yes |
-| EUR/USD | 12-11 10:15 | 1375 | 3 | 0 | 74 | 35 | -0.50 | yes |
-| EUR/GBP | 12-11 10:15 | 1375 | 4 | 0 | 71 | 25 | -1.16 |  |
+| Bitcoin 15m | 12-11 10:16 | 1436 | 1 | 0 | 16 | 25 | -19.52 |  |
+| USD/JPY | 12-11 10:16 | 1375 | 5 | 1 | 80 | 32 | -1.16 |  |
+| GBP/USD | 12-11 10:16 | 1375 | 4 | 0 | 75 | 35 | -0.13 | yes |
+| EUR/USD | 12-11 10:16 | 1375 | 3 | 0 | 74 | 35 | -0.50 | yes |
+| EUR/GBP | 12-11 10:16 | 1375 | 4 | 0 | 71 | 25 | -1.16 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-11 10:13 price 46948.69 no_trade 1Hour trend not up
 - Bitcoin 15m 12-11 10:14 price 46914.23 no_trade 1Hour trend not up
 - Bitcoin 15m 12-11 10:15 price 46905.28 no_trade 1Hour trend not up
-- USD/JPY 12-11 10:13 price 161.212 no_trade re-entry cooldown
+- Bitcoin 15m 12-11 10:16 price 46925.61 no_trade 1Hour trend not up
 - USD/JPY 12-11 10:14 price 161.212 no_trade re-entry cooldown
 - USD/JPY 12-11 10:15 price 161.204 no_trade re-entry cooldown
-- GBP/USD 12-11 10:13 price 1.29638 no_trade re-entry cooldown
+- USD/JPY 12-11 10:16 price 161.204 no_trade re-entry cooldown
 - GBP/USD 12-11 10:14 price 1.29638 buy conf 4: Strong uptrend holds; but overbought RSI slightly impairs immediate upside potenti
 - GBP/USD 12-11 10:15 price 1.29645 holding -0.0%
-- EUR/USD 12-11 10:13 price 1.08371 no_trade re-entry cooldown
+- GBP/USD 12-11 10:16 price 1.29645 holding -0.0%
 - EUR/USD 12-11 10:14 price 1.08371 no_trade re-entry cooldown
 - EUR/USD 12-11 10:15 price 1.08391 buy conf 2: RSI at 86.4 indicates an exhausted overbought spike vulnerable to pullback
-- EUR/GBP 12-11 10:13 price 0.83596 no_trade re-entry cooldown
+- EUR/USD 12-11 10:16 price 1.08391 holding -0.0%
 - EUR/GBP 12-11 10:14 price 0.83596 no_trade re-entry cooldown
 - EUR/GBP 12-11 10:15 price 0.83606 no_trade re-entry cooldown
+- EUR/GBP 12-11 10:16 price 0.83606 no_trade re-entry cooldown
