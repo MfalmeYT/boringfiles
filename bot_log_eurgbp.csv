@@ -33096,3 +33096,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-11 21:30,0.83488,3,,yes,cover,WEEKEND FLATTEN (0.0%)
 2026-12-11 21:31,0.83488,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
 2026-12-11 21:32,0.83488,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
+2026-12-11 21:33,0.83488,1,fast_above_slow|price_above_trend_ema,no,no_trade,no new entries before weekend
