@@ -33188,3 +33188,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-11 21:56,161.384,3,,no,no_trade,no new entries before weekend
 2026-12-11 21:57,161.384,3,,no,no_trade,no new entries before weekend
 2026-12-11 21:58,161.384,3,,no,no_trade,no new entries before weekend
+2026-12-11 22:33,,,,,error,OANDA position 504: temporary gateway error (HTML page)
