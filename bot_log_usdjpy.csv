@@ -32335,3 +32335,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-11 07:42,161.361,3,,yes,holding,SHORT -0.0%
 2026-12-11 07:43,161.361,3,,yes,holding,SHORT -0.0%
 2026-12-11 07:44,161.361,3,,yes,holding,SHORT -0.0%
+2026-12-11 07:45,161.22,2,rsi_in_short_range,yes,holding,SHORT 0.1%
