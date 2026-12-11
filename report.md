@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-11 21:29 UTC)
+# Bot report (generated 2026-12-11 21:30 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-11 21:29 | 1439 | 0 | 0 | 16 | 25 | -19.52 |  |
-| USD/JPY | 12-11 21:29 | 1378 | 3 | 1 | 81 | 32 | -1.20 |  |
-| GBP/USD | 12-11 21:29 | 1378 | 3 | 0 | 76 | 34 | -0.27 | yes |
-| EUR/USD | 12-11 21:29 | 1378 | 2 | 0 | 75 | 35 | -0.64 | yes |
-| EUR/GBP | 12-11 21:29 | 1378 | 3 | 1 | 71 | 25 | -1.16 | yes |
+| Bitcoin 15m | 12-11 21:30 | 1439 | 0 | 0 | 16 | 25 | -19.52 |  |
+| USD/JPY | 12-11 21:30 | 1378 | 3 | 1 | 81 | 32 | -1.20 |  |
+| GBP/USD | 12-11 21:30 | 1378 | 3 | 0 | 77 | 34 | -0.29 |  |
+| EUR/USD | 12-11 21:30 | 1378 | 2 | 0 | 76 | 36 | -0.51 |  |
+| EUR/GBP | 12-11 21:30 | 1378 | 3 | 1 | 72 | 26 | -1.14 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -45,38 +45,38 @@
 - USD/JPY: short +0.13%
 - USD/JPY: short -0.04%
 - USD/JPY totals: long 44 trades -0.74%, short 37 trades -0.45%
-- GBP/USD: short +0.17%
 - GBP/USD: long -0.11%
 - GBP/USD: short +0.32%
 - GBP/USD: short -0.11%
 - GBP/USD: long -0.14%
-- GBP/USD totals: long 37 trades -1.13%, short 39 trades +0.86%
-- EUR/USD: long -0.05%
+- GBP/USD: short -0.02%
+- GBP/USD totals: long 37 trades -1.13%, short 40 trades +0.84%
 - EUR/USD: short +0.17%
 - EUR/USD: short -0.14%
 - EUR/USD: short +0.05%
 - EUR/USD: long -0.14%
-- EUR/USD totals: long 39 trades -0.93%, short 36 trades +0.29%
-- EUR/GBP: short -0.07%
+- EUR/USD: short +0.13%
+- EUR/USD totals: long 39 trades -0.93%, short 37 trades +0.42%
 - EUR/GBP: short -0.06%
 - EUR/GBP: long -0.09%
 - EUR/GBP: short -0.00%
 - EUR/GBP: long +0.09%
-- EUR/GBP totals: long 40 trades -0.81%, short 31 trades -0.35%
+- EUR/GBP: short +0.02%
+- EUR/GBP totals: long 40 trades -0.81%, short 32 trades -0.33%
 
 ## Account (latest hourly snapshot)
 - 2026-12-11 21:00 UTC AlpacaCrypto: balance 926.55, equity 971.78, free 926.55
 - 2026-12-11 21:20 UTC Oanda: balance 585.4490, equity 585.4386, free 100.4016
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-11 10:15,EUR/USD,buy,4539,1.08391,1.08397,0.0055,10000.0,,10000,filled,conf 2
-- 2026-12-11 11:56,EUR/USD,sell,broker,,1.08237,,,,,filled,closed by broker stop/TP; P/L -16.0000
-- 2026-12-11 12:04,USD/JPY,short,4603,161.23,161.21,-0.0124,5000.0,,5000,filled,conf 4
 - 2026-12-11 13:38,GBP/USD,sell,broker,,1.29461,,,,,filled,closed by broker stop/TP; P/L -9.8000
 - 2026-12-11 13:52,EUR/GBP,short,4667,0.83505,0.83498,-0.0084,5000.0,,5000,filled,conf 4
 - 2026-12-11 14:56,EUR/USD,short,4675,1.07996,1.07858,-0.1278,2500.0,,2500,filled,conf 4
 - 2026-12-11 16:00,USD/JPY,cover,4681,161.288,161.291,0.0019,5000.0,5000.0,,filled,SIGNAL EXIT; score 0/3 (-0.0%)
 - 2026-12-11 16:38,GBP/USD,short,4687,1.29161,1.29205,0.0341,2500.0,,2500,filled,conf 4
+- 2026-12-11 21:30,GBP/USD,cover,4693,1.29188,1.29204,0.0124,2500.0,2500.0,,filled,WEEKEND FLATTEN (0.0%)
+- 2026-12-11 21:30,EUR/USD,cover,4697,1.07855,1.07868,0.0121,2500.0,2500.0,,filled,WEEKEND FLATTEN (0.0%)
+- 2026-12-11 21:30,EUR/GBP,cover,4701,0.83488,0.83492,0.0048,5000.0,5000.0,,filled,WEEKEND FLATTEN (0.0%)
 
 ## Recent Gemini decisions
 - 2026-12-11 10:15,EUR/USD,buy,long,1.08391,0.00015,1.082669,1.081005,1.079672,86.4,0.000823,2,2,+0.23% (take profit) or -0.15% (stop loss); set from recent volatility,RSI at 86.4 indicates an exhausted
@@ -93,18 +93,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-11 21:27 price 46665.89 no_trade short-term trend not up
 - Bitcoin 15m 12-11 21:28 price 46692.51 no_trade short-term trend not up
 - Bitcoin 15m 12-11 21:29 price 46690.67 no_trade short-term trend not up
-- USD/JPY 12-11 21:27 price 161.378 no_trade no new entries before weekend
+- Bitcoin 15m 12-11 21:30 price 46665 no_trade short-term trend not up
 - USD/JPY 12-11 21:28 price 161.378 no_trade no new entries before weekend
 - USD/JPY 12-11 21:29 price 161.378 no_trade no new entries before weekend
-- GBP/USD 12-11 21:27 price 1.29164 holding SHORT 0.0%
+- USD/JPY 12-11 21:30 price 161.388 no_trade no new entries before weekend
 - GBP/USD 12-11 21:28 price 1.29164 holding SHORT 0.0%
 - GBP/USD 12-11 21:29 price 1.29164 holding SHORT 0.0%
-- EUR/USD 12-11 21:27 price 1.07849 holding SHORT 0.0%
+- GBP/USD 12-11 21:30 price 1.29188 cover WEEKEND FLATTEN (0.0%)
 - EUR/USD 12-11 21:28 price 1.07849 holding SHORT 0.0%
 - EUR/USD 12-11 21:29 price 1.07849 holding SHORT 0.0%
-- EUR/GBP 12-11 21:27 price 0.83496 holding SHORT 0.0%
+- EUR/USD 12-11 21:30 price 1.07855 cover WEEKEND FLATTEN (0.0%)
 - EUR/GBP 12-11 21:28 price 0.83496 holding SHORT 0.0%
 - EUR/GBP 12-11 21:29 price 0.83496 holding SHORT 0.0%
+- EUR/GBP 12-11 21:30 price 0.83488 cover WEEKEND FLATTEN (0.0%)
