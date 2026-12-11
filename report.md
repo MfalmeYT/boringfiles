@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-11 09:30 UTC)
+# Bot report (generated 2026-12-11 09:31 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-11 09:30 | 1436 | 1 | 0 | 16 | 25 | -19.52 |  |
-| USD/JPY | 12-11 09:30 | 1375 | 5 | 1 | 80 | 32 | -1.16 |  |
-| GBP/USD | 12-11 09:30 | 1375 | 3 | 0 | 75 | 35 | -0.13 |  |
-| EUR/USD | 12-11 09:30 | 1375 | 2 | 0 | 74 | 35 | -0.50 |  |
-| EUR/GBP | 12-11 09:30 | 1375 | 5 | 0 | 71 | 25 | -1.16 |  |
+| Bitcoin 15m | 12-11 09:31 | 1436 | 1 | 0 | 16 | 25 | -19.52 |  |
+| USD/JPY | 12-11 09:31 | 1375 | 5 | 1 | 80 | 32 | -1.16 |  |
+| GBP/USD | 12-11 09:31 | 1375 | 3 | 0 | 75 | 35 | -0.13 |  |
+| EUR/USD | 12-11 09:31 | 1375 | 2 | 0 | 74 | 35 | -0.50 |  |
+| EUR/GBP | 12-11 09:31 | 1375 | 5 | 0 | 71 | 25 | -1.16 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-11 09:28 price 46563.99 no_trade score below 2
 - Bitcoin 15m 12-11 09:29 price 46542.11 no_trade score below 2
 - Bitcoin 15m 12-11 09:30 price 46548.02 no_trade score below 2
-- USD/JPY 12-11 09:28 price 161.074 no_trade re-entry cooldown
+- Bitcoin 15m 12-11 09:31 price 46585.61 no_trade score below 2
 - USD/JPY 12-11 09:29 price 161.074 no_trade re-entry cooldown
 - USD/JPY 12-11 09:30 price 161.036 no_trade re-entry cooldown
-- GBP/USD 12-11 09:28 price 1.29616 no_trade re-entry cooldown
+- USD/JPY 12-11 09:31 price 161.036 no_trade re-entry cooldown
 - GBP/USD 12-11 09:29 price 1.29616 no_trade re-entry cooldown
 - GBP/USD 12-11 09:30 price 1.29657 no_trade re-entry cooldown
-- EUR/USD 12-11 09:28 price 1.08287 no_trade re-entry cooldown
+- GBP/USD 12-11 09:31 price 1.29657 no_trade re-entry cooldown
 - EUR/USD 12-11 09:29 price 1.08287 no_trade re-entry cooldown
 - EUR/USD 12-11 09:30 price 1.08285 no_trade re-entry cooldown
-- EUR/GBP 12-11 09:28 price 0.83546 no_trade re-entry cooldown
+- EUR/USD 12-11 09:31 price 1.08285 no_trade re-entry cooldown
 - EUR/GBP 12-11 09:29 price 0.83546 no_trade re-entry cooldown
 - EUR/GBP 12-11 09:30 price 0.83517 no_trade re-entry cooldown
+- EUR/GBP 12-11 09:31 price 0.83517 no_trade re-entry cooldown
