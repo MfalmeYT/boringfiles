@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-11 22:34 UTC)
+# Bot report (generated 2026-12-11 22:35 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-11 22:34 | 1436 | 0 | 0 | 16 | 25 | -19.52 |  |
-| USD/JPY | 12-11 22:33 | 1378 | 3 | 2 | 81 | 32 | -1.20 |  |
-| GBP/USD | 12-11 22:34 | 1378 | 3 | 1 | 77 | 34 | -0.29 |  |
-| EUR/USD | 12-11 22:34 | 1378 | 2 | 1 | 76 | 36 | -0.51 |  |
-| EUR/GBP | 12-11 22:34 | 1378 | 3 | 2 | 72 | 26 | -1.14 |  |
+| Bitcoin 15m | 12-11 22:35 | 1435 | 0 | 0 | 16 | 25 | -19.52 |  |
+| USD/JPY | 12-11 21:58 | 1377 | 3 | 1 | 81 | 32 | -1.20 |  |
+| GBP/USD | 12-11 21:58 | 1377 | 3 | 0 | 77 | 34 | -0.29 |  |
+| EUR/USD | 12-11 21:58 | 1377 | 2 | 0 | 76 | 36 | -0.51 |  |
+| EUR/GBP | 12-11 21:58 | 1377 | 3 | 1 | 72 | 26 | -1.14 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -28,14 +28,10 @@
 
 ## Errors in the last 24h (grouped)
 - x1 USD/JPY: OANDA candles 522: temporary gateway error (HTML page)
-- x1 USD/JPY: OANDA position 504: temporary gateway error (HTML page)
-- x1 GBP/USD: OANDA position 504: temporary gateway error (HTML page)
-- x1 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x1 EUR/GBP: OANDA candles 504: temporary gateway error (HTML page)
-- x1 EUR/GBP: OANDA position 503 [req #]: {"errorMessage":"Unable to service request; please try again later."}
 
 ## OANDA 401 errors, last 24h
-- count: 1; request IDs for OANDA support: 115623674773504450
+- count: 0
 
 ## Latest closed trades
 - Bitcoin 15m: long -2.41%
@@ -99,16 +95,16 @@
 ## Latest log rows
 - Bitcoin 15m 12-11 22:30 price 46773.48 no_trade 1Hour trend not up
 - Bitcoin 15m 12-11 22:31 price 46777.82 no_trade 1Hour trend not up
-- Bitcoin 15m 12-11 22:34 price 46733.3 no_trade 1Hour trend not up
+- Bitcoin 15m 12-11 22:35 price 46720.23 no_trade 1Hour trend not up
+- USD/JPY 12-11 21:56 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:57 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:58 price 161.384 no_trade no new entries before weekend
-- USD/JPY 12-11 22:33 price  error OANDA position 504: temporary gateway error (HTML page)
+- GBP/USD 12-11 21:56 price 1.29176 no_trade no new entries before weekend
 - GBP/USD 12-11 21:57 price 1.29176 no_trade no new entries before weekend
 - GBP/USD 12-11 21:58 price 1.29176 no_trade no new entries before weekend
-- GBP/USD 12-11 22:34 price  error OANDA position 504: temporary gateway error (HTML page)
+- EUR/USD 12-11 21:56 price 1.07844 no_trade no new entries before weekend
 - EUR/USD 12-11 21:57 price 1.07844 no_trade no new entries before weekend
 - EUR/USD 12-11 21:58 price 1.07844 no_trade no new entries before weekend
-- EUR/USD 12-11 22:34 price  error OANDA position 401 [req 115623674773504450]: {"errorMessage":"Insufficient authorization t
+- EUR/GBP 12-11 21:56 price 0.83487 no_trade no new entries before weekend
 - EUR/GBP 12-11 21:57 price 0.83487 no_trade no new entries before weekend
 - EUR/GBP 12-11 21:58 price 0.83487 no_trade no new entries before weekend
-- EUR/GBP 12-11 22:34 price  error OANDA position 503 [req 61580479300155696]: {"errorMessage":"Unable to service request; pl
