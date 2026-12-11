@@ -32638,3 +32638,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-11 13:52,0.83505,2,price_below_trend_ema,no,short,conf 4: Fresh EMA crossover supports short; but price sits at EMA50 support | 5000 units (reduced for margin)
 2026-12-11 13:53,0.83505,2,price_below_trend_ema,yes,holding,SHORT -0.0%
 2026-12-11 13:54,0.83505,2,price_below_trend_ema,yes,holding,SHORT -0.0%
+2026-12-11 13:55,0.83505,2,price_below_trend_ema,yes,holding,SHORT -0.0%
