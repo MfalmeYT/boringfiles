@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-11 13:11 UTC)
+# Bot report (generated 2026-12-11 13:12 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-11 13:11 | 1436 | 0 | 0 | 16 | 25 | -19.52 |  |
-| USD/JPY | 12-11 13:11 | 1375 | 5 | 1 | 80 | 32 | -1.16 | yes |
-| GBP/USD | 12-11 13:11 | 1375 | 3 | 0 | 75 | 35 | -0.13 | yes |
-| EUR/USD | 12-11 13:11 | 1375 | 2 | 0 | 75 | 35 | -0.64 |  |
-| EUR/GBP | 12-11 13:11 | 1375 | 4 | 0 | 71 | 25 | -1.16 |  |
+| Bitcoin 15m | 12-11 13:12 | 1436 | 0 | 0 | 16 | 25 | -19.52 |  |
+| USD/JPY | 12-11 13:12 | 1375 | 5 | 1 | 80 | 32 | -1.16 | yes |
+| GBP/USD | 12-11 13:12 | 1375 | 3 | 0 | 75 | 35 | -0.13 | yes |
+| EUR/USD | 12-11 13:12 | 1375 | 2 | 0 | 75 | 35 | -0.64 |  |
+| EUR/GBP | 12-11 13:12 | 1375 | 4 | 0 | 71 | 25 | -1.16 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-11 13:09 price 46663.79 no_trade 1Hour trend not up
 - Bitcoin 15m 12-11 13:10 price 46627.8 no_trade 1Hour trend not up
 - Bitcoin 15m 12-11 13:11 price 46680.07 no_trade 1Hour trend not up
-- USD/JPY 12-11 13:09 price 161.188 holding SHORT 0.0%
+- Bitcoin 15m 12-11 13:12 price 46670.37 no_trade 1Hour trend not up
 - USD/JPY 12-11 13:10 price 161.188 holding SHORT 0.0%
 - USD/JPY 12-11 13:11 price 161.188 holding SHORT 0.0%
-- GBP/USD 12-11 13:09 price 1.29652 holding -0.0%
+- USD/JPY 12-11 13:12 price 161.188 holding SHORT 0.0%
 - GBP/USD 12-11 13:10 price 1.29652 holding -0.0%
 - GBP/USD 12-11 13:11 price 1.29652 holding -0.0%
-- EUR/USD 12-11 13:09 price 1.08278 no_trade re-entry cooldown
+- GBP/USD 12-11 13:12 price 1.29652 holding -0.0%
 - EUR/USD 12-11 13:10 price 1.08278 no_trade re-entry cooldown
 - EUR/USD 12-11 13:11 price 1.08278 no_trade re-entry cooldown
-- EUR/GBP 12-11 13:09 price 0.83515 no_trade Gemini cooldown
+- EUR/USD 12-11 13:12 price 1.08278 no_trade re-entry cooldown
 - EUR/GBP 12-11 13:10 price 0.83515 no_trade Gemini cooldown
 - EUR/GBP 12-11 13:11 price 0.83515 no_trade Gemini cooldown
+- EUR/GBP 12-11 13:12 price 0.83515 no_trade Gemini cooldown
