@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-11 21:39 UTC)
+# Bot report (generated 2026-12-11 21:40 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-11 21:39 | 1439 | 0 | 0 | 16 | 25 | -19.52 |  |
-| USD/JPY | 12-11 21:39 | 1378 | 3 | 1 | 81 | 32 | -1.20 |  |
-| GBP/USD | 12-11 21:39 | 1378 | 3 | 0 | 77 | 34 | -0.29 |  |
-| EUR/USD | 12-11 21:39 | 1378 | 2 | 0 | 76 | 36 | -0.51 |  |
-| EUR/GBP | 12-11 21:39 | 1378 | 3 | 1 | 72 | 26 | -1.14 |  |
+| Bitcoin 15m | 12-11 21:40 | 1439 | 0 | 0 | 16 | 25 | -19.52 |  |
+| USD/JPY | 12-11 21:40 | 1378 | 3 | 1 | 81 | 32 | -1.20 |  |
+| GBP/USD | 12-11 21:40 | 1378 | 3 | 0 | 77 | 34 | -0.29 |  |
+| EUR/USD | 12-11 21:40 | 1378 | 2 | 0 | 76 | 36 | -0.51 |  |
+| EUR/GBP | 12-11 21:40 | 1378 | 3 | 1 | 72 | 26 | -1.14 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -93,18 +93,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-11 21:37 price 46726.43 no_trade 1Hour trend not up
 - Bitcoin 15m 12-11 21:38 price 46697.88 no_trade 1Hour trend not up
 - Bitcoin 15m 12-11 21:39 price 46644.45 no_trade score below 2
-- USD/JPY 12-11 21:37 price 161.388 no_trade no new entries before weekend
+- Bitcoin 15m 12-11 21:40 price 46649.09 no_trade score below 2
 - USD/JPY 12-11 21:38 price 161.388 no_trade no new entries before weekend
 - USD/JPY 12-11 21:39 price 161.388 no_trade no new entries before weekend
-- GBP/USD 12-11 21:37 price 1.29188 no_trade no new entries before weekend
+- USD/JPY 12-11 21:40 price 161.388 no_trade no new entries before weekend
 - GBP/USD 12-11 21:38 price 1.29188 no_trade no new entries before weekend
 - GBP/USD 12-11 21:39 price 1.29188 no_trade no new entries before weekend
-- EUR/USD 12-11 21:37 price 1.07855 no_trade no new entries before weekend
+- GBP/USD 12-11 21:40 price 1.29188 no_trade no new entries before weekend
 - EUR/USD 12-11 21:38 price 1.07855 no_trade no new entries before weekend
 - EUR/USD 12-11 21:39 price 1.07855 no_trade no new entries before weekend
-- EUR/GBP 12-11 21:37 price 0.83488 no_trade no new entries before weekend
+- EUR/USD 12-11 21:40 price 1.07855 no_trade no new entries before weekend
 - EUR/GBP 12-11 21:38 price 0.83488 no_trade no new entries before weekend
 - EUR/GBP 12-11 21:39 price 0.83488 no_trade no new entries before weekend
+- EUR/GBP 12-11 21:40 price 0.83488 no_trade no new entries before weekend
