@@ -32760,3 +32760,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-12 19:16,,,,,error,Alpaca position 503: {"message": "service temporary unavailable."} 
 2026-12-12 19:17,,,,,error,Alpaca position 503: {"message": "service temporary unavailable."} 
 2026-12-12 19:19,,,,,error,HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/positions/BTCUSD (Cau
+2026-12-12 19:21,,,,,error,HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/positions/BTCUSD (Cau
