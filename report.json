@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-12 20:45",
+ "generated_utc": "2026-12-12 20:48",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-12 20:43",
-   "runs_24h": 1341,
+   "last_run_utc": "2026-12-12 20:46",
+   "runs_24h": 1339,
    "entries_24h": 1,
-   "errors_24h": 44,
+   "errors_24h": 45,
    "closed_trades": 16,
    "win_pct": 25,
    "total_pct_after_fees": -19.52,
@@ -27,7 +27,7 @@
    "market": "USD/JPY",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:33",
-   "runs_24h": 73,
+   "runs_24h": 70,
    "entries_24h": 0,
    "errors_24h": 1,
    "closed_trades": 81,
@@ -49,7 +49,7 @@
    "market": "GBP/USD",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:34",
-   "runs_24h": 73,
+   "runs_24h": 70,
    "entries_24h": 0,
    "errors_24h": 1,
    "closed_trades": 77,
@@ -71,7 +71,7 @@
    "market": "EUR/USD",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:34",
-   "runs_24h": 73,
+   "runs_24h": 70,
    "entries_24h": 0,
    "errors_24h": 1,
    "closed_trades": 76,
@@ -93,7 +93,7 @@
    "market": "EUR/GBP",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:34",
-   "runs_24h": 73,
+   "runs_24h": 70,
    "entries_24h": 0,
    "errors_24h": 1,
    "closed_trades": 72,
@@ -122,7 +122,7 @@
   {
    "market": "Bitcoin 15m",
    "text": "HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p",
-   "count": 36
+   "count": 37
   },
   {
    "market": "USD/JPY",
