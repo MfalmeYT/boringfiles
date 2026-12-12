@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-12 06:18",
+ "generated_utc": "2026-12-12 06:19",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-12 06:18",
+   "last_run_utc": "2026-12-12 06:19",
    "runs_24h": 1438,
    "entries_24h": 1,
    "errors_24h": 0,
@@ -27,9 +27,9 @@
    "market": "USD/JPY",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:33",
-   "runs_24h": 940,
+   "runs_24h": 939,
    "entries_24h": 2,
-   "errors_24h": 2,
+   "errors_24h": 1,
    "closed_trades": 81,
    "win_pct": 32,
    "total_pct_after_fees": -1.2,
@@ -49,7 +49,7 @@
    "market": "GBP/USD",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:34",
-   "runs_24h": 940,
+   "runs_24h": 939,
    "entries_24h": 2,
    "errors_24h": 1,
    "closed_trades": 77,
@@ -71,7 +71,7 @@
    "market": "EUR/USD",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:34",
-   "runs_24h": 940,
+   "runs_24h": 939,
    "entries_24h": 2,
    "errors_24h": 1,
    "closed_trades": 76,
@@ -93,7 +93,7 @@
    "market": "EUR/GBP",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:34",
-   "runs_24h": 940,
+   "runs_24h": 939,
    "entries_24h": 1,
    "errors_24h": 2,
    "closed_trades": 72,
@@ -114,11 +114,6 @@
  ],
  "oanda_401_24h": 1,
  "errors_24h": [
-  {
-   "market": "USD/JPY",
-   "text": "OANDA candles 522: temporary gateway error (HTML page)",
-   "count": 1
-  },
   {
    "market": "USD/JPY",
    "text": "OANDA position 504: temporary gateway error (HTML page)",
