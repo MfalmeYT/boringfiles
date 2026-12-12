@@ -32522,3 +32522,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-12 15:18,48050.29,3,,yes,holding,1.7%
 2026-12-12 15:19,48061.04,3,,yes,holding,1.7%
 2026-12-12 15:20,48083.01,3,,yes,holding,1.7%
+2026-12-12 15:21,48220.59,2,rsi_in_range,yes,holding,2.0%
