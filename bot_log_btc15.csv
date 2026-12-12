@@ -32775,3 +32775,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-12 19:41,,,,,error,HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/positions/BTCUSD (Cau
 2026-12-12 19:43,,,,,error,HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/positions/BTCUSD (Cau
 2026-12-12 19:44,,,,,error,HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/positions/BTCUSD (Cau
+2026-12-12 19:46,,,,,error,HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/positions/BTCUSD (Cau
