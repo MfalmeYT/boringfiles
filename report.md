@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-12 22:32 UTC)
+# Bot report (generated 2026-12-12 22:33 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,8 +13,8 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-12 22:32 | 1317 | 1 | 58 | 16 | 25 | -19.52 | yes |
-| USD/JPY | 12-11 22:33 | 1 | 0 | 1 | 81 | 32 | -1.20 |  |
+| Bitcoin 15m | 12-12 22:33 | 1318 | 1 | 58 | 16 | 25 | -19.52 | yes |
+| USD/JPY | 12-11 22:33 | 0 | 0 | 0 | 81 | 32 | -1.20 |  |
 | GBP/USD | 12-11 22:34 | 1 | 0 | 1 | 77 | 34 | -0.29 |  |
 | EUR/USD | 12-11 22:34 | 1 | 0 | 1 | 76 | 36 | -0.51 |  |
 | EUR/GBP | 12-11 22:34 | 1 | 0 | 1 | 72 | 26 | -1.14 |  |
@@ -29,7 +29,6 @@
 ## Errors in the last 24h (grouped)
 - x50 Bitcoin 15m: HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p
 - x8 Bitcoin 15m: Alpaca position 503: {"message": "service temporary unavailable."} 
-- x1 USD/JPY: OANDA position 504: temporary gateway error (HTML page)
 - x1 GBP/USD: OANDA position 504: temporary gateway error (HTML page)
 - x1 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x1 EUR/GBP: OANDA position 503 [req #]: {"errorMessage":"Unable to service request; please try again later."}
@@ -97,9 +96,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-12 22:30 price 48111.16 holding 1.8%
 - Bitcoin 15m 12-12 22:31 price 48134.57 holding 1.8%
 - Bitcoin 15m 12-12 22:32 price 48067.87 holding 1.7%
+- Bitcoin 15m 12-12 22:33 price 48068.47 holding 1.7%
 - USD/JPY 12-11 21:57 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:58 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 22:33 price  error OANDA position 504: temporary gateway error (HTML page)

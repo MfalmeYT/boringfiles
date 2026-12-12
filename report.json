@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-12 22:32",
+ "generated_utc": "2026-12-12 22:33",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-12 22:32",
-   "runs_24h": 1317,
+   "last_run_utc": "2026-12-12 22:33",
+   "runs_24h": 1318,
    "entries_24h": 1,
    "errors_24h": 58,
    "closed_trades": 16,
@@ -27,9 +27,9 @@
    "market": "USD/JPY",
    "enabled": true,
    "last_run_utc": "2026-12-11 22:33",
-   "runs_24h": 1,
+   "runs_24h": 0,
    "entries_24h": 0,
-   "errors_24h": 1,
+   "errors_24h": 0,
    "closed_trades": 81,
    "win_pct": 32,
    "total_pct_after_fees": -1.2,
@@ -123,11 +123,6 @@
    "market": "Bitcoin 15m",
    "text": "HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p",
    "count": 50
-  },
-  {
-   "market": "USD/JPY",
-   "text": "OANDA position 504: temporary gateway error (HTML page)",
-   "count": 1
   },
   {
    "market": "GBP/USD",
