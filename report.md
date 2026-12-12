@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-12 21:19 UTC)
+# Bot report (generated 2026-12-12 21:22 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-12 21:18 | 1318 | 1 | 55 | 16 | 25 | -19.52 | yes |
-| USD/JPY | 12-11 22:33 | 39 | 0 | 1 | 81 | 32 | -1.20 |  |
-| GBP/USD | 12-11 22:34 | 39 | 0 | 1 | 77 | 34 | -0.29 |  |
-| EUR/USD | 12-11 22:34 | 39 | 0 | 1 | 76 | 36 | -0.51 |  |
-| EUR/GBP | 12-11 22:34 | 39 | 0 | 1 | 72 | 26 | -1.14 |  |
+| Bitcoin 15m | 12-12 21:21 | 1316 | 1 | 56 | 16 | 25 | -19.52 | yes |
+| USD/JPY | 12-11 22:33 | 36 | 0 | 1 | 81 | 32 | -1.20 |  |
+| GBP/USD | 12-11 22:34 | 36 | 0 | 1 | 77 | 34 | -0.29 |  |
+| EUR/USD | 12-11 22:34 | 36 | 0 | 1 | 76 | 36 | -0.51 |  |
+| EUR/GBP | 12-11 22:34 | 36 | 0 | 1 | 72 | 26 | -1.14 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -27,7 +27,7 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- x47 Bitcoin 15m: HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p
+- x48 Bitcoin 15m: HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p
 - x8 Bitcoin 15m: Alpaca position 503: {"message": "service temporary unavailable."} 
 - x1 USD/JPY: OANDA position 504: temporary gateway error (HTML page)
 - x1 GBP/USD: OANDA position 504: temporary gateway error (HTML page)
@@ -97,9 +97,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-12 21:08 price  error HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with 
 - Bitcoin 15m 12-12 21:12 price  error HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with 
-- Bitcoin 15m 12-12 21:18 price  error HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with 
+- Bitcoin 15m 12-12 21:15 price  error HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with 
+- Bitcoin 15m 12-12 21:21 price  error HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with 
 - USD/JPY 12-11 21:57 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:58 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 22:33 price  error OANDA position 504: temporary gateway error (HTML page)
