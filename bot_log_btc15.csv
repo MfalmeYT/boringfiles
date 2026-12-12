@@ -32753,3 +32753,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-12 19:09,47700.92,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,0.9%
 2026-12-12 19:10,,,,,error,Alpaca position 503: {"message": "service temporary unavailable."} 
 2026-12-12 19:11,,,,,error,Alpaca position 503: {"message": "service temporary unavailable."} 
+2026-12-12 19:12,,,,,error,Alpaca position 503: {"message": "service temporary unavailable."} 
