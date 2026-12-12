@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-12 00:05 UTC)
+# Bot report (generated 2026-12-12 00:06 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-12 00:05 | 1438 | 0 | 0 | 16 | 25 | -19.52 |  |
-| USD/JPY | 12-11 22:33 | 1313 | 3 | 2 | 81 | 32 | -1.20 |  |
-| GBP/USD | 12-11 22:34 | 1313 | 2 | 1 | 77 | 34 | -0.29 |  |
-| EUR/USD | 12-11 22:34 | 1313 | 2 | 1 | 76 | 36 | -0.51 |  |
-| EUR/GBP | 12-11 22:34 | 1313 | 2 | 2 | 72 | 26 | -1.14 |  |
+| Bitcoin 15m | 12-12 00:06 | 1438 | 1 | 0 | 16 | 25 | -19.52 | yes |
+| USD/JPY | 12-11 22:33 | 1312 | 3 | 2 | 81 | 32 | -1.20 |  |
+| GBP/USD | 12-11 22:34 | 1312 | 2 | 1 | 77 | 34 | -0.29 |  |
+| EUR/USD | 12-11 22:34 | 1312 | 2 | 1 | 76 | 36 | -0.51 |  |
+| EUR/GBP | 12-11 22:34 | 1312 | 2 | 2 | 72 | 26 | -1.14 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -73,7 +73,6 @@
 - 2026-12-11 23:57 UTC AlpacaCrypto: balance 926.55, equity 971.81, free 926.55
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-11 13:38,GBP/USD,sell,broker,,1.29461,,,,,filled,closed by broker stop/TP; P/L -9.8000
 - 2026-12-11 13:52,EUR/GBP,short,4667,0.83505,0.83498,-0.0084,5000.0,,5000,filled,conf 4
 - 2026-12-11 14:56,EUR/USD,short,4675,1.07996,1.07858,-0.1278,2500.0,,2500,filled,conf 4
 - 2026-12-11 16:00,USD/JPY,cover,4681,161.288,161.291,0.0019,5000.0,5000.0,,filled,SIGNAL EXIT; score 0/3 (-0.0%)
@@ -81,13 +80,14 @@
 - 2026-12-11 21:30,GBP/USD,cover,4693,1.29188,1.29204,0.0124,2500.0,2500.0,,filled,WEEKEND FLATTEN (0.0%)
 - 2026-12-11 21:30,EUR/USD,cover,4697,1.07855,1.07868,0.0121,2500.0,2500.0,,filled,WEEKEND FLATTEN (0.0%)
 - 2026-12-11 21:30,EUR/GBP,cover,4701,0.83488,0.83492,0.0048,5000.0,5000.0,,filled,WEEKEND FLATTEN (0.0%)
+- 2026-12-12 00:06,Bitcoin 15m,buy,7c79e624-53b5-4295-afb7-1c9b4656581b,47277.703,47265.416,-0.026,0.000933563,,45,filled,conf 4
 
 ## Recent Gemini decisions
-- 2026-12-11 10:15,EUR/USD,buy,long,1.08391,0.00015,1.082669,1.081005,1.079672,86.4,0.000823,2,2,+0.23% (take profit) or -0.15% (stop loss); set from recent volatility,RSI at 86.4 indicates an exhausted
 - 2026-12-11 12:04,USD/JPY,short,short,161.23,0.015,161.2146,161.2484,161.351,45.0,0.0964,3,4,a 0.18% fall (take profit) or a 0.12% rise (stop loss); set from recent volatility,Favorable indicator align
 - 2026-12-11 13:52,EUR/GBP,short,short,0.83505,0.0001,0.835204,0.835287,0.835037,46.0,0.000373,2,4,a 0.13% fall (take profit) or a 0.09% rise (stop loss); set from recent volatility,Fresh EMA crossover 
 - 2026-12-11 14:56,EUR/USD,short,short,1.07996,0.00016,1.080976,1.081398,1.080701,36.3,0.000794,3,4,a 0.22% fall (take profit) or a 0.15% rise (stop loss); set from recent volatility,Strong downtrend in
 - 2026-12-11 16:38,GBP/USD,short,short,1.29161,0.00014,1.292798,1.293662,1.293753,32.3,0.000896,3,4,a 0.21% fall (take profit) or a 0.14% rise (stop loss); set from recent volatility,Strong downtrend in
+- 2026-12-12 00:06,Bitcoin 15m,buy,long,47277.7,8.9,46908.17,46787.942,46719.454,70.4,189.02,2,4,+3.00% (take profit) or -2.00% (stop loss),Strong uptrend across EMAs; but RSI is overbought at 70.4
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -97,9 +97,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-12 00:03 price 46927.55 no_trade 1Hour trend not up
 - Bitcoin 15m 12-12 00:04 price 46957.33 no_trade 1Hour trend not up
 - Bitcoin 15m 12-12 00:05 price 46971.53 no_trade 1Hour trend not up
+- Bitcoin 15m 12-12 00:06 price 47277.7 buy conf 4: Strong uptrend across EMAs; but RSI is overbought at 70.4
 - USD/JPY 12-11 21:57 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:58 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 22:33 price  error OANDA position 504: temporary gateway error (HTML page)
