@@ -5,9 +5,9 @@
    "market": "Bitcoin 15m",
    "enabled": true,
    "last_run_utc": "2026-12-12 21:27",
-   "runs_24h": 1313,
+   "runs_24h": 1314,
    "entries_24h": 1,
-   "errors_24h": 57,
+   "errors_24h": 58,
    "closed_trades": 16,
    "win_pct": 25,
    "total_pct_after_fees": -19.52,
@@ -122,7 +122,7 @@
   {
    "market": "Bitcoin 15m",
    "text": "HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p",
-   "count": 49
+   "count": 50
   },
   {
    "market": "USD/JPY",
