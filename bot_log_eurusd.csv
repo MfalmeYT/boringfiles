@@ -33147,3 +33147,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-11 22:34,,,,,error,OANDA position 401 [req 115623674773504450]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-13 23:00,1.07921,3,,no,no_trade,max 3 open positions reached
 2026-12-13 23:01,1.07921,3,,no,no_trade,max 3 open positions reached
+2026-12-13 23:02,1.07921,3,,no,no_trade,max 3 open positions reached
