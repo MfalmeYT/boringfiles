@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-13 20:12",
+ "generated_utc": "2026-12-13 20:13",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-13 20:12",
-   "runs_24h": 1390,
+   "last_run_utc": "2026-12-13 20:13",
+   "runs_24h": 1391,
    "entries_24h": 0,
    "errors_24h": 23,
    "closed_trades": 16,
