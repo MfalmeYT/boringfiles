@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-13 19:11",
+ "generated_utc": "2026-12-13 19:12",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-13 19:11",
+   "last_run_utc": "2026-12-13 19:12",
    "runs_24h": 1362,
    "entries_24h": 0,
-   "errors_24h": 56,
+   "errors_24h": 55,
    "closed_trades": 16,
    "win_pct": 25,
    "total_pct_after_fees": -19.52,
@@ -117,7 +117,7 @@
   {
    "market": "Bitcoin 15m",
    "text": "Alpaca position 503: {\"message\": \"service temporary unavailable.\"} ",
-   "count": 6
+   "count": 5
   },
   {
    "market": "Bitcoin 15m",
