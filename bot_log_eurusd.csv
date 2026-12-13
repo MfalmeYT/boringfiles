@@ -33162,3 +33162,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-13 23:14,1.07921,3,,no,no_trade,max 3 open positions reached
 2026-12-13 23:15,1.07856,2,price_above_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-13 23:16,1.07856,2,price_above_trend_ema,no,no_trade,max 3 open positions reached
+2026-12-13 23:17,1.07856,2,price_above_trend_ema,no,no_trade,max 3 open positions reached
