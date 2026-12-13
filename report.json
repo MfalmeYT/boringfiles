@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-13 19:20",
+ "generated_utc": "2026-12-13 19:21",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-13 19:20",
+   "last_run_utc": "2026-12-13 19:21",
    "runs_24h": 1364,
    "entries_24h": 0,
-   "errors_24h": 49,
+   "errors_24h": 48,
    "closed_trades": 16,
    "win_pct": 25,
    "total_pct_after_fees": -19.52,
@@ -117,7 +117,7 @@
   {
    "market": "Bitcoin 15m",
    "text": "HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p",
-   "count": 49
+   "count": 48
   }
  ],
  "account": {
