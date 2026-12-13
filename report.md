@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-13 20:36 UTC)
+# Bot report (generated 2026-12-13 20:37 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-13 20:36 | 1407 | 0 | 16 | 16 | 25 | -19.52 | yes |
+| Bitcoin 15m | 12-13 20:37 | 1407 | 0 | 15 | 16 | 25 | -19.52 | yes |
 | USD/JPY | 12-11 22:33 | 0 | 0 | 0 | 81 | 32 | -1.20 |  |
 | GBP/USD | 12-11 22:34 | 0 | 0 | 0 | 77 | 34 | -0.29 |  |
 | EUR/USD | 12-11 22:34 | 0 | 0 | 0 | 76 | 36 | -0.51 |  |
@@ -27,7 +27,7 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- x16 Bitcoin 15m: HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p
+- x15 Bitcoin 15m: HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p
 
 ## OANDA 401 errors, last 24h
 - count: 0
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-13 20:34 price 47932.05 holding 1.4%
 - Bitcoin 15m 12-13 20:35 price 47925.83 holding 1.4%
 - Bitcoin 15m 12-13 20:36 price 47930.96 holding 1.4%
+- Bitcoin 15m 12-13 20:37 price 47937.11 holding 1.4%
 - USD/JPY 12-11 21:57 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:58 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 22:33 price  error OANDA position 504: temporary gateway error (HTML page)
