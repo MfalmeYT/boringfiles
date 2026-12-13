@@ -34120,3 +34120,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-13 19:14,47939.16,3,,yes,holding,1.4%
 2026-12-13 19:15,47913.7,3,,yes,holding,1.4%
 2026-12-13 19:16,47913.68,3,,yes,holding,1.4%
+2026-12-13 19:17,47901.58,2,price_above_trend_ema,yes,holding,1.3%
