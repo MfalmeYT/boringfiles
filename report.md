@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-13 19:19 UTC)
+# Bot report (generated 2026-12-13 19:20 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-13 19:19 | 1363 | 0 | 49 | 16 | 25 | -19.52 | yes |
+| Bitcoin 15m | 12-13 19:20 | 1364 | 0 | 49 | 16 | 25 | -19.52 | yes |
 | USD/JPY | 12-11 22:33 | 0 | 0 | 0 | 81 | 32 | -1.20 |  |
 | GBP/USD | 12-11 22:34 | 0 | 0 | 0 | 77 | 34 | -0.29 |  |
 | EUR/USD | 12-11 22:34 | 0 | 0 | 0 | 76 | 36 | -0.51 |  |
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-13 19:17 price 47901.58 holding 1.3%
 - Bitcoin 15m 12-13 19:18 price 47900.1 holding 1.3%
 - Bitcoin 15m 12-13 19:19 price 47894.23 holding 1.3%
+- Bitcoin 15m 12-13 19:20 price 47889.61 holding 1.3%
 - USD/JPY 12-11 21:57 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:58 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 22:33 price  error OANDA position 504: temporary gateway error (HTML page)
