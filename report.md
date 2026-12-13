@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-13 20:39 UTC)
+# Bot report (generated 2026-12-13 20:40 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-13 20:39 | 1409 | 0 | 15 | 16 | 25 | -19.52 | yes |
+| Bitcoin 15m | 12-13 20:40 | 1409 | 0 | 14 | 16 | 25 | -19.52 | yes |
 | USD/JPY | 12-11 22:33 | 0 | 0 | 0 | 81 | 32 | -1.20 |  |
 | GBP/USD | 12-11 22:34 | 0 | 0 | 0 | 77 | 34 | -0.29 |  |
 | EUR/USD | 12-11 22:34 | 0 | 0 | 0 | 76 | 36 | -0.51 |  |
@@ -27,7 +27,7 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- x15 Bitcoin 15m: HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p
+- x14 Bitcoin 15m: HTTPSConnectionPool(host='paper-api.alpaca.markets'; port=443): Max retries exceeded with url: /v2/p
 
 ## OANDA 401 errors, last 24h
 - count: 0
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 40 trades -0.81%, short 32 trades -0.33%
 
 ## Account (latest hourly snapshot)
+- 2026-12-13 20:40 UTC Oanda: balance 585.6077, equity 585.6077, free 585.6077
 - 2026-12-13 20:04 UTC AlpacaCrypto: balance 882.42, equity 972.33, free 882.42
-- 2026-12-13 19:41 UTC Oanda: balance 585.6077, equity 585.6077, free 585.6077
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-11 13:52,EUR/GBP,short,4667,0.83505,0.83498,-0.0084,5000.0,,5000,filled,conf 4
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-13 20:37 price 47937.11 holding 1.4%
 - Bitcoin 15m 12-13 20:38 price 47967.71 holding 1.5%
 - Bitcoin 15m 12-13 20:39 price 47982.9 holding 1.5%
+- Bitcoin 15m 12-13 20:40 price 47978.59 holding 1.5%
 - USD/JPY 12-11 21:57 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 21:58 price 161.384 no_trade no new entries before weekend
 - USD/JPY 12-11 22:33 price  error OANDA position 504: temporary gateway error (HTML page)
