@@ -33913,3 +33913,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 11:45,1.07531,2,rsi_in_short_range,no,no_trade,Gemini cooldown
 2026-12-14 11:46,1.07531,2,rsi_in_short_range,no,no_trade,Gemini cooldown
 2026-12-14 11:47,1.07531,2,rsi_in_short_range,no,no_trade,Gemini cooldown
+2026-12-14 11:48,1.07531,2,rsi_in_short_range,no,short,conf 2: RSI at 27.7 indicates oversold conditions; risking an immediate upward bounce | 1250 units (reduced for margin)
