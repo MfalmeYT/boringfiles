@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-14 22:59 UTC)
+# Bot report (generated 2026-12-14 23:00 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-14 22:59 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-14 21:58 | 1379 | 4 | 0 | 85 | 32 | -1.26 |  |
-| GBP/USD | 12-14 21:58 | 1379 | 5 | 0 | 81 | 35 | -0.04 | yes |
-| EUR/USD | 12-14 21:58 | 1379 | 4 | 0 | 79 | 35 | -0.52 | yes |
-| EUR/GBP | 12-14 21:58 | 1379 | 3 | 0 | 75 | 25 | -1.28 |  |
+| Bitcoin 15m | 12-14 23:00 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-14 23:00 | 1379 | 4 | 0 | 85 | 32 | -1.26 | yes |
+| GBP/USD | 12-14 23:00 | 1379 | 4 | 0 | 81 | 35 | -0.04 | yes |
+| EUR/USD | 12-14 23:00 | 1379 | 4 | 0 | 79 | 35 | -0.52 | yes |
+| EUR/GBP | 12-14 23:00 | 1379 | 3 | 0 | 75 | 25 | -1.28 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -68,7 +68,6 @@
 - 2026-12-14 22:37 UTC AlpacaCrypto: balance 926.62, equity 971.67, free 926.62
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-14 12:18,EUR/GBP,buy,4943,0.83542,0.8356,0.0215,1250.0,,1250,filled,conf 4
 - 2026-12-14 12:50,EUR/USD,cover,broker,,1.07617,,,,,filled,closed by broker stop/TP; P/L -1.3125
 - 2026-12-14 13:31,EUR/GBP,sell,broker,,0.83491,,,,,filled,closed by broker stop/TP; P/L -1.1220
 - 2026-12-14 14:17,USD/JPY,sell,broker,,161.765,,,,,filled,closed by broker stop/TP; P/L -6.6180
@@ -76,13 +75,14 @@
 - 2026-12-14 15:50,EUR/USD,short,4959,1.07456,1.07424,-0.0298,10000.0,,10000,filled,conf 4
 - 2026-12-14 17:32,USD/JPY,short,5017,161.71,161.742,0.0198,1250.0,,1250,filled,conf 5
 - 2026-12-14 19:42,USD/JPY,cover,broker,,161.885,,,,,filled,closed by broker stop/TP; P/L -1.1153
+- 2026-12-14 23:00,USD/JPY,short,5102,161.777,161.808,0.0192,1250.0,,1250,filled,conf 4
 
 ## Recent Gemini decisions
-- 2026-12-14 11:48,EUR/USD,short,short,1.07531,0.00014,1.075927,1.076539,1.07745,27.7,0.000524,2,2,a 0.15% fall (take profit) or a 0.10% rise (stop loss); set from recent volatility,RSI at 27.7 indicate
 - 2026-12-14 12:18,EUR/GBP,buy,long,0.83542,0.00011,0.835138,0.835076,0.835037,58.9,0.000342,3,4,+0.12% (take profit) or -0.08% (stop loss); set from recent volatility,Fresh bullish crossover with suppo
 - 2026-12-14 15:18,GBP/USD,short,short,1.28667,0.00016,1.287377,1.287945,1.289102,37.1,0.000872,3,4,a 0.20% fall (take profit) or a 0.14% rise (stop loss); set from recent volatility,Strong downtrend al
 - 2026-12-14 15:50,EUR/USD,short,short,1.07456,0.00014,1.075116,1.075558,1.076395,33.9,0.000638,3,4,a 0.18% fall (take profit) or a 0.12% rise (stop loss); set from recent volatility,Strong downtrend in
 - 2026-12-14 17:32,USD/JPY,short,short,161.71,0.016,161.8005,161.8218,161.7621,38.3,0.0727,3,5,a 0.13% fall (take profit) or a 0.09% rise (stop loss); set from recent volatility,Strong bearish alignment
+- 2026-12-14 23:00,USD/JPY,short,short,161.777,0.012,161.7836,161.7938,161.7796,47.3,0.0467,3,4,a 0.09% fall (take profit) or a 0.06% rise (stop loss); set from recent volatility,Solid indicator alignme
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-14 22:57 price 45163.58 no_trade score below 2
 - Bitcoin 15m 12-14 22:58 price 45206.96 no_trade score below 2
 - Bitcoin 15m 12-14 22:59 price 45267.03 no_trade score below 2
-- USD/JPY 12-14 21:56 price 161.797 no_trade re-entry cooldown
+- Bitcoin 15m 12-14 23:00 price 45290.5 no_trade score below 2
 - USD/JPY 12-14 21:57 price 161.797 no_trade re-entry cooldown
 - USD/JPY 12-14 21:58 price 161.797 no_trade re-entry cooldown
-- GBP/USD 12-14 21:56 price 1.28463 holding SHORT 0.1%
+- USD/JPY 12-14 23:00 price 161.777 short conf 4: Solid indicator alignment; but price consolidated flat over recent bars | 1250 uni
 - GBP/USD 12-14 21:57 price 1.28463 holding SHORT 0.1%
 - GBP/USD 12-14 21:58 price 1.28463 holding SHORT 0.1%
-- EUR/USD 12-14 21:56 price 1.07415 holding SHORT 0.0%
+- GBP/USD 12-14 23:00 price 1.28502 holding SHORT 0.1%
 - EUR/USD 12-14 21:57 price 1.07415 holding SHORT 0.0%
 - EUR/USD 12-14 21:58 price 1.07415 holding SHORT 0.0%
-- EUR/GBP 12-14 21:56 price 0.83614 no_trade spread 0.00022 too wide vs target
+- EUR/USD 12-14 23:00 price 1.07433 holding SHORT -0.0%
 - EUR/GBP 12-14 21:57 price 0.83614 no_trade spread 0.00028 too wide vs target
 - EUR/GBP 12-14 21:58 price 0.83614 no_trade spread 0.00035 too wide vs target
+- EUR/GBP 12-14 23:00 price 0.83596 no_trade max 3 open positions reached

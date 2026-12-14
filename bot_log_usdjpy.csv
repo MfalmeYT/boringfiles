@@ -34568,3 +34568,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 21:56,161.797,2,price_below_trend_ema,no,no_trade,re-entry cooldown
 2026-12-14 21:57,161.797,2,price_below_trend_ema,no,no_trade,re-entry cooldown
 2026-12-14 21:58,161.797,2,price_below_trend_ema,no,no_trade,re-entry cooldown
+2026-12-14 23:00,161.777,3,,no,short,conf 4: Solid indicator alignment; but price consolidated flat over recent bars | 1250 units (reduced for margin)
