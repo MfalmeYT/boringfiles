@@ -34379,3 +34379,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 18:47,161.83,2,price_below_trend_ema,yes,holding,SHORT -0.1%
 2026-12-14 18:48,161.83,2,price_below_trend_ema,yes,holding,SHORT -0.1%
 2026-12-14 18:49,161.83,2,price_below_trend_ema,yes,holding,SHORT -0.1%
+2026-12-14 18:50,161.83,2,price_below_trend_ema,yes,holding,SHORT -0.1%
