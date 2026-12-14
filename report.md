@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-14 02:01 UTC)
+# Bot report (generated 2026-12-14 02:02 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-14 02:01 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-14 02:01 | 182 | 1 | 0 | 81 | 32 | -1.20 | yes |
-| GBP/USD | 12-14 02:01 | 182 | 1 | 0 | 78 | 33 | -0.35 |  |
-| EUR/USD | 12-14 02:01 | 182 | 1 | 0 | 76 | 36 | -0.51 | yes |
-| EUR/GBP | 12-14 02:01 | 182 | 0 | 0 | 72 | 26 | -1.14 |  |
+| Bitcoin 15m | 12-14 02:02 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-14 02:02 | 183 | 1 | 0 | 82 | 32 | -1.25 |  |
+| GBP/USD | 12-14 02:02 | 183 | 1 | 0 | 78 | 33 | -0.35 |  |
+| EUR/USD | 12-14 02:02 | 183 | 1 | 0 | 76 | 36 | -0.51 | yes |
+| EUR/GBP | 12-14 02:02 | 183 | 0 | 0 | 72 | 26 | -1.14 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -38,12 +38,12 @@
 - Bitcoin 15m: long -2.52%
 - Bitcoin 15m: long -2.70%
 - Bitcoin 15m: long +0.20%
-- USD/JPY: long -0.13%
 - USD/JPY: long -0.11%
 - USD/JPY: short -0.04%
 - USD/JPY: short +0.13%
 - USD/JPY: short -0.04%
-- USD/JPY totals: long 44 trades -0.74%, short 37 trades -0.45%
+- USD/JPY: long -0.05%
+- USD/JPY totals: long 45 trades -0.79%, short 37 trades -0.45%
 - GBP/USD: short +0.32%
 - GBP/USD: short -0.11%
 - GBP/USD: long -0.14%
@@ -68,7 +68,6 @@
 - 2026-12-14 01:35 UTC Oanda: balance 584.3077, equity 586.6883, free 32.7863
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-11 21:30,EUR/USD,cover,4697,1.07855,1.07868,0.0121,2500.0,2500.0,,filled,WEEKEND FLATTEN (0.0%)
 - 2026-12-11 21:30,EUR/GBP,cover,4701,0.83488,0.83492,0.0048,5000.0,5000.0,,filled,WEEKEND FLATTEN (0.0%)
 - 2026-12-12 00:06,Bitcoin 15m,buy,7c79e624-53b5-4295-afb7-1c9b4656581b,47277.703,47265.416,-0.026,0.000933563,,45,filled,conf 4
 - 2026-12-13 23:00,USD/JPY,buy,4703,161.408,161.424,0.0099,10000.0,,10000,filled,conf 4
@@ -76,6 +75,7 @@
 - 2026-12-14 00:06,Bitcoin 15m,sell,f196552b-1f41-4aae-bebb-1d49afd6d8c4,47607.425,47595.16,-0.0258,0.000931229,0.000931229,,filled,TIME STOP (48h; 0.7%)
 - 2026-12-14 00:45,GBP/USD,sell,4767,1.29146,1.29131,-0.0116,1250.0,1250.0,,filled,SIGNAL EXIT; score 0/3 (-0.1%)
 - 2026-12-14 00:52,EUR/USD,short,4773,1.07829,1.07829,0.0,2500.0,,2500,filled,conf 4
+- 2026-12-14 02:02,USD/JPY,sell,broker,,161.326,,,,,filled,closed by broker stop/TP; P/L -6.1352
 
 ## Recent Gemini decisions
 - 2026-12-11 16:38,GBP/USD,short,short,1.29161,0.00014,1.292798,1.293662,1.293753,32.3,0.000896,3,4,a 0.21% fall (take profit) or a 0.14% rise (stop loss); set from recent volatility,Strong downtrend in
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-14 01:59 price 47202.64 no_trade score below 2
 - Bitcoin 15m 12-14 02:00 price 47124.7 no_trade score below 2
 - Bitcoin 15m 12-14 02:01 price 47117.18 no_trade score below 2
-- USD/JPY 12-14 01:59 price 161.486 holding 0.0%
+- Bitcoin 15m 12-14 02:02 price 47173.59 no_trade score below 2
 - USD/JPY 12-14 02:00 price 161.362 holding -0.0%
 - USD/JPY 12-14 02:01 price 161.362 holding -0.0%
-- GBP/USD 12-14 01:59 price 1.29126 no_trade re-entry cooldown
+- USD/JPY 12-14 02:02 price 161.326 sell closed by broker stop/TP; P/L -6.1352
 - GBP/USD 12-14 02:00 price 1.29086 no_trade re-entry cooldown
 - GBP/USD 12-14 02:01 price 1.29086 no_trade re-entry cooldown
-- EUR/USD 12-14 01:59 price 1.078 holding SHORT 0.0%
+- GBP/USD 12-14 02:02 price 1.29086 no_trade re-entry cooldown
 - EUR/USD 12-14 02:00 price 1.07798 holding SHORT 0.0%
 - EUR/USD 12-14 02:01 price 1.07798 holding SHORT 0.0%
-- EUR/GBP 12-14 01:59 price 0.83485 no_trade Gemini cooldown
+- EUR/USD 12-14 02:02 price 1.07798 holding SHORT 0.0%
 - EUR/GBP 12-14 02:00 price 0.83509 no_trade Gemini cooldown
 - EUR/GBP 12-14 02:01 price 0.83509 no_trade Gemini cooldown
+- EUR/GBP 12-14 02:02 price 0.83509 no_trade Gemini cooldown
