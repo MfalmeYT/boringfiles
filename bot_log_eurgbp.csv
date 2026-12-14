@@ -34366,3 +34366,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 19:41,0.83605,3,,no,no_trade,max 3 open positions reached
 2026-12-14 19:42,0.83605,3,,no,no_trade,no margin for a trade (balance 592; free margin 66)
 2026-12-14 19:43,0.83605,3,,no,no_trade,Gemini cooldown
+2026-12-14 19:44,0.83605,3,,no,no_trade,Gemini cooldown
