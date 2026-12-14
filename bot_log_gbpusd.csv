@@ -34152,3 +34152,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 15:15,1.28667,3,,no,no_trade,re-entry cooldown
 2026-12-14 15:16,1.28667,3,,no,no_trade,re-entry cooldown
 2026-12-14 15:17,1.28667,3,,no,no_trade,re-entry cooldown
+2026-12-14 15:18,1.28667,3,,no,short,conf 4: Strong downtrend aligns with short; but low RSI increases bounce risk | 5000 units (reduced for margin)
