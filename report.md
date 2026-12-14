@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-14 19:41 UTC)
+# Bot report (generated 2026-12-14 19:42 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-14 19:41 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-14 19:41 | 1242 | 4 | 0 | 84 | 32 | -1.15 | yes |
-| GBP/USD | 12-14 19:41 | 1242 | 5 | 0 | 81 | 35 | -0.04 | yes |
-| EUR/USD | 12-14 19:41 | 1242 | 4 | 0 | 79 | 35 | -0.52 | yes |
-| EUR/GBP | 12-14 19:41 | 1242 | 3 | 0 | 75 | 25 | -1.28 |  |
+| Bitcoin 15m | 12-14 19:42 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-14 19:42 | 1243 | 4 | 0 | 85 | 32 | -1.26 |  |
+| GBP/USD | 12-14 19:42 | 1243 | 5 | 0 | 81 | 35 | -0.04 | yes |
+| EUR/USD | 12-14 19:42 | 1243 | 4 | 0 | 79 | 35 | -0.52 | yes |
+| EUR/GBP | 12-14 19:42 | 1243 | 3 | 0 | 75 | 25 | -1.28 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -38,12 +38,12 @@
 - Bitcoin 15m: long -2.52%
 - Bitcoin 15m: long -2.70%
 - Bitcoin 15m: long +0.20%
-- USD/JPY: short +0.13%
 - USD/JPY: short -0.04%
 - USD/JPY: long -0.05%
 - USD/JPY: long +0.11%
 - USD/JPY: long -0.02%
-- USD/JPY totals: long 47 trades -0.70%, short 37 trades -0.45%
+- USD/JPY: short -0.11%
+- USD/JPY totals: long 47 trades -0.70%, short 38 trades -0.56%
 - GBP/USD: short -0.02%
 - GBP/USD: long -0.06%
 - GBP/USD: short -0.07%
@@ -68,7 +68,6 @@
 - 2026-12-14 19:40 UTC AlpacaCrypto: balance 926.62, equity 971.65, free 926.62
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-14 12:18,GBP/USD,cover,broker,,1.287,,,,,filled,closed by broker stop/TP; P/L 2.8875
 - 2026-12-14 12:18,EUR/GBP,buy,4943,0.83542,0.8356,0.0215,1250.0,,1250,filled,conf 4
 - 2026-12-14 12:50,EUR/USD,cover,broker,,1.07617,,,,,filled,closed by broker stop/TP; P/L -1.3125
 - 2026-12-14 13:31,EUR/GBP,sell,broker,,0.83491,,,,,filled,closed by broker stop/TP; P/L -1.1220
@@ -76,6 +75,7 @@
 - 2026-12-14 15:18,GBP/USD,short,4955,1.28667,1.28611,-0.0435,5000.0,,5000,filled,conf 4
 - 2026-12-14 15:50,EUR/USD,short,4959,1.07456,1.07424,-0.0298,10000.0,,10000,filled,conf 4
 - 2026-12-14 17:32,USD/JPY,short,5017,161.71,161.742,0.0198,1250.0,,1250,filled,conf 5
+- 2026-12-14 19:42,USD/JPY,cover,broker,,161.885,,,,,filled,closed by broker stop/TP; P/L -1.1153
 
 ## Recent Gemini decisions
 - 2026-12-14 11:48,EUR/USD,short,short,1.07531,0.00014,1.075927,1.076539,1.07745,27.7,0.000524,2,2,a 0.15% fall (take profit) or a 0.10% rise (stop loss); set from recent volatility,RSI at 27.7 indicate
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-14 19:39 price 46715.14 no_trade score below 2
 - Bitcoin 15m 12-14 19:40 price 46741.95 no_trade score below 2
 - Bitcoin 15m 12-14 19:41 price 46711.95 no_trade score below 2
-- USD/JPY 12-14 19:39 price 161.82 holding SHORT -0.0%
+- Bitcoin 15m 12-14 19:42 price 46759.81 no_trade score below 2
 - USD/JPY 12-14 19:40 price 161.82 holding SHORT -0.0%
 - USD/JPY 12-14 19:41 price 161.82 holding SHORT -0.0%
-- GBP/USD 12-14 19:39 price 1.28478 holding SHORT 0.1%
+- USD/JPY 12-14 19:42 price 161.885 cover closed by broker stop/TP; P/L -1.1153
 - GBP/USD 12-14 19:40 price 1.28478 holding SHORT 0.1%
 - GBP/USD 12-14 19:41 price 1.28478 holding SHORT 0.1%
-- EUR/USD 12-14 19:39 price 1.07415 holding SHORT 0.0%
+- GBP/USD 12-14 19:42 price 1.28478 holding SHORT 0.1%
 - EUR/USD 12-14 19:40 price 1.07415 holding SHORT 0.0%
 - EUR/USD 12-14 19:41 price 1.07415 holding SHORT 0.0%
-- EUR/GBP 12-14 19:39 price 0.83605 no_trade max 3 open positions reached
+- EUR/USD 12-14 19:42 price 1.07415 holding SHORT 0.0%
 - EUR/GBP 12-14 19:40 price 0.83605 no_trade max 3 open positions reached
 - EUR/GBP 12-14 19:41 price 0.83605 no_trade max 3 open positions reached
+- EUR/GBP 12-14 19:42 price 0.83605 no_trade no margin for a trade (balance 592; free margin 66)
