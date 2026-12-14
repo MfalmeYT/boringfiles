@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-14 09:12 UTC)
+# Bot report (generated 2026-12-14 09:13 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-14 09:12 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-14 09:12 | 613 | 2 | 0 | 83 | 33 | -1.13 |  |
-| GBP/USD | 12-14 09:12 | 613 | 3 | 0 | 80 | 34 | -0.22 |  |
-| EUR/USD | 12-14 09:12 | 613 | 2 | 0 | 78 | 36 | -0.44 |  |
-| EUR/GBP | 12-14 09:12 | 613 | 2 | 0 | 74 | 26 | -1.22 |  |
+| Bitcoin 15m | 12-14 09:13 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-14 09:13 | 614 | 3 | 0 | 83 | 33 | -1.13 | yes |
+| GBP/USD | 12-14 09:13 | 614 | 3 | 0 | 80 | 34 | -0.22 |  |
+| EUR/USD | 12-14 09:13 | 614 | 2 | 0 | 78 | 36 | -0.44 |  |
+| EUR/GBP | 12-14 09:13 | 614 | 2 | 0 | 74 | 26 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -68,7 +68,6 @@
 - 2026-12-14 08:51 UTC AlpacaCrypto: balance 926.62, equity 971.7, free 926.62
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-14 05:02,USD/JPY,buy,4843,161.406,161.423,0.0105,10000.0,,10000,filled,conf 4
 - 2026-12-14 06:13,USD/JPY,sell,broker,,161.59,,,,,filled,closed by broker stop/TP; P/L 10.2310
 - 2026-12-14 07:25,GBP/USD,short,4851,1.2918,1.29072,-0.0836,5000.0,,5000,filled,conf 3
 - 2026-12-14 07:30,EUR/USD,short,4855,1.07797,1.07792,-0.0046,10000.0,,10000,filled,conf 4
@@ -76,13 +75,14 @@
 - 2026-12-14 08:00,EUR/GBP,buy,4863,0.83519,0.83523,0.0048,5000.0,,5000,filled,conf 5
 - 2026-12-14 08:15,EUR/GBP,sell,broker,,0.83477,,,,,filled,closed by broker stop/TP; P/L -2.9974
 - 2026-12-14 08:18,EUR/USD,cover,broker,,1.07656,,,,,filled,closed by broker stop/TP; P/L 13.6000
+- 2026-12-14 09:13,USD/JPY,buy,4871,161.794,161.871,0.0476,10000.0,,10000,filled,conf 2
 
 ## Recent Gemini decisions
-- 2026-12-14 03:45,GBP/USD,short,short,1.29112,0.00015,1.291155,1.291364,1.291775,43.2,0.000481,3,4,a 0.11% fall (take profit) or a 0.07% rise (stop loss); set from recent volatility,Trend indicators al
 - 2026-12-14 05:02,USD/JPY,buy,long,161.406,0.013,161.4028,161.4025,161.3875,50.9,0.0551,3,4,+0.10% (take profit) or -0.07% (stop loss); set from recent volatility,Fresh bull crossover with trend suppor
 - 2026-12-14 07:25,GBP/USD,short,short,1.2918,0.00016,1.291587,1.291587,1.291756,53.5,0.000472,2,3,a 0.11% fall (take profit) or a 0.07% rise (stop loss); set from recent volatility,Price is above the t
 - 2026-12-14 07:30,EUR/USD,short,short,1.07797,0.00014,1.078266,1.078326,1.078513,43.2,0.000452,3,4,a 0.13% fall (take profit) or a 0.08% rise (stop loss); set from recent volatility,Trend is slightly b
 - 2026-12-14 08:00,EUR/GBP,buy,long,0.83519,0.0001,0.83506,0.834993,0.834978,58.4,0.000223,3,5,+0.08% (take profit) or -0.05% (stop loss); set from recent volatility,Bullish alignment; fresh crossover; 
+- 2026-12-14 09:13,USD/JPY,buy,long,161.794,0.014,161.6879,161.5977,161.4952,83.5,0.0525,2,2,+0.10% (take profit) or -0.06% (stop loss); set from recent volatility,Extremely overbought RSI at 83.5 indic
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-14 09:10 price 46903.23 no_trade score below 2
 - Bitcoin 15m 12-14 09:11 price 46898.66 no_trade score below 2
 - Bitcoin 15m 12-14 09:12 price 46915.72 no_trade score below 2
-- USD/JPY 12-14 09:10 price 161.794 no_trade re-entry cooldown
+- Bitcoin 15m 12-14 09:13 price 46927.68 no_trade score below 2
 - USD/JPY 12-14 09:11 price 161.794 no_trade re-entry cooldown
 - USD/JPY 12-14 09:12 price 161.794 no_trade re-entry cooldown
-- GBP/USD 12-14 09:10 price 1.28891 no_trade re-entry cooldown
+- USD/JPY 12-14 09:13 price 161.794 buy conf 2: Extremely overbought RSI at 83.5 indicates severe exhaustion risk
 - GBP/USD 12-14 09:11 price 1.28891 no_trade re-entry cooldown
 - GBP/USD 12-14 09:12 price 1.28891 no_trade re-entry cooldown
-- EUR/USD 12-14 09:10 price 1.07638 no_trade re-entry cooldown
+- GBP/USD 12-14 09:13 price 1.28891 no_trade re-entry cooldown
 - EUR/USD 12-14 09:11 price 1.07638 no_trade re-entry cooldown
 - EUR/USD 12-14 09:12 price 1.07638 no_trade re-entry cooldown
-- EUR/GBP 12-14 09:10 price 0.8351 no_trade re-entry cooldown
+- EUR/USD 12-14 09:13 price 1.07638 no_trade re-entry cooldown
 - EUR/GBP 12-14 09:11 price 0.8351 no_trade re-entry cooldown
 - EUR/GBP 12-14 09:12 price 0.8351 no_trade re-entry cooldown
+- EUR/GBP 12-14 09:13 price 0.8351 no_trade re-entry cooldown

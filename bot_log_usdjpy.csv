@@ -33802,3 +33802,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 09:10,161.794,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-14 09:11,161.794,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-14 09:12,161.794,2,rsi_in_range,no,no_trade,re-entry cooldown
+2026-12-14 09:13,161.794,2,rsi_in_range,no,buy,conf 2: Extremely overbought RSI at 83.5 indicates severe exhaustion risk
