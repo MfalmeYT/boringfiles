@@ -33551,3 +33551,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 04:59,161.404,2,price_below_trend_ema,no,no_trade,re-entry cooldown
 2026-12-14 05:00,161.406,3,,no,no_trade,re-entry cooldown
 2026-12-14 05:01,161.406,3,,no,no_trade,re-entry cooldown
+2026-12-14 05:02,161.406,3,,no,buy,conf 4: Fresh bull crossover with trend support; but price momentum is flat.
