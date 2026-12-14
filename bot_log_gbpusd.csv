@@ -33681,3 +33681,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 07:24,1.2918,2,price_below_trend_ema,no,no_trade,re-entry cooldown
 2026-12-14 07:25,1.2918,2,price_below_trend_ema,no,short,conf 3: Price is above the trend EMA with mixed short signals. | 5000 units (reduced for margin)
 2026-12-14 07:26,1.2918,2,price_below_trend_ema,yes,holding,SHORT -0.1%
+2026-12-14 07:27,1.2918,2,price_below_trend_ema,yes,holding,SHORT -0.1%
