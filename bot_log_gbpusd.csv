@@ -33969,3 +33969,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-14 12:12,1.28738,3,,yes,holding,SHORT 0.1%
 2026-12-14 12:13,1.28738,3,,yes,holding,SHORT 0.1%
 2026-12-14 12:14,1.28738,3,,yes,holding,SHORT 0.1%
+2026-12-14 12:15,1.28731,2,rsi_in_short_range,yes,holding,SHORT 0.2%
