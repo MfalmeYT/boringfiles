@@ -35697,3 +35697,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-15 17:48,161.742,3,,no,no_trade,re-entry cooldown
 2026-12-15 17:49,161.742,3,,no,no_trade,re-entry cooldown
 2026-12-15 17:50,161.742,3,,no,no_trade,re-entry cooldown
+2026-12-15 17:51,161.742,3,,no,short,conf 4: Strong downtrend intact; but RSI near 30 suggests potential oversold bounce | 1250 units (reduced for margin)
