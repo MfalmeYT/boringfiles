@@ -35519,3 +35519,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-15 15:05,1.28318,3,,no,short,conf 2: Price is rising with EMA9 crossing above EMA21; opposing short. | 5000 units (reduced for margin)
 2026-12-15 15:06,1.28318,3,,yes,holding,SHORT -0.0%
 2026-12-15 15:07,1.28318,3,,yes,holding,SHORT -0.0%
+2026-12-15 15:08,1.28318,3,,yes,holding,SHORT -0.0%
