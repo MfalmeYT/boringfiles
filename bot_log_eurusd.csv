@@ -35901,3 +35901,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-15 21:56,1.0764,3,,no,no_trade,no margin for a trade (balance 619; free margin 13)
 2026-12-15 21:57,1.0764,3,,no,no_trade,Gemini cooldown
 2026-12-15 21:58,1.0764,3,,no,no_trade,Gemini cooldown
+2026-12-15 23:00,1.07636,2,price_below_trend_ema,no,short,conf 4: Fresh EMA crossover supports short; but price remains above EMA50.
