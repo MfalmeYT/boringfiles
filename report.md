@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-15 18:16 UTC)
+# Bot report (generated 2026-12-15 18:17 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-15 18:16 | 1438 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-15 18:16 | 1377 | 5 | 0 | 89 | 30 | -1.46 | yes |
-| GBP/USD | 12-15 18:16 | 1377 | 2 | 0 | 84 | 36 | +0.28 |  |
-| EUR/USD | 12-15 18:16 | 1377 | 3 | 0 | 83 | 36 | -0.28 |  |
-| EUR/GBP | 12-15 18:16 | 1377 | 4 | 0 | 78 | 26 | -1.23 | yes |
+| Bitcoin 15m | 12-15 18:17 | 1438 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-15 18:17 | 1377 | 5 | 0 | 89 | 30 | -1.46 | yes |
+| GBP/USD | 12-15 18:17 | 1377 | 2 | 0 | 84 | 36 | +0.28 |  |
+| EUR/USD | 12-15 18:17 | 1377 | 3 | 0 | 83 | 36 | -0.28 |  |
+| EUR/GBP | 12-15 18:17 | 1377 | 4 | 0 | 78 | 26 | -1.23 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 46 trades -0.90%, short 32 trades -0.33%
 
 ## Account (latest hourly snapshot)
-- 2026-12-15 17:18 UTC AlpacaCrypto: balance 926.62, equity 972.16, free 926.62
 - 2026-12-15 17:54 UTC Oanda: balance 618.9252, equity 620.3662, free 19.0562
+- 2026-12-15 18:17 UTC AlpacaCrypto: balance 926.62, equity 972.16, free 926.62
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-15 14:50,EUR/GBP,sell,broker,,0.8382,,,,,filled,closed by broker stop/TP; P/L 6.3528
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-15 18:14 price 45530.8 no_trade short-term trend not up
 - Bitcoin 15m 12-15 18:15 price 45552.68 no_trade short-term trend not up
 - Bitcoin 15m 12-15 18:16 price 45660.36 no_trade 1Hour trend not up
-- USD/JPY 12-15 18:14 price 161.687 holding SHORT 0.1%
+- Bitcoin 15m 12-15 18:17 price 45557.94 no_trade 1Hour trend not up
 - USD/JPY 12-15 18:15 price 161.772 holding SHORT 0.0%
 - USD/JPY 12-15 18:16 price 161.772 holding SHORT 0.0%
-- GBP/USD 12-15 18:14 price 1.28592 no_trade re-entry cooldown
+- USD/JPY 12-15 18:17 price 161.772 holding SHORT 0.0%
 - GBP/USD 12-15 18:15 price 1.28626 no_trade re-entry cooldown
 - GBP/USD 12-15 18:16 price 1.28626 no_trade re-entry cooldown
-- EUR/USD 12-15 18:14 price 1.07765 no_trade re-entry cooldown
+- GBP/USD 12-15 18:17 price 1.28626 no_trade re-entry cooldown
 - EUR/USD 12-15 18:15 price 1.07769 no_trade re-entry cooldown
 - EUR/USD 12-15 18:16 price 1.07769 no_trade re-entry cooldown
-- EUR/GBP 12-15 18:14 price 0.83804 holding 0.0%
+- EUR/USD 12-15 18:17 price 1.07769 no_trade re-entry cooldown
 - EUR/GBP 12-15 18:15 price 0.83782 holding -0.0%
 - EUR/GBP 12-15 18:16 price 0.83782 holding -0.0%
+- EUR/GBP 12-15 18:17 price 0.83782 holding -0.0%
