@@ -35449,3 +35449,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-15 14:47,0.83816,2,rsi_in_range,yes,holding,0.1%
 2026-12-15 14:48,0.83816,2,rsi_in_range,yes,holding,0.1%
 2026-12-15 14:49,0.83816,2,rsi_in_range,yes,holding,0.1%
+2026-12-15 14:50,0.8382,2,rsi_in_range,no,sell,closed by broker stop/TP; P/L 6.3528
