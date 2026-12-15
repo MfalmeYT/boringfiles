@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-15 09:12 UTC)
+# Bot report (generated 2026-12-15 09:13 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-15 09:12 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-15 09:12 | 1379 | 4 | 0 | 87 | 31 | -1.35 |  |
-| GBP/USD | 12-15 09:12 | 1379 | 3 | 0 | 82 | 35 | +0.21 | yes |
-| EUR/USD | 12-15 09:12 | 1379 | 3 | 0 | 80 | 36 | -0.32 | yes |
-| EUR/GBP | 12-15 09:12 | 1379 | 3 | 0 | 77 | 25 | -1.37 |  |
+| Bitcoin 15m | 12-15 09:13 | 1440 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-15 09:13 | 1379 | 3 | 0 | 87 | 31 | -1.35 |  |
+| GBP/USD | 12-15 09:13 | 1379 | 3 | 0 | 82 | 35 | +0.21 | yes |
+| EUR/USD | 12-15 09:13 | 1379 | 3 | 0 | 80 | 36 | -0.32 | yes |
+| EUR/GBP | 12-15 09:13 | 1379 | 3 | 0 | 77 | 25 | -1.37 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-15 09:10 price 44656.27 no_trade score below 2
 - Bitcoin 15m 12-15 09:11 price 44627.86 no_trade score below 2
 - Bitcoin 15m 12-15 09:12 price 44619.45 no_trade score below 2
-- USD/JPY 12-15 09:10 price 161.808 no_trade re-entry cooldown
+- Bitcoin 15m 12-15 09:13 price 44648.59 no_trade score below 2
 - USD/JPY 12-15 09:11 price 161.808 no_trade re-entry cooldown
 - USD/JPY 12-15 09:12 price 161.808 no_trade re-entry cooldown
-- GBP/USD 12-15 09:10 price 1.28346 short conf 4: Full indicator alignment with recent pull-back fading near resistance | 5000 units
+- USD/JPY 12-15 09:13 price 161.808 no_trade re-entry cooldown
 - GBP/USD 12-15 09:11 price 1.28346 holding SHORT 0.0%
 - GBP/USD 12-15 09:12 price 1.28346 holding SHORT 0.0%
-- EUR/USD 12-15 09:10 price 1.07389 buy conf 4: Fresh bullish crossover and favorable RSI; though price sits at EMA50
+- GBP/USD 12-15 09:13 price 1.28346 holding SHORT 0.0%
 - EUR/USD 12-15 09:11 price 1.07389 holding -0.0%
 - EUR/USD 12-15 09:12 price 1.07389 holding -0.0%
-- EUR/GBP 12-15 09:10 price 0.8367 no_trade re-entry cooldown
+- EUR/USD 12-15 09:13 price 1.07389 holding -0.0%
 - EUR/GBP 12-15 09:11 price 0.8367 no_trade re-entry cooldown
 - EUR/GBP 12-15 09:12 price 0.8367 no_trade re-entry cooldown
+- EUR/GBP 12-15 09:13 price 0.8367 no_trade re-entry cooldown
