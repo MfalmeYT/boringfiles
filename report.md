@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-15 23:00 UTC)
+# Bot report (generated 2026-12-15 23:01 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-15 23:00 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-15 23:00 | 1377 | 4 | 0 | 89 | 30 | -1.46 | yes |
-| GBP/USD | 12-15 23:00 | 1377 | 3 | 0 | 84 | 36 | +0.28 | yes |
-| EUR/USD | 12-15 23:00 | 1377 | 4 | 0 | 83 | 36 | -0.28 | yes |
-| EUR/GBP | 12-15 23:00 | 1377 | 4 | 0 | 79 | 25 | -1.35 |  |
+| Bitcoin 15m | 12-15 23:01 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-15 23:01 | 1377 | 4 | 0 | 89 | 30 | -1.46 | yes |
+| GBP/USD | 12-15 23:01 | 1377 | 3 | 0 | 84 | 36 | +0.28 | yes |
+| EUR/USD | 12-15 23:01 | 1377 | 4 | 0 | 83 | 36 | -0.28 | yes |
+| EUR/GBP | 12-15 23:01 | 1377 | 4 | 0 | 79 | 25 | -1.35 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-15 22:58 price 45030.18 no_trade score below 2
 - Bitcoin 15m 12-15 22:59 price 45037.67 no_trade score below 2
 - Bitcoin 15m 12-15 23:00 price 45012.72 no_trade score below 2
-- USD/JPY 12-15 21:57 price 161.81 holding SHORT -0.0%
+- Bitcoin 15m 12-15 23:01 price 44942.87 no_trade score below 2
 - USD/JPY 12-15 21:58 price 161.81 holding SHORT -0.0%
 - USD/JPY 12-15 23:00 price 161.767 holding SHORT 0.0%
-- GBP/USD 12-15 21:57 price 1.28442 no_trade no margin for a trade (balance 619; free margin 13)
+- USD/JPY 12-15 23:01 price 161.767 holding SHORT 0.0%
 - GBP/USD 12-15 21:58 price 1.28442 no_trade Gemini cooldown
 - GBP/USD 12-15 23:00 price 1.28484 buy conf 4: Weak momentum and flat EMAs offset positive trend alignment. | 5000 units (reduced
-- EUR/USD 12-15 21:57 price 1.0764 no_trade Gemini cooldown
+- GBP/USD 12-15 23:01 price 1.28484 holding 0.0%
 - EUR/USD 12-15 21:58 price 1.0764 no_trade Gemini cooldown
 - EUR/USD 12-15 23:00 price 1.07636 short conf 4: Fresh EMA crossover supports short; but price remains above EMA50.
-- EUR/GBP 12-15 21:57 price 0.83804 holding 0.0%
+- EUR/USD 12-15 23:01 price 1.07636 holding SHORT -0.0%
 - EUR/GBP 12-15 21:58 price 0.83804 holding 0.0%
 - EUR/GBP 12-15 23:00 price 0.83704 sell closed by broker stop/TP; P/L -12.7144
+- EUR/GBP 12-15 23:01 price 0.83776 no_trade re-entry cooldown
