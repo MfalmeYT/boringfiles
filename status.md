@@ -1,6 +1,6 @@
-# Status (2026-12-15 07:44 UTC)
-- last bot run: 2026-12-15 07:44 UTC (0 min ago)
-- open now: none
+# Status (2026-12-15 07:45 UTC)
+- last bot run: 2026-12-15 07:45 UTC (0 min ago)
+- open now: EUR/GBP long
 - closed trades: 342, win 32%, sum of results -22.09% (sum of %, not account balance)
 - errors last 24h: 0 (OANDA 401: 0)
 - per market (trades / win% / total after fees): Bitcoin 15m 17/29%/-19.32%; USD/JPY 87/31%/-1.35%; GBP/USD 82/35%/+0.21%; EUR/USD 80/36%/-0.32%; EUR/GBP 76/25%/-1.31%
