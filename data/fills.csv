@@ -513,3 +513,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-15 00:30,USD/JPY,cover,5108,161.856,161.861,0.0031,1250.0,1250.0,,filled,SIGNAL EXIT; score 0/3 (-0.0%)
 2026-12-15 00:31,EUR/GBP,buy,5116,0.83623,0.83623,0.0,1250.0,,1250,filled,conf 4
 2026-12-15 04:45,EUR/GBP,sell,5122,0.83602,0.83597,-0.006,1250.0,1250.0,,filled,SIGNAL EXIT; score 0/3 (-0.0%)
+2026-12-15 04:46,USD/JPY,short,5130,161.803,161.802,-0.0006,1250.0,,1250,filled,conf 3
