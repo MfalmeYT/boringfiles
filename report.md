@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-15 22:48 UTC)
+# Bot report (generated 2026-12-15 22:49 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-15 22:48 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
+| Bitcoin 15m | 12-15 22:49 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
 | USD/JPY | 12-15 21:58 | 1377 | 5 | 0 | 89 | 30 | -1.46 | yes |
 | GBP/USD | 12-15 21:58 | 1377 | 2 | 0 | 84 | 36 | +0.28 |  |
 | EUR/USD | 12-15 21:58 | 1377 | 3 | 0 | 83 | 36 | -0.28 |  |
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 46 trades -0.90%, short 32 trades -0.33%
 
 ## Account (latest hourly snapshot)
-- 2026-12-15 21:50 UTC Oanda: balance 618.9252, equity 617.5963, free 16.8813
 - 2026-12-15 22:13 UTC AlpacaCrypto: balance 926.62, equity 972.17, free 926.62
+- 2026-12-15 22:49 UTC Oanda: balance 605.2806, equity 604.7782, free 542.2782
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-15 14:50,EUR/GBP,sell,broker,,0.8382,,,,,filled,closed by broker stop/TP; P/L 6.3528
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-15 22:46 price 44858.36 no_trade score below 2
 - Bitcoin 15m 12-15 22:47 price 44922.9 no_trade score below 2
 - Bitcoin 15m 12-15 22:48 price 44954.52 no_trade score below 2
+- Bitcoin 15m 12-15 22:49 price 44938.67 no_trade score below 2
 - USD/JPY 12-15 21:56 price 161.81 holding SHORT -0.0%
 - USD/JPY 12-15 21:57 price 161.81 holding SHORT -0.0%
 - USD/JPY 12-15 21:58 price 161.81 holding SHORT -0.0%
