@@ -35853,3 +35853,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-15 20:39,1.28496,3,,no,no_trade,Gemini cooldown
 2026-12-15 20:40,1.28496,3,,no,no_trade,Gemini cooldown
 2026-12-15 20:41,1.28496,3,,no,no_trade,Gemini cooldown
+2026-12-15 20:42,1.28496,3,,no,no_trade,no margin for a trade (balance 619; free margin 21)
