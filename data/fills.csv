@@ -523,3 +523,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-15 09:10,EUR/USD,buy,5154,1.07389,1.07426,0.0345,10000.0,,10000,filled,conf 4
 2026-12-15 09:16,USD/JPY,short,5164,161.826,161.818,-0.0049,1250.0,,1250,filled,conf 4
 2026-12-15 09:22,EUR/USD,sell,broker,,1.07327,,,,,filled,closed by broker stop/TP; P/L -9.9000
+2026-12-15 11:00,USD/JPY,cover,5172,161.879,161.888,0.0056,1250.0,1250.0,,filled,SIGNAL EXIT; score 0/3 (-0.0%)
