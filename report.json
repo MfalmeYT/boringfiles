@@ -4,7 +4,7 @@
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-16 15:00",
+   "last_run_utc": "2026-12-16 15:01",
    "runs_24h": 1437,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-16 15:00",
+   "last_run_utc": "2026-12-16 15:01",
    "runs_24h": 1378,
    "entries_24h": 3,
    "errors_24h": 0,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-16 15:00",
+   "last_run_utc": "2026-12-16 15:01",
    "runs_24h": 1378,
    "entries_24h": 5,
    "errors_24h": 0,

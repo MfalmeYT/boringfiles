@@ -13,9 +13,9 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-16 15:00 | 1437 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-16 15:00 | 1378 | 3 | 0 | 92 | 30 | -1.57 |  |
-| GBP/USD | 12-16 15:00 | 1378 | 5 | 0 | 87 | 37 | +0.53 | yes |
+| Bitcoin 15m | 12-16 15:01 | 1437 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-16 15:01 | 1378 | 3 | 0 | 92 | 30 | -1.57 |  |
+| GBP/USD | 12-16 15:01 | 1378 | 5 | 0 | 87 | 37 | +0.53 | yes |
 | EUR/USD | 12-16 15:01 | 1378 | 4 | 0 | 85 | 38 | -0.04 | yes |
 | EUR/GBP | 12-16 15:01 | 1378 | 4 | 0 | 82 | 26 | -1.38 |  |
 
@@ -94,13 +94,13 @@
 ## Latest log rows
 - Bitcoin 15m 12-16 14:58 price 43272.46 no_trade score below 2
 - Bitcoin 15m 12-16 14:59 price 43382.64 no_trade score below 2
-- Bitcoin 15m 12-16 15:00 price 43393.4 no_trade score below 2
+- Bitcoin 15m 12-16 15:01 price 43289.49 no_trade score below 2
 - USD/JPY 12-16 14:58 price 161.957 no_trade re-entry cooldown
 - USD/JPY 12-16 14:59 price 161.957 no_trade re-entry cooldown
-- USD/JPY 12-16 15:00 price 161.871 no_trade re-entry cooldown
+- USD/JPY 12-16 15:01 price 161.871 no_trade re-entry cooldown
 - GBP/USD 12-16 14:58 price 1.27644 holding SHORT 0.0%
 - GBP/USD 12-16 14:59 price 1.27644 holding SHORT 0.0%
-- GBP/USD 12-16 15:00 price 1.27716 holding SHORT -0.0%
+- GBP/USD 12-16 15:01 price 1.27716 holding SHORT -0.0%
 - EUR/USD 12-16 14:58 price 1.06963 holding SHORT 0.1%
 - EUR/USD 12-16 14:59 price 1.06963 holding SHORT 0.1%
 - EUR/USD 12-16 15:01 price 1.07058 holding SHORT -0.0%
