@@ -36851,3 +36851,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-16 15:10,,,,,error,OANDA candles 504: temporary gateway error (HTML page)
 2026-12-16 15:11,0.83826,3,,no,no_trade,re-entry cooldown
 2026-12-16 15:12,0.83826,3,,no,no_trade,re-entry cooldown
+2026-12-16 15:13,0.83826,3,,no,no_trade,re-entry cooldown
