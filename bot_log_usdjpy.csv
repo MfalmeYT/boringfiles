@@ -36717,3 +36717,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-16 11:49,162.048,3,,no,no_trade,max 3 open positions reached
 2026-12-16 11:50,162.048,3,,no,no_trade,max 3 open positions reached
 2026-12-16 11:51,162.048,3,,no,no_trade,max 3 open positions reached
+2026-12-16 11:52,162.048,3,,no,buy,conf 2: Price dropped below EMA9 and EMA21 with weak momentum. | 5000 units (reduced for margin)
