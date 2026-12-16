@@ -36156,3 +36156,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-16 02:28,161.758,3,,yes,holding,SHORT 0.0%
 2026-12-16 02:29,161.758,3,,yes,holding,SHORT 0.0%
 2026-12-16 02:30,161.817,2,price_below_trend_ema,yes,holding,SHORT -0.0%
+2026-12-16 02:31,161.817,2,price_below_trend_ema,yes,holding,SHORT -0.0%
