@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-16 02:36 UTC)
+# Bot report (generated 2026-12-16 02:37 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-16 02:36 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-16 02:36 | 1377 | 4 | 0 | 89 | 30 | -1.46 | yes |
-| GBP/USD | 12-16 02:36 | 1377 | 3 | 0 | 85 | 35 | +0.19 |  |
-| EUR/USD | 12-16 02:36 | 1377 | 4 | 0 | 84 | 37 | -0.15 |  |
-| EUR/GBP | 12-16 02:36 | 1377 | 4 | 0 | 79 | 25 | -1.35 | yes |
+| Bitcoin 15m | 12-16 02:37 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-16 02:37 | 1377 | 4 | 0 | 89 | 30 | -1.46 | yes |
+| GBP/USD | 12-16 02:37 | 1377 | 3 | 0 | 85 | 35 | +0.19 |  |
+| EUR/USD | 12-16 02:37 | 1377 | 4 | 0 | 84 | 37 | -0.15 |  |
+| EUR/GBP | 12-16 02:37 | 1377 | 4 | 0 | 80 | 25 | -1.40 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -56,19 +56,18 @@
 - EUR/USD: long +0.19%
 - EUR/USD: short +0.13%
 - EUR/USD totals: long 41 trades -0.81%, short 43 trades +0.65%
-- EUR/GBP: long -0.06%
 - EUR/GBP: long -0.03%
 - EUR/GBP: long -0.06%
 - EUR/GBP: long +0.13%
 - EUR/GBP: long -0.11%
-- EUR/GBP totals: long 47 trades -1.02%, short 32 trades -0.33%
+- EUR/GBP: long -0.05%
+- EUR/GBP totals: long 48 trades -1.07%, short 32 trades -0.33%
 
 ## Account (latest hourly snapshot)
 - 2026-12-16 01:46 UTC Oanda: balance 599.9306, equity 603.0248, free 325.3488
 - 2026-12-16 02:09 UTC AlpacaCrypto: balance 926.62, equity 971.89, free 926.62
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-15 17:50,EUR/GBP,buy,5212,0.838,0.83802,0.0024,10000.0,,10000,filled,conf 4
 - 2026-12-15 17:51,USD/JPY,short,5222,161.742,161.773,0.0192,1250.0,,1250,filled,conf 4
 - 2026-12-15 23:00,GBP/USD,buy,5399,1.28484,1.28483,-0.0008,5000.0,,5000,filled,conf 4
 - 2026-12-15 23:00,EUR/USD,short,5403,1.07636,1.07629,-0.0065,10000.0,,10000,filled,conf 4
@@ -76,6 +75,7 @@
 - 2026-12-16 00:00,GBP/USD,sell,broker,,1.28376,,,,,filled,closed by broker stop/TP; P/L -5.3500
 - 2026-12-16 02:00,EUR/GBP,buy,5411,0.83821,0.83826,0.006,5000.0,,5000,filled,conf 4
 - 2026-12-16 02:11,EUR/USD,cover,broker,,1.07497,,,,,filled,closed by broker stop/TP; P/L 13.2000
+- 2026-12-16 02:37,EUR/GBP,sell,broker,,0.83777,,,,,filled,closed by broker stop/TP; P/L -3.1739
 
 ## Recent Gemini decisions
 - 2026-12-15 17:50,EUR/GBP,buy,long,0.838,0.0001,0.837722,0.837493,0.837083,61.5,0.000371,3,4,+0.13% (take profit) or -0.09% (stop loss); set from recent volatility,Bullish alignment and momentum; but p
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-16 02:34 price 44447.07 no_trade score below 2
 - Bitcoin 15m 12-16 02:35 price 44508.4 no_trade score below 2
 - Bitcoin 15m 12-16 02:36 price 44616.35 no_trade score below 2
-- USD/JPY 12-16 02:34 price 161.817 holding SHORT -0.0%
+- Bitcoin 15m 12-16 02:37 price 44662.99 no_trade score below 2
 - USD/JPY 12-16 02:35 price 161.817 holding SHORT -0.0%
 - USD/JPY 12-16 02:36 price 161.817 holding SHORT -0.0%
-- GBP/USD 12-16 02:34 price 1.2823 no_trade re-entry cooldown
+- USD/JPY 12-16 02:37 price 161.817 holding SHORT -0.0%
 - GBP/USD 12-16 02:35 price 1.2823 no_trade re-entry cooldown
 - GBP/USD 12-16 02:36 price 1.2823 no_trade re-entry cooldown
-- EUR/USD 12-16 02:34 price 1.07441 no_trade re-entry cooldown
+- GBP/USD 12-16 02:37 price 1.2823 no_trade re-entry cooldown
 - EUR/USD 12-16 02:35 price 1.07441 no_trade re-entry cooldown
 - EUR/USD 12-16 02:36 price 1.07441 no_trade re-entry cooldown
-- EUR/GBP 12-16 02:34 price 0.83788 holding -0.0%
+- EUR/USD 12-16 02:37 price 1.07441 no_trade re-entry cooldown
 - EUR/GBP 12-16 02:35 price 0.83788 holding -0.0%
 - EUR/GBP 12-16 02:36 price 0.83788 holding -0.0%
+- EUR/GBP 12-16 02:37 price 0.83777 sell closed by broker stop/TP; P/L -3.1739
