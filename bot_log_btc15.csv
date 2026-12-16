@@ -38632,3 +38632,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-16 22:30,44061.15,3,,no,no_trade,max 3 open positions reached
 2026-12-16 22:31,44061.0,3,,no,no_trade,max 3 open positions reached
 2026-12-16 22:32,44102.76,3,,no,no_trade,max 3 open positions reached
+2026-12-16 22:33,44179.75,2,rsi_in_range,no,no_trade,max 3 open positions reached
