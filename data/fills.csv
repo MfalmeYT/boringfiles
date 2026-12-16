@@ -552,3 +552,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-16 07:00,GBP/USD,cover,broker,,1.28081,,,,,filled,closed by broker stop/TP; P/L 7.9000
 2026-12-16 07:00,EUR/GBP,sell,broker,,0.83863,,,,,filled,closed by broker stop/TP; P/L 0.9980
 2026-12-16 08:08,USD/JPY,sell,broker,,162.169,,,,,filled,closed by broker stop/TP; P/L 4.7310
+2026-12-16 08:16,EUR/USD,cover,broker,,1.07298,,,,,filled,closed by broker stop/TP; P/L 11.1000
