@@ -36058,3 +36058,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-16 01:57,0.83834,3,,no,no_trade,re-entry cooldown
 2026-12-16 01:58,0.83834,3,,no,no_trade,re-entry cooldown
 2026-12-16 01:59,0.83834,3,,no,no_trade,re-entry cooldown
+2026-12-16 02:00,0.83821,3,,no,buy,conf 4: Bullish alignment and score 3; but momentum flat and no crossover | 5000 units (reduced for margin)
