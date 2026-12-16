@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-16 06:59",
+ "generated_utc": "2026-12-16 07:00",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-16 06:59",
+   "last_run_utc": "2026-12-16 07:00",
    "runs_24h": 1436,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,17 +26,17 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-16 06:59",
+   "last_run_utc": "2026-12-16 07:00",
    "runs_24h": 1377,
-   "entries_24h": 3,
+   "entries_24h": 4,
    "errors_24h": 0,
    "closed_trades": 90,
    "win_pct": 30,
    "total_pct_after_fees": -1.55,
-   "open": null,
+   "open": "long",
    "closed_today": 1,
    "result_today_pct": -0.09,
-   "entries_today": 0,
+   "entries_today": 1,
    "last_trades_pct": [
     -0.05,
     -0.04,
@@ -48,29 +48,29 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-16 06:59",
+   "last_run_utc": "2026-12-16 07:00",
    "runs_24h": 1377,
    "entries_24h": 4,
    "errors_24h": 0,
-   "closed_trades": 85,
-   "win_pct": 35,
-   "total_pct_after_fees": 0.19,
-   "open": "short",
-   "closed_today": 1,
-   "result_today_pct": -0.08,
+   "closed_trades": 86,
+   "win_pct": 36,
+   "total_pct_after_fees": 0.33,
+   "open": null,
+   "closed_today": 2,
+   "result_today_pct": 0.05,
    "entries_today": 1,
    "last_trades_pct": [
-    0.19,
     0.25,
     0.16,
     -0.09,
-    -0.08
+    -0.08,
+    0.14
    ]
   },
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-16 06:59",
+   "last_run_utc": "2026-12-16 07:00",
    "runs_24h": 1377,
    "entries_24h": 5,
    "errors_24h": 0,
@@ -92,23 +92,23 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-16 06:59",
+   "last_run_utc": "2026-12-16 07:00",
    "runs_24h": 1377,
    "entries_24h": 5,
    "errors_24h": 0,
-   "closed_trades": 80,
-   "win_pct": 25,
-   "total_pct_after_fees": -1.4,
-   "open": "long",
-   "closed_today": 1,
-   "result_today_pct": -0.05,
+   "closed_trades": 81,
+   "win_pct": 26,
+   "total_pct_after_fees": -1.33,
+   "open": null,
+   "closed_today": 2,
+   "result_today_pct": 0.02,
    "entries_today": 2,
    "last_trades_pct": [
-    -0.03,
     -0.06,
     0.13,
     -0.11,
-    -0.05
+    -0.05,
+    0.07
    ]
   }
  ],
