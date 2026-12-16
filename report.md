@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-16 11:16 UTC)
+# Bot report (generated 2026-12-16 11:17 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-16 11:16 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
-| USD/JPY | 12-16 11:16 | 1377 | 3 | 0 | 91 | 31 | -1.47 |  |
-| GBP/USD | 12-16 11:16 | 1377 | 4 | 0 | 86 | 36 | +0.33 | yes |
-| EUR/USD | 12-16 11:16 | 1377 | 5 | 0 | 85 | 38 | -0.04 | yes |
-| EUR/GBP | 12-16 11:16 | 1377 | 5 | 0 | 81 | 26 | -1.33 | yes |
+| Bitcoin 15m | 12-16 11:17 | 1436 | 0 | 0 | 17 | 29 | -19.32 |  |
+| USD/JPY | 12-16 11:17 | 1377 | 3 | 0 | 91 | 31 | -1.47 |  |
+| GBP/USD | 12-16 11:17 | 1377 | 4 | 0 | 86 | 36 | +0.33 | yes |
+| EUR/USD | 12-16 11:17 | 1377 | 5 | 0 | 85 | 38 | -0.04 | yes |
+| EUR/GBP | 12-16 11:17 | 1377 | 5 | 0 | 81 | 26 | -1.33 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-16 11:14 price 43762.49 no_trade score below 2
 - Bitcoin 15m 12-16 11:15 price 43761 no_trade score below 2
 - Bitcoin 15m 12-16 11:16 price 43751.82 no_trade score below 2
-- USD/JPY 12-16 11:14 price 162.116 no_trade Gemini cooldown
+- Bitcoin 15m 12-16 11:17 price 43747.71 no_trade score below 2
 - USD/JPY 12-16 11:15 price 162.096 no_trade Gemini cooldown
 - USD/JPY 12-16 11:16 price 162.096 no_trade Gemini cooldown
-- GBP/USD 12-16 11:14 price 1.2762 holding SHORT 0.2%
+- USD/JPY 12-16 11:17 price 162.096 no_trade max 3 open positions reached
 - GBP/USD 12-16 11:15 price 1.27617 holding SHORT 0.2%
 - GBP/USD 12-16 11:16 price 1.27617 holding SHORT 0.2%
-- EUR/USD 12-16 11:14 price 1.07104 no_trade re-entry cooldown
+- GBP/USD 12-16 11:17 price 1.27617 holding SHORT 0.2%
 - EUR/USD 12-16 11:15 price 1.07046 no_trade re-entry cooldown
 - EUR/USD 12-16 11:16 price 1.07046 short conf 2: RSI at 23.3 indicates extreme oversold conditions; risking a rebound | 2500 units 
-- EUR/GBP 12-16 11:14 price 0.83926 holding 0.1%
+- EUR/USD 12-16 11:17 price 1.07046 holding SHORT -0.0%
 - EUR/GBP 12-16 11:15 price 0.83882 holding 0.0%
 - EUR/GBP 12-16 11:16 price 0.83882 holding 0.0%
+- EUR/GBP 12-16 11:17 price 0.83882 holding 0.0%

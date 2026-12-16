@@ -36638,3 +36638,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-16 11:14,1.07104,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-16 11:15,1.07046,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-16 11:16,1.07046,2,rsi_in_short_range,no,short,conf 2: RSI at 23.3 indicates extreme oversold conditions; risking a rebound | 2500 units (reduced for margin)
+2026-12-16 11:17,1.07046,2,rsi_in_short_range,yes,holding,SHORT -0.0%
