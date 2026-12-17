@@ -38060,3 +38060,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 11:32,1.27818,3,,no,no_trade,re-entry cooldown
 2026-12-17 11:33,1.27818,3,,no,no_trade,re-entry cooldown
 2026-12-17 11:34,1.27818,3,,no,no_trade,re-entry cooldown
+2026-12-17 11:35,1.27818,3,,no,no_trade,max 3 open positions reached
