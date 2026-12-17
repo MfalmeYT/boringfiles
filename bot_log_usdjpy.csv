@@ -38059,3 +38059,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 11:16,161.92,3,,no,no_trade,re-entry cooldown
 2026-12-17 11:17,161.92,3,,no,no_trade,re-entry cooldown
 2026-12-17 11:18,161.92,3,,no,no_trade,re-entry cooldown
+2026-12-17 11:19,161.92,3,,no,short,conf 4: Strong trend alignment offset by low RSI near oversold level | 2500 units (reduced for margin)
