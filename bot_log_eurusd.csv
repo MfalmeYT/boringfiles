@@ -38695,3 +38695,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 23:37,1.07286,3,,no,no_trade,max 3 open positions reached
 2026-12-17 23:38,1.07286,3,,no,no_trade,max 3 open positions reached
 2026-12-17 23:39,1.07286,3,,no,no_trade,max 3 open positions reached
+2026-12-17 23:40,1.07286,3,,no,buy,conf 4: Uptrend and high score; but low recent volatility slows momentum | 2500 units (reduced for margin)
