@@ -37410,3 +37410,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 00:27,162.148,2,fast_above_slow,yes,holding,-0.0%
 2026-12-17 00:28,162.148,2,fast_above_slow,yes,holding,-0.0%
 2026-12-17 00:29,162.148,2,fast_above_slow,yes,holding,-0.0%
+2026-12-17 00:30,162.132,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,sell,SIGNAL EXIT; score 0/3 (-0.1%)
