@@ -572,3 +572,5 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-17 01:26,Bitcoin 15m,buy,aedbf3e8-803c-4ca2-aa28-cec78f7409a2,44633.485,44665.41,0.0715,0.000988323,,45,filled,conf 4
 2026-12-17 08:00,EUR/GBP,cover,5550,0.83667,0.83672,0.006,10000.0,10000.0,,filled,SIGNAL EXIT; score 0/3 (0.1%)
 2026-12-17 08:01,USD/JPY,buy,5552,162.168,162.184,0.0099,10000.0,,10000,filled,conf 4
+2026-12-17 08:19,USD/JPY,sell,broker,,162.082,,,,,filled,closed by broker stop/TP; P/L -6.3558
+2026-12-17 08:19,EUR/USD,buy,5558,1.06843,1.06883,0.0374,10000.0,,10000,filled,conf 4

@@ -37879,3 +37879,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 08:16,162.122,2,price_above_trend_ema,yes,holding,-0.0%
 2026-12-17 08:17,162.122,2,price_above_trend_ema,yes,holding,-0.0%
 2026-12-17 08:18,162.122,2,price_above_trend_ema,yes,holding,-0.0%
+2026-12-17 08:19,162.082,2,price_above_trend_ema,no,sell,closed by broker stop/TP; P/L -6.3558
