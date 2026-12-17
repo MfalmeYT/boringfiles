@@ -594,3 +594,5 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-17 16:57,Bitcoin 15m,buy,307a0a7f-271c-4b9f-8f97-e0381ba97412,45655.375,45673.644296249,0.04,0.000965768,,45,filled,conf 4
 2026-12-17 20:11,GBP/USD,buy,5652,1.2794,1.27994,0.0422,2500.0,,2500,filled,conf 5
 2026-12-17 20:11,EUR/USD,sell,broker,,1.07283,,,,,filled,closed by broker stop/TP; P/L 13.6000
+2026-12-17 23:00,GBP/USD,sell,broker,,1.27638,,,,,filled,closed by broker stop/TP; P/L -8.9000
+2026-12-17 23:00,EUR/GBP,buy,5663,0.83888,0.8389,0.0024,2500.0,,2500,filled,conf 4
