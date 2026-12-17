@@ -38633,3 +38633,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 21:57,0.83844,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-17 21:58,0.83844,2,price_below_trend_ema,no,no_trade,max 3 open positions reached
 2026-12-17 23:00,0.83888,3,,no,buy,conf 4: Bullish EMA alignment offset by lack of momentum and recent spike | 2500 units (reduced for margin)
+2026-12-17 23:01,0.83888,3,,yes,holding,-0.0%
