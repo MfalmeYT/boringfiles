@@ -37837,3 +37837,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 08:18,1.06843,3,,no,no_trade,max 3 open positions reached
 2026-12-17 08:19,1.06843,3,,no,buy,conf 4: Strong momentum and bullish EMAs; but price is near local resistance
 2026-12-17 08:20,1.06843,3,,yes,holding,-0.0%
+2026-12-17 08:21,1.06843,3,,yes,holding,-0.0%
