@@ -37399,3 +37399,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 00:31,1.27584,2,price_above_trend_ema,no,buy,conf 3: Price is capped below EMA50 despite minor bullish crossover signals | 1250 units (reduced for margin)
 2026-12-17 00:32,1.27584,2,price_above_trend_ema,yes,holding,0.0%
 2026-12-17 00:33,1.27584,2,price_above_trend_ema,yes,holding,0.0%
+2026-12-17 00:34,1.27584,2,price_above_trend_ema,yes,holding,0.0%
