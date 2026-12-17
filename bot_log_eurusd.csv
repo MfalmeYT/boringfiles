@@ -38193,3 +38193,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-17 14:14,1.07004,3,,no,no_trade,re-entry cooldown
 2026-12-17 14:15,1.06903,1,price_above_trend_ema|rsi_in_range,no,no_trade,no long or short setup
 2026-12-17 14:16,1.06903,1,price_above_trend_ema|rsi_in_range,no,no_trade,no long or short setup
+2026-12-17 14:17,1.06903,1,price_above_trend_ema|rsi_in_range,no,no_trade,no long or short setup
