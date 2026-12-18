@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-18 13:54 UTC)
+# Bot report (generated 2026-12-18 13:55 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-18 13:54 | 1440 | 1 | 0 | 19 | 32 | -19.33 |  |
-| USD/JPY | 12-18 13:54 | 1379 | 3 | 0 | 97 | 30 | -1.63 | yes |
-| GBP/USD | 12-18 13:54 | 1379 | 5 | 0 | 94 | 36 | -0.13 | yes |
-| EUR/USD | 12-18 13:54 | 1379 | 3 | 0 | 92 | 40 | +0.77 |  |
-| EUR/GBP | 12-18 13:54 | 1379 | 4 | 0 | 88 | 28 | -1.20 |  |
+| Bitcoin 15m | 12-18 13:55 | 1440 | 1 | 0 | 19 | 32 | -19.33 |  |
+| USD/JPY | 12-18 13:55 | 1379 | 3 | 0 | 97 | 30 | -1.63 | yes |
+| GBP/USD | 12-18 13:55 | 1379 | 5 | 0 | 94 | 36 | -0.13 | yes |
+| EUR/USD | 12-18 13:55 | 1379 | 3 | 0 | 92 | 40 | +0.77 |  |
+| EUR/GBP | 12-18 13:55 | 1379 | 5 | 0 | 88 | 28 | -1.20 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -68,7 +68,6 @@
 - 2026-12-18 13:45 UTC Oanda: balance 680.0690, equity 694.6618, free 7.5999
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-18 08:15,USD/JPY,cover,5715,161.292,161.288,-0.0025,5000.0,5000.0,,filled,SIGNAL EXIT; score 0/3 (-0.1%)
 - 2026-12-18 09:03,GBP/USD,sell,broker,,1.27735,,,,,filled,closed by broker stop/TP; P/L -7.0000
 - 2026-12-18 10:14,EUR/GBP,short,5719,0.83837,0.83855,0.0215,10000.0,,10000,filled,conf 3
 - 2026-12-18 10:27,EUR/USD,short,5725,1.07168,1.07178,0.0093,5000.0,,5000,filled,conf 4
@@ -76,13 +75,14 @@
 - 2026-12-18 11:15,USD/JPY,buy,5731,161.5,161.502,0.0012,10000.0,,10000,filled,conf 4
 - 2026-12-18 13:33,GBP/USD,buy,5789,1.28003,1.27973,-0.0234,1250.0,,1250,filled,conf 4
 - 2026-12-18 13:49,EUR/USD,cover,broker,,1.06963,,,,,filled,closed by broker stop/TP; P/L 10.7500
+- 2026-12-18 13:55,EUR/GBP,short,5801,0.83564,0.83521,-0.0515,1250.0,,1250,filled,conf 2
 
 ## Recent Gemini decisions
-- 2026-12-18 07:42,GBP/USD,buy,long,1.27989,0.00015,1.280439,1.280047,1.279334,50.1,0.000706,3,2,+0.17% (take profit) or -0.11% (stop loss); set from recent volatility,Price rejected from 1.2812 high; b
 - 2026-12-18 10:14,EUR/GBP,short,short,0.83837,0.00011,0.838423,0.838435,0.838505,47.6,0.000321,3,3,a 0.12% fall (take profit) or a 0.08% rise (stop loss); set from recent volatility,Flat EMAs and neutr
 - 2026-12-18 10:27,EUR/USD,short,short,1.07168,0.00015,1.072181,1.072469,1.072537,40.5,0.000717,3,4,a 0.20% fall (take profit) or a 0.13% rise (stop loss); set from recent volatility,Downtrend intact wi
 - 2026-12-18 11:15,USD/JPY,buy,long,161.5,0.014,161.4454,161.3468,161.3192,62.1,0.1138,3,4,+0.21% (take profit) or -0.14% (stop loss); set from recent volatility,Uptrend intact with RSI room; but moment
 - 2026-12-18 13:33,GBP/USD,buy,long,1.28003,0.00015,1.279626,1.279423,1.279202,55.2,0.000843,3,4,+0.20% (take profit) or -0.13% (stop loss); set from recent volatility,Full alignment across EMAs and RSI
+- 2026-12-18 13:55,EUR/GBP,short,short,0.83564,0.0001,0.836722,0.837331,0.837932,19.8,0.000446,2,2,a 0.16% fall (take profit) or a 0.11% rise (stop loss); set from recent volatility,RSI is extremely ove
 
 ## Data files
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/data/fills.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-18 13:52 price 43896.22 no_trade score below 2
 - Bitcoin 15m 12-18 13:53 price 43978.27 no_trade score below 2
 - Bitcoin 15m 12-18 13:54 price 43955.73 no_trade score below 2
-- USD/JPY 12-18 13:52 price 161.608 holding 0.1%
+- Bitcoin 15m 12-18 13:55 price 43931.74 no_trade score below 2
 - USD/JPY 12-18 13:53 price 161.608 holding 0.1%
 - USD/JPY 12-18 13:54 price 161.608 holding 0.1%
-- GBP/USD 12-18 13:52 price 1.28062 holding 0.1%
+- USD/JPY 12-18 13:55 price 161.608 holding 0.1%
 - GBP/USD 12-18 13:53 price 1.28062 holding 0.1%
 - GBP/USD 12-18 13:54 price 1.28062 holding 0.1%
-- EUR/USD 12-18 13:52 price 1.07012 no_trade re-entry cooldown
+- GBP/USD 12-18 13:55 price 1.28062 holding 0.1%
 - EUR/USD 12-18 13:53 price 1.07012 no_trade re-entry cooldown
 - EUR/USD 12-18 13:54 price 1.07012 no_trade re-entry cooldown
-- EUR/GBP 12-18 13:52 price 0.83564 no_trade re-entry cooldown
+- EUR/USD 12-18 13:55 price 1.07012 no_trade re-entry cooldown
 - EUR/GBP 12-18 13:53 price 0.83564 no_trade re-entry cooldown
 - EUR/GBP 12-18 13:54 price 0.83564 no_trade re-entry cooldown
+- EUR/GBP 12-18 13:55 price 0.83564 short conf 2: RSI is extremely oversold at 19.8; risking a mean-reversion bounce | 1250 units (r
