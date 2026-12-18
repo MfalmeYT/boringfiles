@@ -41042,3 +41042,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 14:44,44488.23,1,fast_above_slow|price_above_trend_ema,no,no_trade,score below 2
 2026-12-18 14:45,44990.83,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-18 14:46,45119.33,3,,no,buy,conf 4: Strong momentum and fresh crossover; but fast surge risks short-term pullback
+2026-12-18 14:47,45360.4,2,rsi_in_range,yes,holding,0.5%
