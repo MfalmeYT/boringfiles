@@ -39068,3 +39068,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 06:13,0.83863,3,,no,no_trade,re-entry cooldown
 2026-12-18 06:14,0.83863,3,,no,no_trade,re-entry cooldown
 2026-12-18 06:15,0.8386,3,,no,short,conf 4: Crossover and indicators align; but very low recent volatility. | 5000 units (reduced for margin)
+2026-12-18 06:16,0.8386,3,,yes,holding,SHORT -0.0%
