@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-18 21:29 UTC)
+# Bot report (generated 2026-12-18 21:30 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-18 21:29 | 1429 | 1 | 0 | 19 | 32 | -19.33 | yes |
-| USD/JPY | 12-18 21:29 | 1368 | 2 | 0 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-18 21:29 | 1368 | 3 | 0 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-18 21:29 | 1368 | 3 | 0 | 92 | 40 | +0.77 | yes |
-| EUR/GBP | 12-18 21:29 | 1368 | 5 | 0 | 89 | 28 | -1.26 | yes |
+| Bitcoin 15m | 12-18 21:30 | 1429 | 1 | 0 | 19 | 32 | -19.33 | yes |
+| USD/JPY | 12-18 21:30 | 1368 | 2 | 0 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-18 21:30 | 1368 | 3 | 0 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-18 21:30 | 1368 | 3 | 0 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-18 21:30 | 1368 | 5 | 0 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -50,32 +50,32 @@
 - GBP/USD: long -0.20%
 - GBP/USD: long -0.15%
 - GBP/USD totals: long 45 trades -2.15%, short 50 trades +1.87%
-- EUR/USD: long +0.17%
 - EUR/USD: long +0.19%
 - EUR/USD: long +0.25%
 - EUR/USD: long -0.06%
 - EUR/USD: short +0.19%
-- EUR/USD totals: long 45 trades -0.26%, short 47 trades +1.03%
-- EUR/GBP: long -0.15%
+- EUR/USD: short +0.18%
+- EUR/USD totals: long 45 trades -0.26%, short 48 trades +1.21%
 - EUR/GBP: long -0.05%
 - EUR/GBP: short +0.09%
 - EUR/GBP: short +0.10%
 - EUR/GBP: short -0.06%
-- EUR/GBP totals: long 53 trades -1.14%, short 36 trades -0.11%
+- EUR/GBP: short +0.04%
+- EUR/GBP totals: long 53 trades -1.14%, short 37 trades -0.08%
 
 ## Account (latest hourly snapshot)
 - 2026-12-18 20:38 UTC Oanda: balance 687.3004, equity 703.2795, free 96.4815
 - 2026-12-18 21:01 UTC AlpacaCrypto: balance 882.28, equity 971.58, free 882.28
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-18 13:49,EUR/USD,cover,broker,,1.06963,,,,,filled,closed by broker stop/TP; P/L 10.7500
-- 2026-12-18 13:55,EUR/GBP,short,5801,0.83564,0.83521,-0.0515,1250.0,,1250,filled,conf 2
 - 2026-12-18 14:34,GBP/USD,sell,broker,,1.27809,,,,,filled,closed by broker stop/TP; P/L -2.0500
 - 2026-12-18 14:34,EUR/GBP,cover,broker,,0.83612,,,,,filled,closed by broker stop/TP; P/L -1.4686
 - 2026-12-18 14:46,Bitcoin 15m,buy,7a2815f6-7cdd-4a11-a92b-03980232fbad,45119.335,45133.62,0.0317,0.000977078,,45,filled,conf 4
 - 2026-12-18 16:49,EUR/USD,short,5811,1.06855,1.06883,0.0262,5000.0,,5000,filled,conf 4
 - 2026-12-18 20:58,USD/JPY,sell,broker,,161.844,,,,,filled,closed by broker stop/TP; P/L 20.9193
 - 2026-12-18 20:58,EUR/GBP,short,5817,0.83558,0.83541,-0.0203,10000.0,,10000,filled,conf 4
+- 2026-12-18 21:30,EUR/USD,cover,5823,1.06659,1.06665,0.0056,5000.0,5000.0,,filled,WEEKEND FLATTEN (0.2%)
+- 2026-12-18 21:30,EUR/GBP,cover,5827,0.83526,0.8353,0.0048,10000.0,10000.0,,filled,WEEKEND FLATTEN (0.0%)
 
 ## Recent Gemini decisions
 - 2026-12-18 13:33,GBP/USD,buy,long,1.28003,0.00015,1.279626,1.279423,1.279202,55.2,0.000843,3,4,+0.20% (take profit) or -0.13% (stop loss); set from recent volatility,Full alignment across EMAs and RSI
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-18 21:27 price 45478.5 holding 0.8%
 - Bitcoin 15m 12-18 21:28 price 45485.74 holding 0.8%
 - Bitcoin 15m 12-18 21:29 price 45507.88 holding 0.8%
-- USD/JPY 12-18 21:27 price 161.816 no_trade no new entries before weekend
+- Bitcoin 15m 12-18 21:30 price 45518.6 holding 0.9%
 - USD/JPY 12-18 21:28 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 21:29 price 161.816 no_trade no new entries before weekend
-- GBP/USD 12-18 21:27 price 1.2775 no_trade no new entries before weekend
+- USD/JPY 12-18 21:30 price 161.808 no_trade no new entries before weekend
 - GBP/USD 12-18 21:28 price 1.2775 no_trade no new entries before weekend
 - GBP/USD 12-18 21:29 price 1.2775 no_trade no new entries before weekend
-- EUR/USD 12-18 21:27 price 1.06695 holding SHORT 0.2%
+- GBP/USD 12-18 21:30 price 1.27695 no_trade no new entries before weekend
 - EUR/USD 12-18 21:28 price 1.06695 holding SHORT 0.2%
 - EUR/USD 12-18 21:29 price 1.06695 holding SHORT 0.2%
-- EUR/GBP 12-18 21:27 price 0.83519 holding SHORT 0.0%
+- EUR/USD 12-18 21:30 price 1.06659 cover WEEKEND FLATTEN (0.2%)
 - EUR/GBP 12-18 21:28 price 0.83519 holding SHORT 0.0%
 - EUR/GBP 12-18 21:29 price 0.83519 holding SHORT 0.0%
+- EUR/GBP 12-18 21:30 price 0.83526 cover WEEKEND FLATTEN (0.0%)
