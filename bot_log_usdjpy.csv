@@ -38819,3 +38819,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 00:57,161.536,2,price_above_trend_ema,no,no_trade,re-entry cooldown
 2026-12-18 00:58,161.536,2,price_above_trend_ema,no,no_trade,re-entry cooldown
 2026-12-18 00:59,161.536,2,price_above_trend_ema,no,no_trade,re-entry cooldown
+2026-12-18 01:00,161.331,3,,no,no_trade,re-entry cooldown
