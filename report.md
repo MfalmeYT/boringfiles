@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-18 03:14 UTC)
+# Bot report (generated 2026-12-18 03:15 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-18 03:14 | 1440 | 1 | 0 | 19 | 32 | -19.33 |  |
-| USD/JPY | 12-18 03:14 | 1379 | 3 | 0 | 96 | 30 | -1.58 |  |
-| GBP/USD | 12-18 03:14 | 1379 | 4 | 0 | 92 | 37 | +0.14 | yes |
-| EUR/USD | 12-18 03:14 | 1379 | 4 | 0 | 90 | 40 | +0.64 | yes |
-| EUR/GBP | 12-18 03:14 | 1379 | 3 | 0 | 85 | 27 | -1.34 | yes |
+| Bitcoin 15m | 12-18 03:15 | 1440 | 1 | 0 | 19 | 32 | -19.33 |  |
+| USD/JPY | 12-18 03:15 | 1379 | 3 | 0 | 96 | 30 | -1.58 |  |
+| GBP/USD | 12-18 03:15 | 1379 | 4 | 0 | 92 | 37 | +0.14 | yes |
+| EUR/USD | 12-18 03:15 | 1379 | 4 | 0 | 90 | 40 | +0.64 | yes |
+| EUR/GBP | 12-18 03:15 | 1379 | 3 | 0 | 86 | 27 | -1.39 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -56,19 +56,18 @@
 - EUR/USD: long +0.19%
 - EUR/USD: long +0.25%
 - EUR/USD totals: long 44 trades -0.20%, short 46 trades +0.84%
-- EUR/GBP: long +0.07%
 - EUR/GBP: long -0.05%
 - EUR/GBP: short +0.08%
 - EUR/GBP: long +0.11%
 - EUR/GBP: long -0.15%
-- EUR/GBP totals: long 52 trades -1.09%, short 33 trades -0.25%
+- EUR/GBP: long -0.05%
+- EUR/GBP totals: long 53 trades -1.14%, short 33 trades -0.25%
 
 ## Account (latest hourly snapshot)
 - 2026-12-18 02:20 UTC AlpacaCrypto: balance 926.38, equity 971.87, free 926.38
 - 2026-12-18 02:56 UTC Oanda: balance 685.4274, equity 681.4506, free 173.6921
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-17 20:11,GBP/USD,buy,5652,1.2794,1.27994,0.0422,2500.0,,2500,filled,conf 5
 - 2026-12-17 20:11,EUR/USD,sell,broker,,1.07283,,,,,filled,closed by broker stop/TP; P/L 13.6000
 - 2026-12-17 23:00,GBP/USD,sell,broker,,1.27638,,,,,filled,closed by broker stop/TP; P/L -8.9000
 - 2026-12-17 23:00,EUR/GBP,buy,5663,0.83888,0.8389,0.0024,2500.0,,2500,filled,conf 4
@@ -76,6 +75,7 @@
 - 2026-12-17 23:40,EUR/USD,buy,5671,1.07286,1.07315,0.027,2500.0,,2500,filled,conf 4
 - 2026-12-18 00:30,USD/JPY,cover,5677,161.612,161.616,0.0025,10000.0,10000.0,,filled,SIGNAL EXIT; score 0/3 (-0.1%)
 - 2026-12-18 02:00,GBP/USD,buy,5681,1.2799,1.28017,0.0211,5000.0,,5000,filled,conf 4
+- 2026-12-18 03:15,EUR/GBP,sell,5687,0.83848,0.83843,-0.006,2500.0,2500.0,,filled,SIGNAL EXIT; score 0/3 (-0.1%)
 
 ## Recent Gemini decisions
 - 2026-12-17 16:57,Bitcoin 15m,buy,long,45655.38,9.541,45557.867,45497.722,45237.743,56.3,272.961,3,4,+3.00% (take profit) or -2.00% (stop loss),Bullish EMA alignment and healthy RSI support mild upside
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-18 03:12 price 44452.41 no_trade score below 2
 - Bitcoin 15m 12-18 03:13 price 44477.13 no_trade score below 2
 - Bitcoin 15m 12-18 03:14 price 44452.25 no_trade score below 2
-- USD/JPY 12-18 03:12 price 161.34 no_trade re-entry cooldown
+- Bitcoin 15m 12-18 03:15 price 44449.37 no_trade score below 2
 - USD/JPY 12-18 03:13 price 161.34 no_trade re-entry cooldown
 - USD/JPY 12-18 03:14 price 161.34 no_trade re-entry cooldown
-- GBP/USD 12-18 03:12 price 1.2796 holding -0.0%
+- USD/JPY 12-18 03:15 price 161.138 no_trade re-entry cooldown
 - GBP/USD 12-18 03:13 price 1.2796 holding -0.0%
 - GBP/USD 12-18 03:14 price 1.2796 holding -0.0%
-- EUR/USD 12-18 03:12 price 1.07312 holding -0.0%
+- GBP/USD 12-18 03:15 price 1.27998 holding -0.0%
 - EUR/USD 12-18 03:13 price 1.07312 holding -0.0%
 - EUR/USD 12-18 03:14 price 1.07312 holding -0.0%
-- EUR/GBP 12-18 03:12 price 0.83866 holding -0.0%
+- EUR/USD 12-18 03:15 price 1.07325 holding 0.0%
 - EUR/GBP 12-18 03:13 price 0.83866 holding -0.0%
 - EUR/GBP 12-18 03:14 price 0.83866 holding -0.0%
+- EUR/GBP 12-18 03:15 price 0.83848 sell SIGNAL EXIT; score 0/3 (-0.1%)
