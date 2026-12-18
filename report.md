@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-18 20:59 UTC)
+# Bot report (generated 2026-12-18 21:00 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-18 20:59 | 1429 | 1 | 0 | 19 | 32 | -19.33 | yes |
-| USD/JPY | 12-18 20:59 | 1368 | 2 | 0 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-18 20:59 | 1368 | 3 | 0 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-18 20:59 | 1368 | 3 | 0 | 92 | 40 | +0.77 | yes |
-| EUR/GBP | 12-18 20:59 | 1368 | 5 | 0 | 89 | 28 | -1.26 | yes |
+| Bitcoin 15m | 12-18 21:00 | 1429 | 1 | 0 | 19 | 32 | -19.33 | yes |
+| USD/JPY | 12-18 21:00 | 1368 | 2 | 0 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-18 21:00 | 1368 | 3 | 0 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-18 21:00 | 1368 | 3 | 0 | 92 | 40 | +0.77 | yes |
+| EUR/GBP | 12-18 21:00 | 1368 | 5 | 0 | 89 | 28 | -1.26 | yes |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,18 +92,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-18 20:57 price 45556.65 holding 0.9%
 - Bitcoin 15m 12-18 20:58 price 45559.9 holding 0.9%
 - Bitcoin 15m 12-18 20:59 price 45587.65 holding 1.0%
-- USD/JPY 12-18 20:57 price 161.766 holding 0.2%
+- Bitcoin 15m 12-18 21:00 price 45637.16 holding 1.1%
 - USD/JPY 12-18 20:58 price 161.844 sell closed by broker stop/TP; P/L 20.9193
 - USD/JPY 12-18 20:59 price 161.766 no_trade re-entry cooldown
-- GBP/USD 12-18 20:57 price 1.27786 no_trade no long or short setup
+- USD/JPY 12-18 21:00 price 161.873 no_trade no new entries before weekend
 - GBP/USD 12-18 20:58 price 1.27786 no_trade no long or short setup
 - GBP/USD 12-18 20:59 price 1.27786 no_trade no long or short setup
-- EUR/USD 12-18 20:57 price 1.06774 holding SHORT 0.1%
+- GBP/USD 12-18 21:00 price 1.27638 no_trade no new entries before weekend
 - EUR/USD 12-18 20:58 price 1.06774 holding SHORT 0.1%
 - EUR/USD 12-18 20:59 price 1.06774 holding SHORT 0.1%
-- EUR/GBP 12-18 20:57 price 0.83558 no_trade max 3 open positions reached
+- EUR/USD 12-18 21:00 price 1.06642 holding SHORT 0.2%
 - EUR/GBP 12-18 20:58 price 0.83558 short conf 4: Downtrend intact with high score; but low RSI risks minor bounce
 - EUR/GBP 12-18 20:59 price 0.83558 holding SHORT -0.0%
+- EUR/GBP 12-18 21:00 price 0.83552 holding SHORT -0.0%
