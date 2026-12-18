@@ -39528,3 +39528,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 13:53,0.83564,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-18 13:54,0.83564,2,rsi_in_short_range,no,no_trade,re-entry cooldown
 2026-12-18 13:55,0.83564,2,rsi_in_short_range,no,short,conf 2: RSI is extremely oversold at 19.8; risking a mean-reversion bounce | 1250 units (reduced for margin)
+2026-12-18 13:56,0.83564,2,rsi_in_short_range,yes,holding,SHORT -0.1%
