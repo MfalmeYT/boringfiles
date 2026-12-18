@@ -39724,3 +39724,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 16:46,1.06855,3,,no,no_trade,re-entry cooldown
 2026-12-18 16:47,1.06855,3,,no,no_trade,re-entry cooldown
 2026-12-18 16:48,1.06855,3,,no,no_trade,re-entry cooldown
+2026-12-18 16:49,1.06855,3,,no,short,conf 4: Weak downtrend momentum with recent price bouncing off local lows | 5000 units (reduced for margin)
