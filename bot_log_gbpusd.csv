@@ -39618,3 +39618,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 14:31,1.2787,1,price_above_trend_ema|rsi_in_range,yes,holding,-0.1%
 2026-12-18 14:32,1.2787,1,price_above_trend_ema|rsi_in_range,yes,holding,-0.1%
 2026-12-18 14:33,1.2787,1,price_above_trend_ema|rsi_in_range,yes,holding,-0.1%
+2026-12-18 14:34,1.27809,1,price_above_trend_ema|rsi_in_range,no,sell,closed by broker stop/TP; P/L -2.0500
