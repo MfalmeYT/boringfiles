@@ -40019,3 +40019,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 21:56,1.06647,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,no new entries before weekend
 2026-12-18 21:57,1.06647,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,no new entries before weekend
 2026-12-18 21:58,1.06647,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,no new entries before weekend
+2026-12-19 15:30,,,,,error,OANDA position 520: temporary gateway error (HTML page)
