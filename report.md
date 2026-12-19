@@ -13,7 +13,7 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-19 01:14 | 1400 | 1 | 0 | 19 | 32 | -19.33 | yes |
+| Bitcoin 15m | 12-19 01:14 | 1401 | 1 | 0 | 19 | 32 | -19.33 | yes |
 | USD/JPY | 12-18 22:19 | 1230 | 2 | 1 | 98 | 31 | -1.42 |  |
 | GBP/USD | 12-18 21:58 | 1229 | 3 | 0 | 95 | 36 | -0.29 |  |
 | EUR/USD | 12-18 21:58 | 1229 | 2 | 0 | 93 | 41 | +0.95 |  |
@@ -92,8 +92,8 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-19 01:06 price 46241.06 holding 2.5%
 - Bitcoin 15m 12-19 01:07 price 46203.07 holding 2.4%
+- Bitcoin 15m 12-19 01:13 price 46226.6 holding 2.4%
 - Bitcoin 15m 12-19 01:14 price 46265.35 holding 2.5%
 - USD/JPY 12-18 21:57 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 21:58 price 161.816 no_trade no new entries before weekend
