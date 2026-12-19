@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-19 07:14 UTC)
+# Bot report (generated 2026-12-19 07:15 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-19 07:14 | 1398 | 2 | 0 | 20 | 35 | -16.22 | yes |
-| USD/JPY | 12-18 22:19 | 870 | 1 | 1 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-18 21:58 | 869 | 2 | 0 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-18 21:58 | 869 | 2 | 0 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 12-18 21:58 | 869 | 3 | 0 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 12-19 07:15 | 1398 | 2 | 0 | 20 | 35 | -16.22 | yes |
+| USD/JPY | 12-18 22:19 | 869 | 1 | 1 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-18 21:58 | 868 | 2 | 0 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-18 21:58 | 868 | 2 | 0 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-18 21:58 | 868 | 3 | 0 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-19 07:12 price 47086.69 holding 0.4%
 - Bitcoin 15m 12-19 07:13 price 47049.14 holding 0.4%
 - Bitcoin 15m 12-19 07:14 price 47072.03 holding 0.4%
+- Bitcoin 15m 12-19 07:15 price 47091.64 holding 0.4%
 - USD/JPY 12-18 21:57 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 21:58 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 22:19 price  error OANDA position 520: temporary gateway error (HTML page)
