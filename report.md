@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-19 02:31 UTC)
+# Bot report (generated 2026-12-19 02:32 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-19 02:31 | 1398 | 1 | 0 | 20 | 35 | -16.22 |  |
-| USD/JPY | 12-18 22:19 | 1153 | 2 | 1 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-18 21:58 | 1152 | 2 | 0 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-18 21:58 | 1152 | 2 | 0 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 12-18 21:58 | 1152 | 4 | 0 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 12-19 02:32 | 1398 | 1 | 0 | 20 | 35 | -16.22 |  |
+| USD/JPY | 12-18 22:19 | 1152 | 2 | 1 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-18 21:58 | 1151 | 2 | 0 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-18 21:58 | 1151 | 2 | 0 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-18 21:58 | 1151 | 4 | 0 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -64,8 +64,8 @@
 - EUR/GBP totals: long 53 trades -1.14%, short 37 trades -0.08%
 
 ## Account (latest hourly snapshot)
-- 2026-12-19 01:33 UTC Oanda: balance 720.5103, equity 720.5103, free 720.5103
 - 2026-12-19 01:56 UTC AlpacaCrypto: balance 927.61, equity 972.53, free 927.61
+- 2026-12-19 02:32 UTC Oanda: balance 720.5103, equity 720.5103, free 720.5103
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-18 14:34,EUR/GBP,cover,broker,,0.83612,,,,,filled,closed by broker stop/TP; P/L -1.4686
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-19 02:29 price 46951.25 no_trade re-entry cooldown
 - Bitcoin 15m 12-19 02:30 price 46901.5 no_trade re-entry cooldown
 - Bitcoin 15m 12-19 02:31 price 46907.99 no_trade re-entry cooldown
+- Bitcoin 15m 12-19 02:32 price 46831.43 no_trade re-entry cooldown
 - USD/JPY 12-18 21:57 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 21:58 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 22:19 price  error OANDA position 520: temporary gateway error (HTML page)
