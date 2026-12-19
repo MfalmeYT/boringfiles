@@ -40064,3 +40064,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-18 21:57,161.816,3,,no,no_trade,no new entries before weekend
 2026-12-18 21:58,161.816,3,,no,no_trade,no new entries before weekend
 2026-12-18 22:19,,,,,error,OANDA position 520: temporary gateway error (HTML page)
+2026-12-19 15:29,,,,,error,OANDA position 520: temporary gateway error (HTML page)
