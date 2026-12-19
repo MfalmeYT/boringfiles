@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-19 01:29 UTC)
+# Bot report (generated 2026-12-19 01:30 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-19 01:29 | 1402 | 1 | 0 | 19 | 32 | -19.33 | yes |
-| USD/JPY | 12-18 22:19 | 1215 | 2 | 1 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-18 21:58 | 1214 | 3 | 0 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-18 21:58 | 1214 | 2 | 0 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 12-18 21:58 | 1214 | 4 | 0 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 12-19 01:30 | 1402 | 1 | 0 | 20 | 35 | -16.22 |  |
+| USD/JPY | 12-18 22:19 | 1214 | 2 | 1 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-18 21:58 | 1213 | 3 | 0 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-18 21:58 | 1213 | 2 | 0 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-18 21:58 | 1213 | 4 | 0 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -33,11 +33,11 @@
 - count: 0
 
 ## Latest closed trades
-- Bitcoin 15m: long -2.52%
 - Bitcoin 15m: long -2.70%
 - Bitcoin 15m: long +0.20%
 - Bitcoin 15m: long +2.68%
 - Bitcoin 15m: long -2.69%
+- Bitcoin 15m: long +3.11%
 - USD/JPY: long -0.05%
 - USD/JPY: short +0.12%
 - USD/JPY: short -0.05%
@@ -68,7 +68,6 @@
 - 2026-12-19 00:57 UTC AlpacaCrypto: balance 882.28, equity 972.16, free 882.28
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
-- 2026-12-18 14:34,GBP/USD,sell,broker,,1.27809,,,,,filled,closed by broker stop/TP; P/L -2.0500
 - 2026-12-18 14:34,EUR/GBP,cover,broker,,0.83612,,,,,filled,closed by broker stop/TP; P/L -1.4686
 - 2026-12-18 14:46,Bitcoin 15m,buy,7a2815f6-7cdd-4a11-a92b-03980232fbad,45119.335,45133.62,0.0317,0.000977078,,45,filled,conf 4
 - 2026-12-18 16:49,EUR/USD,short,5811,1.06855,1.06883,0.0262,5000.0,,5000,filled,conf 4
@@ -76,6 +75,7 @@
 - 2026-12-18 20:58,EUR/GBP,short,5817,0.83558,0.83541,-0.0203,10000.0,,10000,filled,conf 4
 - 2026-12-18 21:30,EUR/USD,cover,5823,1.06659,1.06665,0.0056,5000.0,5000.0,,filled,WEEKEND FLATTEN (0.2%)
 - 2026-12-18 21:30,EUR/GBP,cover,5827,0.83526,0.8353,0.0048,10000.0,10000.0,,filled,WEEKEND FLATTEN (0.0%)
+- 2026-12-19 01:30,Bitcoin 15m,sell,721034bc-385d-4251-a09a-b50d8f447abb,46750.346,46637.78,-0.2408,0.000974635,0.000974635,,filled,TAKE PROFIT (3.6%)
 
 ## Recent Gemini decisions
 - 2026-12-18 13:33,GBP/USD,buy,long,1.28003,0.00015,1.279626,1.279423,1.279202,55.2,0.000843,3,4,+0.20% (take profit) or -0.13% (stop loss); set from recent volatility,Full alignment across EMAs and RSI
@@ -92,9 +92,9 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-19 01:27 price 46284.57 holding 2.6%
 - Bitcoin 15m 12-19 01:28 price 46324.29 holding 2.6%
 - Bitcoin 15m 12-19 01:29 price 46328.2 holding 2.6%
+- Bitcoin 15m 12-19 01:30 price 46750.35 sell TAKE PROFIT (3.6%)
 - USD/JPY 12-18 21:57 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 21:58 price 161.816 no_trade no new entries before weekend
 - USD/JPY 12-18 22:19 price  error OANDA position 520: temporary gateway error (HTML page)
