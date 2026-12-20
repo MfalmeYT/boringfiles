@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-20 16:50",
+ "generated_utc": "2026-12-20 16:51",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-20 16:50",
+   "last_run_utc": "2026-12-20 16:51",
    "runs_24h": 1169,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,10 +26,10 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-20 16:50",
-   "runs_24h": 1168,
+   "last_run_utc": "2026-12-20 16:51",
+   "runs_24h": 1169,
    "entries_24h": 0,
-   "errors_24h": 1168,
+   "errors_24h": 1169,
    "closed_trades": 98,
    "win_pct": 31,
    "total_pct_after_fees": -1.42,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 16:50",
+   "last_run_utc": "2026-12-20 16:51",
    "runs_24h": 1169,
    "entries_24h": 0,
    "errors_24h": 1169,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 16:50",
+   "last_run_utc": "2026-12-20 16:51",
    "runs_24h": 1169,
    "entries_24h": 0,
    "errors_24h": 1169,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-20 16:50",
+   "last_run_utc": "2026-12-20 16:51",
    "runs_24h": 1169,
    "entries_24h": 0,
    "errors_24h": 1169,
@@ -112,12 +112,12 @@
    ]
   }
  ],
- "oanda_401_24h": 4550,
+ "oanda_401_24h": 4551,
  "errors_24h": [
   {
    "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1140
+   "count": 1141
   },
   {
    "market": "USD/JPY",
@@ -166,7 +166,7 @@
   }
  ],
  "account": {
-  "Oanda": "2026-12-19 15:19 UTC Oanda: balance 720.5103, equity 720.5103, free 720.5103",
-  "AlpacaCrypto": "2026-12-20 15:52 UTC AlpacaCrypto: balance 883.47, equity 971.37, free 883.47"
+  "AlpacaCrypto": "2026-12-20 16:51 UTC AlpacaCrypto: balance 883.47, equity 971.54, free 883.47",
+  "Oanda": "2026-12-19 15:19 UTC Oanda: balance 720.5103, equity 720.5103, free 720.5103"
  }
 }
