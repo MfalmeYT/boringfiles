@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-20 02:47 UTC)
+# Bot report (generated 2026-12-20 02:48 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-20 02:47 | 1289 | 1 | 0 | 20 | 35 | -16.22 | yes |
-| USD/JPY | 12-20 02:46 | 525 | 0 | 525 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-20 02:47 | 525 | 0 | 525 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-20 02:47 | 526 | 0 | 526 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 12-20 02:47 | 524 | 0 | 524 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 12-20 02:48 | 1289 | 1 | 0 | 20 | 35 | -16.22 | yes |
+| USD/JPY | 12-20 02:48 | 526 | 0 | 526 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-20 02:48 | 526 | 0 | 526 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-20 02:48 | 527 | 0 | 527 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-20 02:48 | 525 | 0 | 525 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -27,19 +27,19 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
+- x501 GBP/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x501 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x500 GBP/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x493 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x493 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x494 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x494 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x32 USD/JPY: OANDA position 520: temporary gateway error (HTML page)
 - x30 EUR/GBP: OANDA position 520: temporary gateway error (HTML page)
-- x25 EUR/USD: OANDA position 520: temporary gateway error (HTML page)
+- x26 EUR/USD: OANDA position 520: temporary gateway error (HTML page)
 - x24 GBP/USD: OANDA position 520: temporary gateway error (HTML page)
 - x1 GBP/USD: HTTPSConnectionPool(host='api-fxpractice.oanda.com'; port=443): Read timed out. (read timeout=20)
 - x1 EUR/GBP: HTTPSConnectionPool(host='api-fxpractice.oanda.com'; port=443): Read timed out. (read timeout=20)
 
 ## OANDA 401 errors, last 24h
-- count: 1987; request IDs for OANDA support: 61583438374678092, 61583438701864019, 97612236082245099, 97612236401088134, 79597838202156710, 115626635555592208, 97612237391043868, 61583441063528381, 79597839875874541, 97612238980940671
+- count: 1990; request IDs for OANDA support: 61583438701864019, 97612236082245099, 97612236401088134, 79597838202156710, 115626635555592208, 97612237391043868, 61583441063528381, 79597839875874541, 61583441675977540, 115626637791527877
 
 ## Latest closed trades
 - Bitcoin 15m: long -2.70%
@@ -101,18 +101,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-20 02:43 price 46620.77 holding -0.6%
 - Bitcoin 15m 12-20 02:44 price 46687.23 holding -0.4%
-- Bitcoin 15m 12-20 02:47 price 46619.8 holding -0.6%
-- USD/JPY 12-20 02:43 price  error OANDA position 401 [req 115626636461751093]: {"errorMessage":"Insufficient authorization t
+- Bitcoin 15m 12-20 02:46 price 46634.29 holding -0.5%
+- Bitcoin 15m 12-20 02:48 price 46611.88 holding -0.6%
 - USD/JPY 12-20 02:44 price  error OANDA position 401 [req 97612238242562363]: {"errorMessage":"Insufficient authorization to
-- USD/JPY 12-20 02:46 price  error OANDA position 401 [req 97612238859275207]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-20 02:43 price  error OANDA position 401 [req 61583440971239876]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 12-20 02:45 price  error OANDA position 401 [req 61583441537558186]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 12-20 02:48 price  error OANDA position 401 [req 79597840643547316]: {"errorMessage":"Insufficient authorization to
 - GBP/USD 12-20 02:44 price  error OANDA position 401 [req 97612238292905549]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-20 02:47 price  error OANDA position 401 [req 97612238901228330]: {"errorMessage":"Insufficient authorization to
-- EUR/USD 12-20 02:43 price  error OANDA position 401 [req 61583441025774219]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-20 02:45 price  error OANDA position 401 [req 61583441600477537]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-20 02:48 price  error OANDA position 401 [req 97612239199096980]: {"errorMessage":"Insufficient authorization to
 - EUR/USD 12-20 02:44 price  error OANDA position 401 [req 97612238339054332]: {"errorMessage":"Insufficient authorization to
-- EUR/USD 12-20 02:47 price  error OANDA position 401 [req 97612238943181626]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 12-20 02:43 price  error OANDA position 401 [req 61583441063528381]: {"errorMessage":"Insufficient authorization to
+- EUR/USD 12-20 02:46 price  error OANDA position 520: temporary gateway error (HTML page)
+- EUR/USD 12-20 02:48 price  error OANDA position 401 [req 97612239249440999]: {"errorMessage":"Insufficient authorization to
 - EUR/GBP 12-20 02:44 price  error OANDA position 401 [req 79597839875874541]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 12-20 02:47 price  error OANDA position 401 [req 97612238980940671]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 12-20 02:46 price  error OANDA position 401 [req 61583441675977540]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 12-20 02:48 price  error OANDA position 401 [req 115626637791527877]: {"errorMessage":"Insufficient authorization t
