@@ -1,32 +1,32 @@
 {
- "generated_utc": "2026-12-20 22:32",
+ "generated_utc": "2026-12-20 22:33",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:32",
+   "last_run_utc": "2026-12-20 22:33",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 0,
-   "closed_trades": 20,
-   "win_pct": 35,
-   "total_pct_after_fees": -16.22,
-   "open": "long",
-   "closed_today": 0,
-   "result_today_pct": 0,
+   "closed_trades": 21,
+   "win_pct": 33,
+   "total_pct_after_fees": -18.79,
+   "open": null,
+   "closed_today": 1,
+   "result_today_pct": -2.57,
    "entries_today": 0,
    "last_trades_pct": [
-    -2.7,
     0.2,
     2.68,
     -2.69,
-    3.11
+    3.11,
+    -2.57
    ]
   },
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:31",
+   "last_run_utc": "2026-12-20 22:32",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:31",
+   "last_run_utc": "2026-12-20 22:33",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:32",
+   "last_run_utc": "2026-12-20 22:33",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:32",
+   "last_run_utc": "2026-12-20 22:33",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 4740,
+ "oanda_401_24h": 4739,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -126,23 +126,23 @@
   },
   {
    "market": "GBP/USD",
-   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1185
-  },
-  {
-   "market": "GBP/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
    "count": 16
   },
   {
+   "market": "GBP/USD",
+   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
+   "count": 1185
+  },
+  {
    "market": "EUR/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1191
+   "count": 1190
   },
   {
    "market": "EUR/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 10
+   "count": 11
   },
   {
    "market": "EUR/GBP",
