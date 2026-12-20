@@ -41033,3 +41033,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-20 11:45,,,,,error,OANDA position 401 [req 115626773015395188]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-20 11:46,,,,,error,OANDA position 401 [req 115626773296479399]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-20 11:48,,,,,error,OANDA position 401 [req 97612375048501647]: {"errorMessage":"Insufficient authorization to perform request."}
+2026-12-20 11:49,,,,,error,OANDA position 401 [req 61583578288907631]: {"errorMessage":"Insufficient authorization to perform request."}
