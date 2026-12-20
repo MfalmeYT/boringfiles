@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-20 07:49",
+ "generated_utc": "2026-12-20 07:50",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-20 07:49",
+   "last_run_utc": "2026-12-20 07:50",
    "runs_24h": 1246,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,10 +26,10 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-20 07:48",
-   "runs_24h": 784,
+   "last_run_utc": "2026-12-20 07:49",
+   "runs_24h": 785,
    "entries_24h": 0,
-   "errors_24h": 784,
+   "errors_24h": 785,
    "closed_trades": 98,
    "win_pct": 31,
    "total_pct_after_fees": -1.42,
@@ -48,10 +48,10 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 07:48",
-   "runs_24h": 784,
+   "last_run_utc": "2026-12-20 07:50",
+   "runs_24h": 785,
    "entries_24h": 0,
-   "errors_24h": 784,
+   "errors_24h": 785,
    "closed_trades": 95,
    "win_pct": 36,
    "total_pct_after_fees": -0.29,
@@ -70,10 +70,10 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 07:48",
-   "runs_24h": 785,
+   "last_run_utc": "2026-12-20 07:50",
+   "runs_24h": 786,
    "entries_24h": 0,
-   "errors_24h": 785,
+   "errors_24h": 786,
    "closed_trades": 93,
    "win_pct": 41,
    "total_pct_after_fees": 0.95,
@@ -92,10 +92,10 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-20 07:49",
-   "runs_24h": 783,
+   "last_run_utc": "2026-12-20 07:50",
+   "runs_24h": 784,
    "entries_24h": 0,
-   "errors_24h": 783,
+   "errors_24h": 784,
    "closed_trades": 90,
    "win_pct": 29,
    "total_pct_after_fees": -1.22,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 3019,
+ "oanda_401_24h": 3023,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -122,12 +122,12 @@
   {
    "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 752
+   "count": 753
   },
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 757
+   "count": 758
   },
   {
    "market": "GBP/USD",
@@ -147,12 +147,12 @@
   {
    "market": "EUR/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 759
+   "count": 760
   },
   {
    "market": "EUR/GBP",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 751
+   "count": 752
   },
   {
    "market": "EUR/GBP",
@@ -166,7 +166,7 @@
   }
  ],
  "account": {
-  "AlpacaCrypto": "2026-12-20 06:51 UTC AlpacaCrypto: balance 883.47, equity 972.07, free 883.47",
-  "Oanda": "2026-12-19 15:19 UTC Oanda: balance 720.5103, equity 720.5103, free 720.5103"
+  "Oanda": "2026-12-19 15:19 UTC Oanda: balance 720.5103, equity 720.5103, free 720.5103",
+  "AlpacaCrypto": "2026-12-20 07:50 UTC AlpacaCrypto: balance 883.47, equity 972.03, free 883.47"
  }
 }
