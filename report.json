@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-20 22:50",
+ "generated_utc": "2026-12-20 22:51",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:50",
+   "last_run_utc": "2026-12-20 22:51",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:50",
+   "last_run_utc": "2026-12-20 22:51",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:50",
+   "last_run_utc": "2026-12-20 22:51",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:50",
+   "last_run_utc": "2026-12-20 22:51",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-20 22:50",
+   "last_run_utc": "2026-12-20 22:51",
    "runs_24h": 1201,
    "entries_24h": 0,
    "errors_24h": 1201,
@@ -112,27 +112,27 @@
    ]
   }
  ],
- "oanda_401_24h": 4742,
+ "oanda_401_24h": 4744,
  "errors_24h": [
   {
    "market": "USD/JPY",
-   "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 9
+   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
+   "count": 1193
   },
   {
    "market": "USD/JPY",
-   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1192
+   "text": "OANDA position 520: temporary gateway error (HTML page)",
+   "count": 8
   },
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1184
+   "count": 1185
   },
   {
    "market": "GBP/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 17
+   "count": 16
   },
   {
    "market": "EUR/USD",

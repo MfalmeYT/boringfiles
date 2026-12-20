@@ -41587,3 +41587,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-20 22:48,,,,,error,OANDA position 401 [req 97612541132195042]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-20 22:49,,,,,error,OANDA position 401 [req 115626939924195936]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-20 22:50,,,,,error,OANDA position 520: temporary gateway error (HTML page)
+2026-12-20 22:51,,,,,error,OANDA position 401 [req 97612541971300496]: {"errorMessage":"Insufficient authorization to perform request."}
