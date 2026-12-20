@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-20 14:59",
+ "generated_utc": "2026-12-20 15:00",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-20 14:58",
-   "runs_24h": 1172,
+   "last_run_utc": "2026-12-20 15:00",
+   "runs_24h": 1171,
    "entries_24h": 0,
    "errors_24h": 0,
    "closed_trades": 20,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-20 14:58",
+   "last_run_utc": "2026-12-20 14:59",
    "runs_24h": 1140,
    "entries_24h": 0,
    "errors_24h": 1140,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 14:58",
+   "last_run_utc": "2026-12-20 14:59",
    "runs_24h": 1140,
    "entries_24h": 0,
    "errors_24h": 1140,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-20 14:58",
+   "last_run_utc": "2026-12-20 15:00",
    "runs_24h": 1141,
    "entries_24h": 0,
    "errors_24h": 1141,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-20 14:58",
+   "last_run_utc": "2026-12-20 15:00",
    "runs_24h": 1139,
    "entries_24h": 0,
    "errors_24h": 1139,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 4421,
+ "oanda_401_24h": 4420,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -152,7 +152,7 @@
   {
    "market": "EUR/GBP",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1095
+   "count": 1094
   },
   {
    "market": "EUR/GBP",
@@ -162,7 +162,7 @@
   {
    "market": "EUR/GBP",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 42
+   "count": 43
   },
   {
    "market": "EUR/GBP",
