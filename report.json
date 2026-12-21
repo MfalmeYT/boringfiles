@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-21 09:08",
+ "generated_utc": "2026-12-21 09:09",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:08",
+   "last_run_utc": "2026-12-21 09:09",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:07",
+   "last_run_utc": "2026-12-21 09:08",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 1172,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:07",
+   "last_run_utc": "2026-12-21 09:09",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 1172,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:07",
+   "last_run_utc": "2026-12-21 09:09",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 1172,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:07",
+   "last_run_utc": "2026-12-21 09:09",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 1172,
@@ -127,12 +127,12 @@
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1142
+   "count": 1141
   },
   {
    "market": "GBP/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 29
+   "count": 30
   },
   {
    "market": "GBP/USD",
@@ -142,12 +142,12 @@
   {
    "market": "EUR/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1147
+   "count": 1148
   },
   {
    "market": "EUR/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 24
+   "count": 23
   },
   {
    "market": "EUR/USD",
@@ -171,6 +171,6 @@
   }
  ],
  "account": {
-  "AlpacaCrypto": "2026-12-21 09:08 UTC AlpacaCrypto: balance 926.51, equity 970.74, free 926.51"
+  "AlpacaCrypto": "2026-12-21 09:06 UTC AlpacaCrypto: balance 926.51, equity 970.74, free 926.51"
  }
 }
