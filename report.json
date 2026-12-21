@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-21 08:46",
+ "generated_utc": "2026-12-21 08:47",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-21 08:46",
-   "runs_24h": 1173,
+   "last_run_utc": "2026-12-21 08:47",
+   "runs_24h": 1174,
    "entries_24h": 0,
    "errors_24h": 0,
    "closed_trades": 21,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-21 08:45",
+   "last_run_utc": "2026-12-21 08:47",
    "runs_24h": 1173,
    "entries_24h": 0,
    "errors_24h": 1173,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 08:45",
+   "last_run_utc": "2026-12-21 08:47",
    "runs_24h": 1173,
    "entries_24h": 0,
    "errors_24h": 1173,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 08:46",
+   "last_run_utc": "2026-12-21 08:47",
    "runs_24h": 1173,
    "entries_24h": 0,
    "errors_24h": 1173,
@@ -92,10 +92,10 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-21 08:46",
-   "runs_24h": 1173,
+   "last_run_utc": "2026-12-21 08:47",
+   "runs_24h": 1174,
    "entries_24h": 0,
-   "errors_24h": 1173,
+   "errors_24h": 1174,
    "closed_trades": 90,
    "win_pct": 29,
    "total_pct_after_fees": -1.22,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 4578,
+ "oanda_401_24h": 4580,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -142,12 +142,12 @@
   {
    "market": "EUR/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1149
+   "count": 1150
   },
   {
    "market": "EUR/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 23
+   "count": 22
   },
   {
    "market": "EUR/USD",
@@ -157,7 +157,7 @@
   {
    "market": "EUR/GBP",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1137
+   "count": 1138
   },
   {
    "market": "EUR/GBP",
