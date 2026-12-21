@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-21 09:10",
+ "generated_utc": "2026-12-21 09:12",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:10",
-   "runs_24h": 1173,
+   "last_run_utc": "2026-12-21 09:11",
+   "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 0,
    "closed_trades": 21,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:10",
+   "last_run_utc": "2026-12-21 09:11",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 1172,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:10",
+   "last_run_utc": "2026-12-21 09:11",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 1172,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:10",
+   "last_run_utc": "2026-12-21 09:11",
    "runs_24h": 1172,
    "entries_24h": 0,
    "errors_24h": 1172,
@@ -92,10 +92,10 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-21 09:10",
-   "runs_24h": 1173,
+   "last_run_utc": "2026-12-21 09:11",
+   "runs_24h": 1172,
    "entries_24h": 0,
-   "errors_24h": 1173,
+   "errors_24h": 1172,
    "closed_trades": 90,
    "win_pct": 29,
    "total_pct_after_fees": -1.22,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 4573,
+ "oanda_401_24h": 4572,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -127,12 +127,12 @@
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1142
+   "count": 1141
   },
   {
    "market": "GBP/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 29
+   "count": 30
   },
   {
    "market": "GBP/USD",
@@ -162,7 +162,7 @@
   {
    "market": "EUR/GBP",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 35
+   "count": 34
   },
   {
    "market": "EUR/GBP",
