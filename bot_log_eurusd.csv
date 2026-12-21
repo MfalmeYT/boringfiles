@@ -41720,3 +41720,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-21 02:20,,,,,error,HTTPSConnectionPool(host='api-fxpractice.oanda.com'; port=443): Read timed out. (read timeout=20)
 2026-12-21 02:21,,,,,error,OANDA position 401 [req 115626993472723672]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-21 02:23,,,,,error,OANDA position 401 [req 115626993816745992]: {"errorMessage":"Insufficient authorization to perform request."}
+2026-12-21 02:24,,,,,error,OANDA position 401 [req 115626994156583057]: {"errorMessage":"Insufficient authorization to perform request."}
