@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-21 17:02",
+ "generated_utc": "2026-12-21 17:03",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-21 17:02",
+   "last_run_utc": "2026-12-21 17:03",
    "runs_24h": 1164,
    "entries_24h": 0,
    "errors_24h": 0,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-21 17:01",
+   "last_run_utc": "2026-12-21 17:03",
    "runs_24h": 1164,
    "entries_24h": 0,
    "errors_24h": 1164,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 17:02",
+   "last_run_utc": "2026-12-21 17:03",
    "runs_24h": 1164,
    "entries_24h": 0,
    "errors_24h": 1164,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-21 17:02",
+   "last_run_utc": "2026-12-21 17:03",
    "runs_24h": 1164,
    "entries_24h": 0,
    "errors_24h": 1164,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-21 17:02",
+   "last_run_utc": "2026-12-21 17:03",
    "runs_24h": 1164,
    "entries_24h": 0,
    "errors_24h": 1164,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 4535,
+ "oanda_401_24h": 4533,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -127,12 +127,12 @@
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1131
+   "count": 1130
   },
   {
    "market": "GBP/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 31
+   "count": 32
   },
   {
    "market": "GBP/USD",
@@ -157,12 +157,12 @@
   {
    "market": "EUR/GBP",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1137
+   "count": 1136
   },
   {
    "market": "EUR/GBP",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 26
+   "count": 27
   },
   {
    "market": "EUR/GBP",
