@@ -45224,3 +45224,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-21 23:38,44921.06,2,price_above_trend_ema,no,no_trade,1Hour trend not up
 2026-12-21 23:39,44901.14,2,price_above_trend_ema,no,no_trade,1Hour trend not up
 2026-12-21 23:40,44932.9,2,price_above_trend_ema,no,no_trade,1Hour trend not up
+2026-12-21 23:41,44941.43,2,price_above_trend_ema,no,no_trade,1Hour trend not up
