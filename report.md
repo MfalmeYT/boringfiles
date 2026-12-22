@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-22 14:12 UTC)
+# Bot report (generated 2026-12-22 14:13 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-22 14:12 | 1244 | 2 | 0 | 23 | 30 | -21.75 |  |
-| USD/JPY | 12-22 14:12 | 1243 | 0 | 1243 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-22 14:12 | 1244 | 0 | 1244 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-22 14:12 | 1244 | 0 | 1244 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 12-22 14:12 | 1244 | 0 | 1244 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 12-22 14:13 | 1244 | 2 | 0 | 23 | 30 | -21.75 |  |
+| USD/JPY | 12-22 14:13 | 1244 | 0 | 1244 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-22 14:13 | 1244 | 0 | 1244 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-22 14:13 | 1244 | 0 | 1244 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-22 14:13 | 1244 | 0 | 1244 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -27,7 +27,7 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- x1241 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1242 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x1241 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x1240 GBP/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x1238 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
@@ -37,7 +37,7 @@
 - x2 USD/JPY: OANDA position 520: temporary gateway error (HTML page)
 
 ## OANDA 401 errors, last 24h
-- count: 4960; request IDs for OANDA support: 79598734880236778, 115627532179239338, 115627532451967222, 115627532707914732, 115627533001630825, 61584337767099350, 115627533572266700, 97613135341971638, 97613135623117706, 97613136185399905
+- count: 4961; request IDs for OANDA support: 115627532179239338, 115627532451967222, 115627532707914732, 115627533001630825, 61584337767099350, 115627533572266700, 97613135341971638, 97613135623117706, 79598737389000080, 97613136449756923
 
 ## Latest closed trades
 - Bitcoin 15m: long -2.69%
@@ -71,7 +71,7 @@
 - EUR/GBP totals: long 53 trades -1.14%, short 37 trades -0.08%
 
 ## Account (latest hourly snapshot)
-- 2026-12-22 13:14 UTC AlpacaCrypto: balance 925.11, equity 969.06, free 925.11
+- 2026-12-22 14:13 UTC AlpacaCrypto: balance 925.11, equity 969.25, free 925.11
 
 ## Recent fills (decision price vs real fill; columns: time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,position_qty,requested,status,reason)
 - 2026-12-18 21:30,EUR/GBP,cover,5827,0.83526,0.8353,0.0048,10000.0,10000.0,,filled,WEEKEND FLATTEN (0.0%)
@@ -98,18 +98,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-22 14:09 price 45304.49 no_trade short-term trend not up
 - Bitcoin 15m 12-22 14:10 price 45273.14 no_trade short-term trend not up
-- Bitcoin 15m 12-22 14:12 price 45261.45 no_trade short-term trend not up
-- USD/JPY 12-22 14:08 price  error OANDA position 401 [req 79598736717749670]: {"errorMessage":"Insufficient authorization to
+- Bitcoin 15m 12-22 14:11 price 45282.36 no_trade short-term trend not up
+- Bitcoin 15m 12-22 14:13 price 45294.16 no_trade short-term trend not up
 - USD/JPY 12-22 14:09 price  error OANDA position 401 [req 97613135509817770]: {"errorMessage":"Insufficient authorization to
-- USD/JPY 12-22 14:12 price  error OANDA position 401 [req 97613136067905896]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-22 14:08 price  error OANDA position 401 [req 97613135266440840]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 12-22 14:10 price  error OANDA position 401 [req 97613135786766057]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 12-22 14:13 price  error OANDA position 401 [req 115627534843598039]: {"errorMessage":"Insufficient authorization t
 - GBP/USD 12-22 14:09 price  error OANDA position 401 [req 97613135543387197]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-22 14:12 price  error OANDA position 401 [req 97613136109867626]: {"errorMessage":"Insufficient authorization to
-- EUR/USD 12-22 14:09 price  error OANDA position 401 [req 97613135304205410]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-22 14:11 price  error OANDA position 401 [req 97613135828725971]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-22 14:13 price  error OANDA position 401 [req 97613136374228347]: {"errorMessage":"Insufficient authorization to
 - EUR/USD 12-22 14:10 price  error OANDA position 401 [req 97613135581154528]: {"errorMessage":"Insufficient authorization to
-- EUR/USD 12-22 14:12 price  error OANDA position 401 [req 97613136143438945]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 12-22 14:09 price  error OANDA position 401 [req 97613135341971638]: {"errorMessage":"Insufficient authorization to
+- EUR/USD 12-22 14:11 price  error OANDA position 401 [req 79598737351242810]: {"errorMessage":"Insufficient authorization to
+- EUR/USD 12-22 14:13 price  error OANDA position 401 [req 115627534923317790]: {"errorMessage":"Insufficient authorization t
 - EUR/GBP 12-22 14:10 price  error OANDA position 401 [req 97613135623117706]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 12-22 14:12 price  error OANDA position 401 [req 97613136185399905]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 12-22 14:11 price  error OANDA position 401 [req 79598737389000080]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 12-22 14:13 price  error OANDA position 401 [req 97613136449756923]: {"errorMessage":"Insufficient authorization to
