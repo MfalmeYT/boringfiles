@@ -46424,3 +46424,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-22 22:49,48568.14,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-22 22:50,48516.15,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-22 22:52,48586.45,2,rsi_in_range,no,buy,conf 3: Strong uptrend but RSI at 83.9 signals severe overbought risk
+2026-12-22 22:53,48652.11,2,rsi_in_range,yes,holding,0.0%
