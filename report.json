@@ -1,35 +1,35 @@
 {
- "generated_utc": "2026-12-22 06:01",
+ "generated_utc": "2026-12-22 06:02",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-22 06:01",
+   "last_run_utc": "2026-12-22 06:02",
    "runs_24h": 1203,
    "entries_24h": 2,
    "errors_24h": 0,
-   "closed_trades": 22,
-   "win_pct": 32,
-   "total_pct_after_fees": -19.23,
-   "open": "long",
-   "closed_today": 1,
-   "result_today_pct": -0.44,
+   "closed_trades": 23,
+   "win_pct": 30,
+   "total_pct_after_fees": -21.75,
+   "open": null,
+   "closed_today": 2,
+   "result_today_pct": -2.96,
    "entries_today": 2,
    "last_trades_pct": [
-    2.68,
     -2.69,
     3.11,
     -2.57,
-    -0.44
+    -0.44,
+    -2.52
    ]
   },
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-22 06:01",
-   "runs_24h": 1202,
+   "last_run_utc": "2026-12-22 06:02",
+   "runs_24h": 1203,
    "entries_24h": 0,
-   "errors_24h": 1202,
+   "errors_24h": 1203,
    "closed_trades": 98,
    "win_pct": 31,
    "total_pct_after_fees": -1.42,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-22 06:01",
+   "last_run_utc": "2026-12-22 06:02",
    "runs_24h": 1203,
    "entries_24h": 0,
    "errors_24h": 1203,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-22 06:01",
+   "last_run_utc": "2026-12-22 06:02",
    "runs_24h": 1203,
    "entries_24h": 0,
    "errors_24h": 1203,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-22 06:01",
+   "last_run_utc": "2026-12-22 06:02",
    "runs_24h": 1203,
    "entries_24h": 0,
    "errors_24h": 1203,
@@ -112,12 +112,12 @@
    ]
   }
  ],
- "oanda_401_24h": 4751,
+ "oanda_401_24h": 4752,
  "errors_24h": [
   {
    "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1189
+   "count": 1190
   },
   {
    "market": "USD/JPY",
