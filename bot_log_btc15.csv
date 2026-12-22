@@ -45411,3 +45411,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-22 03:09,45497.24,3,,no,no_trade,1Hour trend not up
 2026-12-22 03:10,45524.85,3,,no,no_trade,1Hour trend not up
 2026-12-22 03:11,45540.91,3,,no,no_trade,1Hour trend not up
+2026-12-22 03:12,45665.29,2,rsi_in_range,no,buy,conf 4: Strong uptrend across EMAs; though RSI is slightly overbought
