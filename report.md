@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-22 15:26 UTC)
+# Bot report (generated 2026-12-22 15:30 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-22 15:26 | 1242 | 2 | 0 | 23 | 30 | -21.75 |  |
-| USD/JPY | 12-22 15:26 | 1242 | 0 | 1242 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-22 15:26 | 1242 | 0 | 1242 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-22 15:26 | 1242 | 0 | 1242 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 12-22 15:26 | 1242 | 0 | 1242 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 12-22 15:30 | 1241 | 2 | 0 | 23 | 30 | -21.75 |  |
+| USD/JPY | 12-22 15:29 | 1240 | 0 | 1240 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-22 15:30 | 1240 | 0 | 1240 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-22 15:30 | 1241 | 0 | 1241 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-22 15:30 | 1241 | 0 | 1241 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -27,17 +27,17 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- x1240 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x1239 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x1238 GBP/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x1236 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1238 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1238 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1236 GBP/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1235 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x6 EUR/GBP: OANDA position 520: temporary gateway error (HTML page)
 - x4 GBP/USD: OANDA position 520: temporary gateway error (HTML page)
 - x3 EUR/USD: OANDA position 520: temporary gateway error (HTML page)
 - x2 USD/JPY: OANDA position 520: temporary gateway error (HTML page)
 
 ## OANDA 401 errors, last 24h
-- count: 4953; request IDs for OANDA support: 61584354634409792, 97613151958964027, 97613152357606068, 115627551237024243, 115627551526550190, 61584356270520458, 115627552160154543, 97613153935403204, 115627552743404034, 61584357776584218
+- count: 4947; request IDs for OANDA support: 97613152357606068, 115627551237024243, 115627551526550190, 61584356270520458, 115627552160154543, 97613153935403204, 115627552743404034, 115627553024539532, 61584357776584218, 97613155773354075
 
 ## Latest closed trades
 - Bitcoin 15m: long -2.69%
@@ -98,18 +98,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-22 15:23 price 45300.31 no_trade paused after 3 losses in a row
-- Bitcoin 15m 12-22 15:24 price 45347.3 no_trade paused after 3 losses in a row
+- Bitcoin 15m 12-22 15:25 price 45333 no_trade paused after 3 losses in a row
 - Bitcoin 15m 12-22 15:26 price 45342.88 no_trade paused after 3 losses in a row
-- USD/JPY 12-22 15:22 price  error OANDA position 401 [req 97613153822104426]: {"errorMessage":"Insufficient authorization to
-- USD/JPY 12-22 15:23 price  error OANDA position 401 [req 97613154107448895]: {"errorMessage":"Insufficient authorization to
+- Bitcoin 15m 12-22 15:30 price 45393.38 no_trade paused after 3 losses in a row
+- USD/JPY 12-22 15:24 price  error OANDA position 401 [req 115627552911242865]: {"errorMessage":"Insufficient authorization t
 - USD/JPY 12-22 15:26 price  error OANDA position 401 [req 97613154678139599]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-22 15:22 price  error OANDA position 401 [req 97613153855675538]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-22 15:23 price  error OANDA position 401 [req 61584357126332682]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 12-22 15:29 price  error OANDA position 401 [req 97613155647462571]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-22 15:25 price  error OANDA position 401 [req 97613154438950521]: {"errorMessage":"Insufficient authorization to
 - GBP/USD 12-22 15:26 price  error OANDA position 401 [req 97613154724297384]: {"errorMessage":"Insufficient authorization to
-- EUR/USD 12-22 15:22 price  error OANDA position 401 [req 115627552403526563]: {"errorMessage":"Insufficient authorization t
-- EUR/USD 12-22 15:24 price  error OANDA position 401 [req 61584357168284422]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-22 15:30 price  error OANDA position 401 [req 61584358665948367]: {"errorMessage":"Insufficient authorization to
+- EUR/USD 12-22 15:25 price  error OANDA position 401 [req 97613154480914569]: {"errorMessage":"Insufficient authorization to
 - EUR/USD 12-22 15:26 price  error OANDA position 401 [req 97613154757869748]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 12-22 15:23 price  error OANDA position 401 [req 97613153935403204]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 12-22 15:24 price  error OANDA position 401 [req 115627552743404034]: {"errorMessage":"Insufficient authorization t
+- EUR/USD 12-22 15:30 price  error OANDA position 401 [req 97613155731389052]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 12-22 15:25 price  error OANDA position 401 [req 115627553024539532]: {"errorMessage":"Insufficient authorization t
 - EUR/GBP 12-22 15:26 price  error OANDA position 401 [req 61584357776584218]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 12-22 15:30 price  error OANDA position 401 [req 97613155773354075]: {"errorMessage":"Insufficient authorization to
