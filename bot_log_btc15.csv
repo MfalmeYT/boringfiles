@@ -46327,3 +46327,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-22 20:52,46987.86,2,rsi_in_range,yes,sell,TAKE PROFIT (3.4%)
 2026-12-22 20:54,46955.47,2,rsi_in_range,no,gemini_hold,conf 2: RSI extremely overbought at 82.3 after strong exhausted upward spike
 2026-12-22 20:55,46974.01,2,rsi_in_range,no,no_trade,re-entry cooldown
+2026-12-22 20:56,46938.31,2,rsi_in_range,no,no_trade,re-entry cooldown
