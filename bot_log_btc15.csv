@@ -45414,3 +45414,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-22 03:12,45665.29,2,rsi_in_range,no,buy,conf 4: Strong uptrend across EMAs; though RSI is slightly overbought
 2026-12-22 03:13,45691.39,2,rsi_in_range,yes,sell,TIME STOP (72h; -0.0%)
 2026-12-22 03:14,45693.25,2,rsi_in_range,no,no_trade,Gemini cooldown
+2026-12-22 03:16,45708.05,2,rsi_in_range,no,no_trade,re-entry cooldown
