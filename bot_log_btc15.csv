@@ -47399,3 +47399,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-23 17:45,46996.57,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-23 17:46,46980.29,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-23 17:48,46990.24,2,fast_above_slow,no,no_trade,short-term trend not up
+2026-12-23 17:49,47036.57,3,,no,buy,conf 4: Bullish alignment and RSI support continuation despite EMA50 resistance.
