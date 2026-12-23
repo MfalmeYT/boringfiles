@@ -1,32 +1,32 @@
 {
- "generated_utc": "2026-12-23 00:25",
+ "generated_utc": "2026-12-23 00:26",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-23 00:25",
+   "last_run_utc": "2026-12-23 00:26",
    "runs_24h": 1239,
-   "entries_24h": 5,
+   "entries_24h": 4,
    "errors_24h": 0,
-   "closed_trades": 24,
-   "win_pct": 33,
-   "total_pct_after_fees": -18.89,
-   "open": "long",
-   "closed_today": 0,
-   "result_today_pct": 0,
-   "entries_today": 1,
+   "closed_trades": 25,
+   "win_pct": 32,
+   "total_pct_after_fees": -21.39,
+   "open": null,
+   "closed_today": 1,
+   "result_today_pct": -2.5,
+   "entries_today": 0,
    "last_trades_pct": [
-    3.11,
     -2.57,
     -0.44,
     -2.52,
-    2.86
+    2.86,
+    -2.5
    ]
   },
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-23 00:24",
+   "last_run_utc": "2026-12-23 00:25",
    "runs_24h": 1238,
    "entries_24h": 0,
    "errors_24h": 1238,
@@ -48,10 +48,10 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-23 00:24",
-   "runs_24h": 1238,
+   "last_run_utc": "2026-12-23 00:25",
+   "runs_24h": 1239,
    "entries_24h": 0,
-   "errors_24h": 1238,
+   "errors_24h": 1239,
    "closed_trades": 95,
    "win_pct": 36,
    "total_pct_after_fees": -0.29,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-23 00:24",
+   "last_run_utc": "2026-12-23 00:25",
    "runs_24h": 1239,
    "entries_24h": 0,
    "errors_24h": 1239,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-23 00:24",
+   "last_run_utc": "2026-12-23 00:26",
    "runs_24h": 1239,
    "entries_24h": 0,
    "errors_24h": 1239,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 4941,
+ "oanda_401_24h": 4942,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -127,7 +127,7 @@
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1234
+   "count": 1235
   },
   {
    "market": "GBP/USD",
