@@ -48486,3 +48486,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-24 20:18,48174.65,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,sell,STOP LOSS (-2.0%)
 2026-12-24 20:20,48388.55,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2026-12-24 20:21,48307.97,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
+2026-12-24 20:22,48349.8,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
