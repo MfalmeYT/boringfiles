@@ -1,8 +1,8 @@
-# Status (2026-12-24 01:44 UTC)
-- last bot run: 2026-12-24 01:44 UTC (0 min ago)
+# Status (2026-12-24 01:46 UTC)
+- last bot run: 2026-12-24 01:45 UTC (1 min ago)
 - open now: Bitcoin 15m long
 - closed trades: 402, win 34%, sum of results -25.55% (sum of %, not account balance)
-- errors last 24h: 4844 (OANDA 401: 4816)
+- errors last 24h: 4842 (OANDA 401: 4814)
 - per market (trades / win% / total after fees): Bitcoin 15m 26/31%/-23.57%; USD/JPY 98/31%/-1.42%; GBP/USD 95/36%/-0.29%; EUR/USD 93/41%/+0.95%; EUR/GBP 90/29%/-1.22%
 - 2026-12-24 01:25 UTC AlpacaCrypto: balance 879.82, equity 967.83, free 879.82
 - latest closed: Bitcoin 15m long -2.18%
