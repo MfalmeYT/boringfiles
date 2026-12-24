@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-24 17:00",
+ "generated_utc": "2026-12-24 17:02",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-24 17:00",
+   "last_run_utc": "2026-12-24 17:02",
    "runs_24h": 997,
    "entries_24h": 2,
    "errors_24h": 0,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-24 16:59",
+   "last_run_utc": "2026-12-24 17:01",
    "runs_24h": 997,
    "entries_24h": 0,
    "errors_24h": 997,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-24 16:59",
+   "last_run_utc": "2026-12-24 17:01",
    "runs_24h": 997,
    "entries_24h": 0,
    "errors_24h": 997,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-24 17:00",
+   "last_run_utc": "2026-12-24 17:01",
    "runs_24h": 997,
    "entries_24h": 0,
    "errors_24h": 997,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-24 17:00",
+   "last_run_utc": "2026-12-24 17:02",
    "runs_24h": 997,
    "entries_24h": 0,
    "errors_24h": 997,
@@ -112,17 +112,12 @@
    ]
   }
  ],
- "oanda_401_24h": 3959,
+ "oanda_401_24h": 3960,
  "errors_24h": [
   {
    "market": "USD/JPY",
-   "text": "HTTPSConnectionPool(host='api-fxpractice.oanda.com'; port=443): Read timed out. (read timeout=20)",
-   "count": 1
-  },
-  {
-   "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 989
+   "count": 990
   },
   {
    "market": "USD/JPY",
