@@ -48211,3 +48211,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-24 12:59,48469.07,2,rsi_in_range,yes,holding,3.0%
 2026-12-24 13:00,48455.24,2,rsi_in_range,yes,holding,2.9%
 2026-12-24 13:02,48635.62,2,rsi_in_range,yes,sell,TAKE PROFIT (3.3%)
+2026-12-24 13:04,48705.79,2,rsi_in_range,no,gemini_hold,conf 2: Extremely overbought RSI at 83.3 signals an exhausted price spike
