@@ -1,5 +1,5 @@
-# Status (2026-12-24 14:13 UTC)
-- last bot run: 2026-12-24 14:12 UTC (1 min ago)
+# Status (2026-12-24 14:14 UTC)
+- last bot run: 2026-12-24 14:14 UTC (0 min ago)
 - open now: none
 - closed trades: 403, win 34%, sum of results -22.65% (sum of %, not account balance)
 - errors last 24h: 4128 (OANDA 401: 4098)
