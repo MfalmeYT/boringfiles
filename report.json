@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-24 15:05",
+ "generated_utc": "2026-12-24 15:06",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-24 15:05",
+   "last_run_utc": "2026-12-24 15:06",
    "runs_24h": 1024,
-   "entries_24h": 1,
+   "entries_24h": 2,
    "errors_24h": 0,
    "closed_trades": 27,
    "win_pct": 33,
    "total_pct_after_fees": -20.67,
-   "open": null,
+   "open": "long",
    "closed_today": 1,
    "result_today_pct": 2.9,
-   "entries_today": 0,
+   "entries_today": 1,
    "last_trades_pct": [
     -2.52,
     2.86,
@@ -26,10 +26,10 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-24 15:04",
-   "runs_24h": 1023,
+   "last_run_utc": "2026-12-24 15:05",
+   "runs_24h": 1024,
    "entries_24h": 0,
-   "errors_24h": 1023,
+   "errors_24h": 1024,
    "closed_trades": 98,
    "win_pct": 31,
    "total_pct_after_fees": -1.42,
@@ -48,10 +48,10 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-24 15:04",
-   "runs_24h": 1023,
+   "last_run_utc": "2026-12-24 15:06",
+   "runs_24h": 1024,
    "entries_24h": 0,
-   "errors_24h": 1023,
+   "errors_24h": 1024,
    "closed_trades": 95,
    "win_pct": 36,
    "total_pct_after_fees": -0.29,
@@ -70,10 +70,10 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-24 15:04",
-   "runs_24h": 1023,
+   "last_run_utc": "2026-12-24 15:06",
+   "runs_24h": 1024,
    "entries_24h": 0,
-   "errors_24h": 1023,
+   "errors_24h": 1024,
    "closed_trades": 93,
    "win_pct": 41,
    "total_pct_after_fees": 0.95,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-24 15:05",
+   "last_run_utc": "2026-12-24 15:06",
    "runs_24h": 1024,
    "entries_24h": 0,
    "errors_24h": 1024,
@@ -112,12 +112,12 @@
    ]
   }
  ],
- "oanda_401_24h": 4065,
+ "oanda_401_24h": 4068,
  "errors_24h": [
   {
    "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1015
+   "count": 1016
   },
   {
    "market": "USD/JPY",
@@ -137,7 +137,7 @@
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1019
+   "count": 1020
   },
   {
    "market": "GBP/USD",
@@ -152,7 +152,7 @@
   {
    "market": "EUR/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1015
+   "count": 1016
   },
   {
    "market": "EUR/USD",

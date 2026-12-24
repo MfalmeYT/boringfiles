@@ -48289,3 +48289,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-24 15:01,49090.25,2,rsi_in_range,no,no_trade,re-entry cooldown
 2026-12-24 15:03,49097.03,2,rsi_in_range,no,buy,conf 3: RSI overbought at 78.1 increases risk of short-term pullback
 2026-12-24 15:05,49231.13,2,rsi_in_range,yes,holding,0.1%
+2026-12-24 15:06,49202.65,2,rsi_in_range,yes,holding,0.1%
