@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-24 14:30",
+ "generated_utc": "2026-12-24 14:32",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-24 14:30",
+   "last_run_utc": "2026-12-24 14:32",
    "runs_24h": 1029,
    "entries_24h": 1,
    "errors_24h": 0,
@@ -26,10 +26,10 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-24 14:29",
-   "runs_24h": 1029,
+   "last_run_utc": "2026-12-24 14:31",
+   "runs_24h": 1028,
    "entries_24h": 0,
-   "errors_24h": 1029,
+   "errors_24h": 1028,
    "closed_trades": 98,
    "win_pct": 31,
    "total_pct_after_fees": -1.42,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-24 14:29",
+   "last_run_utc": "2026-12-24 14:31",
    "runs_24h": 1029,
    "entries_24h": 0,
    "errors_24h": 1029,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-24 14:29",
+   "last_run_utc": "2026-12-24 14:31",
    "runs_24h": 1029,
    "entries_24h": 0,
    "errors_24h": 1029,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-24 14:30",
+   "last_run_utc": "2026-12-24 14:32",
    "runs_24h": 1029,
    "entries_24h": 0,
    "errors_24h": 1029,
@@ -117,7 +117,7 @@
   {
    "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1020
+   "count": 1019
   },
   {
    "market": "USD/JPY",
@@ -136,13 +136,13 @@
   },
   {
    "market": "GBP/USD",
-   "text": "OANDA position 520: temporary gateway error (HTML page)",
-   "count": 4
+   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
+   "count": 1025
   },
   {
    "market": "GBP/USD",
-   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1024
+   "text": "OANDA position 520: temporary gateway error (HTML page)",
+   "count": 3
   },
   {
    "market": "GBP/USD",
@@ -176,6 +176,6 @@
   }
  ],
  "account": {
-  "AlpacaCrypto": "2026-12-24 13:32 UTC AlpacaCrypto: balance 925.19, equity 969.55, free 925.19"
+  "AlpacaCrypto": "2026-12-24 14:32 UTC AlpacaCrypto: balance 925.19, equity 969.46, free 925.19"
  }
 }
