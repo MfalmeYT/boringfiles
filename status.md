@@ -1,9 +1,9 @@
-# Status (2026-12-24 15:31 UTC)
-- last bot run: 2026-12-24 15:31 UTC (0 min ago)
+# Status (2026-12-24 15:33 UTC)
+- last bot run: 2026-12-24 15:33 UTC (0 min ago)
 - open now: Bitcoin 15m long
 - closed trades: 403, win 34%, sum of results -22.65% (sum of %, not account balance)
-- errors last 24h: 4072 (OANDA 401: 4044)
+- errors last 24h: 4069 (OANDA 401: 4041)
 - per market (trades / win% / total after fees): Bitcoin 15m 27/33%/-20.67%; USD/JPY 98/31%/-1.42%; GBP/USD 95/36%/-0.29%; EUR/USD 93/41%/+0.95%; EUR/GBP 90/29%/-1.22%
-- 2026-12-24 14:33 UTC AlpacaCrypto: balance 925.19, equity 969.46, free 925.19
+- 2026-12-24 15:33 UTC AlpacaCrypto: balance 881.07, equity 969.92, free 881.07
 - latest closed: Bitcoin 15m long +2.90%
 - full report: https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.md
