@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-25 08:42",
+ "generated_utc": "2026-12-25 08:43",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-25 08:42",
+   "last_run_utc": "2026-12-25 08:43",
    "runs_24h": 988,
    "entries_24h": 2,
    "errors_24h": 0,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-25 08:41",
+   "last_run_utc": "2026-12-25 08:42",
    "runs_24h": 987,
    "entries_24h": 0,
    "errors_24h": 987,
@@ -48,10 +48,10 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-25 08:41",
-   "runs_24h": 987,
+   "last_run_utc": "2026-12-25 08:42",
+   "runs_24h": 988,
    "entries_24h": 0,
-   "errors_24h": 987,
+   "errors_24h": 988,
    "closed_trades": 95,
    "win_pct": 36,
    "total_pct_after_fees": -0.29,
@@ -70,10 +70,10 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-25 08:41",
-   "runs_24h": 987,
+   "last_run_utc": "2026-12-25 08:42",
+   "runs_24h": 988,
    "entries_24h": 0,
-   "errors_24h": 987,
+   "errors_24h": 988,
    "closed_trades": 93,
    "win_pct": 41,
    "total_pct_after_fees": 0.95,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-25 08:42",
+   "last_run_utc": "2026-12-25 08:43",
    "runs_24h": 988,
    "entries_24h": 0,
    "errors_24h": 988,
@@ -112,7 +112,7 @@
    ]
   }
  ],
- "oanda_401_24h": 3940,
+ "oanda_401_24h": 3942,
  "errors_24h": [
   {
    "market": "USD/JPY",
@@ -132,7 +132,7 @@
   {
    "market": "GBP/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 985
+   "count": 986
   },
   {
    "market": "GBP/USD",
@@ -142,7 +142,7 @@
   {
    "market": "EUR/USD",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 985
+   "count": 986
   },
   {
    "market": "EUR/USD",
@@ -161,6 +161,6 @@
   }
  ],
  "account": {
-  "AlpacaCrypto": "2026-12-25 08:42 UTC AlpacaCrypto: balance 880, equity 969.06, free 880"
+  "AlpacaCrypto": "2026-12-25 08:43 UTC AlpacaCrypto: balance 880, equity 969.1, free 880"
  }
 }
