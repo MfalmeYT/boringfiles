@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-25 02:00",
+ "generated_utc": "2026-12-25 02:02",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-25 01:59",
+   "last_run_utc": "2026-12-25 02:01",
    "runs_24h": 905,
    "entries_24h": 2,
    "errors_24h": 0,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-25 01:59",
+   "last_run_utc": "2026-12-25 02:00",
    "runs_24h": 904,
    "entries_24h": 0,
    "errors_24h": 904,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-25 01:59",
+   "last_run_utc": "2026-12-25 02:01",
    "runs_24h": 905,
    "entries_24h": 0,
    "errors_24h": 905,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-25 01:59",
+   "last_run_utc": "2026-12-25 02:01",
    "runs_24h": 905,
    "entries_24h": 0,
    "errors_24h": 905,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-25 01:59",
+   "last_run_utc": "2026-12-25 02:01",
    "runs_24h": 905,
    "entries_24h": 0,
    "errors_24h": 905,
@@ -131,13 +131,13 @@
   },
   {
    "market": "GBP/USD",
-   "text": "HTTPSConnectionPool(host='api-fxpractice.oanda.com'; port=443): Read timed out. (read timeout=20)",
-   "count": 1
+   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
+   "count": 904
   },
   {
    "market": "GBP/USD",
-   "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 904
+   "text": "OANDA position 520: temporary gateway error (HTML page)",
+   "count": 1
   },
   {
    "market": "EUR/USD",
