@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-26 06:08",
+ "generated_utc": "2026-12-26 06:09",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-26 06:08",
-   "runs_24h": 1289,
+   "last_run_utc": "2026-12-26 06:09",
+   "runs_24h": 1290,
    "entries_24h": 0,
    "errors_24h": 0,
    "closed_trades": 28,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-26 06:07",
+   "last_run_utc": "2026-12-26 06:08",
    "runs_24h": 1289,
    "entries_24h": 0,
    "errors_24h": 1289,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-26 06:07",
+   "last_run_utc": "2026-12-26 06:08",
    "runs_24h": 1289,
    "entries_24h": 0,
    "errors_24h": 1289,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-26 06:07",
+   "last_run_utc": "2026-12-26 06:09",
    "runs_24h": 1289,
    "entries_24h": 0,
    "errors_24h": 1289,
@@ -92,10 +92,10 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-26 06:08",
-   "runs_24h": 1289,
+   "last_run_utc": "2026-12-26 06:09",
+   "runs_24h": 1290,
    "entries_24h": 0,
-   "errors_24h": 1289,
+   "errors_24h": 1290,
    "closed_trades": 90,
    "win_pct": 29,
    "total_pct_after_fees": -1.22,
@@ -112,17 +112,12 @@
    ]
   }
  ],
- "oanda_401_24h": 5150,
+ "oanda_401_24h": 5152,
  "errors_24h": [
   {
    "market": "USD/JPY",
-   "text": "HTTPSConnectionPool(host='api-fxpractice.oanda.com'; port=443): Read timed out. (read timeout=20)",
-   "count": 1
-  },
-  {
-   "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1286
+   "count": 1287
   },
   {
    "market": "USD/JPY",
@@ -147,7 +142,7 @@
   {
    "market": "EUR/GBP",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1288
+   "count": 1289
   },
   {
    "market": "EUR/GBP",
