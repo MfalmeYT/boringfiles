@@ -51678,3 +51678,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-27 09:28,49802.42,2,rsi_in_range,no,no_trade,paused after 3 losses in a row
 2026-12-27 09:29,49806.53,2,rsi_in_range,no,no_trade,paused after 3 losses in a row
 2026-12-27 09:30,49794.28,2,rsi_in_range,no,no_trade,paused after 3 losses in a row
+2026-12-27 09:31,49756.45,3,,no,no_trade,paused after 3 losses in a row
