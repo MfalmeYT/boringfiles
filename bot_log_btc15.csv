@@ -51198,3 +51198,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-27 00:32,49393.66,3,,no,buy,conf 5: Bullish EMA crossover with price holding above all key moving averages
 2026-12-27 00:33,49398.53,3,,yes,sell,TIME STOP (50h; -0.0%)
 2026-12-27 00:34,49388.84,3,,no,no_trade,Gemini cooldown
+2026-12-27 00:35,49356.61,3,,no,no_trade,re-entry cooldown
