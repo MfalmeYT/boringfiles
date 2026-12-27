@@ -52280,3 +52280,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-27 20:46,49955.02,3,,yes,holding,0.5%
 2026-12-27 20:47,49923.79,3,,yes,holding,0.4%
 2026-12-27 20:48,49932.01,3,,yes,holding,0.4%
+2026-12-27 20:50,49856.29,1,price_above_trend_ema|rsi_in_range,yes,holding,0.3%
