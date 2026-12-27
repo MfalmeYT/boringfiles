@@ -51195,3 +51195,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-27 00:28,49368.12,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-27 00:29,49397.64,3,,no,no_trade,re-entry cooldown
 2026-12-27 00:30,49392.74,3,,no,no_trade,re-entry cooldown
+2026-12-27 00:32,49393.66,3,,no,buy,conf 5: Bullish EMA crossover with price holding above all key moving averages
