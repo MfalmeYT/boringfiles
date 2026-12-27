@@ -328,3 +328,4 @@ time_utc,market,action,side,price,spread,ema_fast,ema_slow,ema_trend,rsi,atr,sco
 2026-12-24 15:03,Bitcoin 15m,buy,long,49097.03,22.64,48663.67,48442.475,48043.86,78.1,226.923,2,3,+3.00% (take profit) or -2.00% (stop loss),RSI overbought at 78.1 increases risk of short-term pullback
 2026-12-24 22:31,Bitcoin 15m,buy,long,49402.36,11.1,48864.131,48790.006,48639.725,66.3,262.808,3,5,+3.00% (take profit) or -2.00% (stop loss),Strong momentum; fresh EMA crossover; and healthy RSI support further upside.
 2026-12-27 00:32,Bitcoin 15m,buy,long,49393.66,8.313,49325.91,49314.792,49320.621,55.8,114.549,3,5,+3.00% (take profit) or -2.00% (stop loss),Bullish EMA crossover with price holding above all key moving averages
+2026-12-27 12:33,Bitcoin 15m,buy,long,49691.67,9.959,49768.652,49697.517,49547.365,51.9,146.914,3,3,+3.00% (take profit) or -2.00% (stop loss),Price sits below EMA9 and EMA21 despite overall bullish trend
