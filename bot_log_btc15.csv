@@ -51389,3 +51389,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-27 04:04,49315.54,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-27 04:05,49322.06,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-27 04:07,49335.49,2,fast_above_slow,no,no_trade,short-term trend not up
+2026-12-27 04:08,49364.25,3,,no,no_trade,paused after 3 losses in a row
