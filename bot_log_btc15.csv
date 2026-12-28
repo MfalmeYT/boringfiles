@@ -53280,3 +53280,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-28 15:59,48506.85,3,,no,no_trade,1Hour trend not up
 2026-12-28 16:00,48503.79,3,,no,no_trade,1Hour trend not up
 2026-12-28 16:02,48494.43,3,,no,no_trade,1Hour trend not up
+2026-12-28 16:03,48453.51,2,price_above_trend_ema,no,no_trade,1Hour trend not up
