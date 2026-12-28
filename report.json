@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-28 09:59",
+ "generated_utc": "2026-12-28 10:01",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-28 09:59",
-   "runs_24h": 1269,
+   "last_run_utc": "2026-12-28 10:01",
+   "runs_24h": 1268,
    "entries_24h": 1,
    "errors_24h": 0,
    "closed_trades": 31,
@@ -26,7 +26,7 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-28 09:59",
+   "last_run_utc": "2026-12-28 10:00",
    "runs_24h": 1268,
    "entries_24h": 0,
    "errors_24h": 1268,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-28 09:59",
+   "last_run_utc": "2026-12-28 10:00",
    "runs_24h": 1268,
    "entries_24h": 0,
    "errors_24h": 1268,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-28 09:59",
+   "last_run_utc": "2026-12-28 10:00",
    "runs_24h": 1268,
    "entries_24h": 0,
    "errors_24h": 1268,
@@ -92,10 +92,10 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-28 09:59",
-   "runs_24h": 1269,
+   "last_run_utc": "2026-12-28 10:01",
+   "runs_24h": 1268,
    "entries_24h": 0,
-   "errors_24h": 1269,
+   "errors_24h": 1268,
    "closed_trades": 90,
    "win_pct": 29,
    "total_pct_after_fees": -1.22,
@@ -143,11 +143,6 @@
    "market": "EUR/USD",
    "text": "OANDA position 520: temporary gateway error (HTML page)",
    "count": 2
-  },
-  {
-   "market": "EUR/GBP",
-   "text": "HTTPSConnectionPool(host='api-fxpractice.oanda.com'; port=443): Read timed out. (read timeout=20)",
-   "count": 1
   },
   {
    "market": "EUR/GBP",
