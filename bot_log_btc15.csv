@@ -53304,3 +53304,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-28 16:28,48224.55,1,price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2026-12-28 16:29,48245.64,1,price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2026-12-28 16:30,48249.17,1,price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
+2026-12-28 16:32,48314.53,2,price_above_trend_ema,no,no_trade,1Hour trend not up
