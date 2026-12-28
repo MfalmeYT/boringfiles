@@ -1,4 +1,4 @@
-# Bot report (generated 2026-12-28 13:33 UTC)
+# Bot report (generated 2026-12-28 13:35 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 12-28 13:33 | 1261 | 0 | 0 | 31 | 29 | -27.22 |  |
-| USD/JPY | 12-28 13:33 | 1260 | 0 | 1260 | 98 | 31 | -1.42 |  |
-| GBP/USD | 12-28 13:33 | 1260 | 0 | 1260 | 95 | 36 | -0.29 |  |
-| EUR/USD | 12-28 13:33 | 1260 | 0 | 1260 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 12-28 13:33 | 1261 | 0 | 1261 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 12-28 13:34 | 1260 | 0 | 0 | 31 | 29 | -27.22 |  |
+| USD/JPY | 12-28 13:34 | 1259 | 0 | 1259 | 98 | 31 | -1.42 |  |
+| GBP/USD | 12-28 13:34 | 1259 | 0 | 1259 | 95 | 36 | -0.29 |  |
+| EUR/USD | 12-28 13:34 | 1259 | 0 | 1259 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 12-28 13:34 | 1260 | 0 | 1260 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -27,17 +27,17 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_eurgbp.csv
 
 ## Errors in the last 24h (grouped)
-- x1259 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x1259 GBP/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x1259 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
-- x1258 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1258 USD/JPY: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1258 GBP/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1258 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
+- x1257 EUR/USD: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 - x2 EUR/USD: OANDA position 520: temporary gateway error (HTML page)
 - x2 EUR/GBP: OANDA position 520: temporary gateway error (HTML page)
 - x1 USD/JPY: OANDA position 520: temporary gateway error (HTML page)
 - x1 GBP/USD: OANDA position 520: temporary gateway error (HTML page)
 
 ## OANDA 401 errors, last 24h
-- count: 5035; request IDs for OANDA support: 79600899118899090, 97615297908049313, 115629696703150119, 61586501443070637, 97615298747329080, 115629697537979478, 97615299326427902, 97615299611786250, 115629698435733848, 61586503733407209
+- count: 5031; request IDs for OANDA support: 97615297908049313, 115629696703150119, 61586501443070637, 97615298747329080, 115629697537979478, 97615299326427902, 97615299611786250, 115629698435733848, 115629698834290757, 115629699555998976
 
 ## Latest closed trades
 - Bitcoin 15m: long +2.90%
@@ -98,18 +98,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 12-28 13:29 price 48484.85 no_trade paused after 3 losses in a row
 - Bitcoin 15m 12-28 13:30 price 48492.9 no_trade paused after 3 losses in a row
-- Bitcoin 15m 12-28 13:33 price 48648.73 no_trade paused after 3 losses in a row
-- USD/JPY 12-28 13:28 price  error OANDA position 401 [req 97615299498485404]: {"errorMessage":"Insufficient authorization to
+- Bitcoin 15m 12-28 13:32 price 48526.59 no_trade paused after 3 losses in a row
+- Bitcoin 15m 12-28 13:34 price 48629.75 no_trade paused after 3 losses in a row
 - USD/JPY 12-28 13:29 price  error OANDA position 401 [req 97615299775439980]: {"errorMessage":"Insufficient authorization to
-- USD/JPY 12-28 13:33 price  error OANDA position 401 [req 61586503607537198]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-28 13:28 price  error OANDA position 401 [req 79600901027896059]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 12-28 13:31 price  error OANDA position 401 [req 79600901653045163]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 12-28 13:34 price  error OANDA position 401 [req 97615300929164191]: {"errorMessage":"Insufficient authorization to
 - GBP/USD 12-28 13:30 price  error OANDA position 401 [req 79600901304810076]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 12-28 13:33 price  error OANDA position 401 [req 115629699174158207]: {"errorMessage":"Insufficient authorization t
-- EUR/USD 12-28 13:29 price  error OANDA position 401 [req 97615299574018882]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-28 13:31 price  error OANDA position 401 [req 97615300211857146]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 12-28 13:34 price  error OANDA position 401 [req 115629699476274649]: {"errorMessage":"Insufficient authorization t
 - EUR/USD 12-28 13:30 price  error OANDA position 401 [req 97615299884545337]: {"errorMessage":"Insufficient authorization to
-- EUR/USD 12-28 13:33 price  error OANDA position 401 [req 61586503687256285]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 12-28 13:29 price  error OANDA position 401 [req 97615299611786250]: {"errorMessage":"Insufficient authorization to
+- EUR/USD 12-28 13:31 price  error OANDA position 401 [req 61586503271900509]: {"errorMessage":"Insufficient authorization to
+- EUR/USD 12-28 13:34 price  error OANDA position 401 [req 61586503989340118]: {"errorMessage":"Insufficient authorization to
 - EUR/GBP 12-28 13:30 price  error OANDA position 401 [req 115629698435733848]: {"errorMessage":"Insufficient authorization t
-- EUR/GBP 12-28 13:33 price  error OANDA position 401 [req 61586503733407209]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 12-28 13:32 price  error OANDA position 401 [req 115629698834290757]: {"errorMessage":"Insufficient authorization t
+- EUR/GBP 12-28 13:34 price  error OANDA position 401 [req 115629699555998976]: {"errorMessage":"Insufficient authorization t
