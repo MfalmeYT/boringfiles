@@ -52256,3 +52256,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-29 18:45,,,,,error,OANDA position 401 [req 79601342994527549]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-29 18:46,,,,,error,OANDA position 401 [req 79601343275642740]: {"errorMessage":"Insufficient authorization to perform request."}
 2026-12-29 18:47,,,,,error,('Connection aborted.'; ConnectionResetError(104; 'Connection reset by peer'))
+2026-12-29 18:48,,,,,error,OANDA position 401 [req 61586945284442954]: {"errorMessage":"Insufficient authorization to perform request."}
