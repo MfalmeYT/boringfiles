@@ -55233,3 +55233,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-30 05:13,48326.88,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-30 05:14,48337.37,2,fast_above_slow,no,no_trade,short-term trend not up
 2026-12-30 05:15,48367.44,2,fast_above_slow,no,no_trade,short-term trend not up
+2026-12-30 05:16,48663.2,3,,no,buy,conf 5: Strong breakout above EMAs with bullish crossover and momentum.
