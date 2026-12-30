@@ -54991,3 +54991,4 @@ time_utc,price,score,failing_checks,position,action,note
 2026-12-30 00:43,48140.58,3,,no,no_trade,paused after 3 losses in a row
 2026-12-30 00:44,48141.0,3,,no,no_trade,paused after 3 losses in a row
 2026-12-30 00:45,48118.85,2,price_above_trend_ema,no,no_trade,paused after 3 losses in a row
+2026-12-30 00:46,48122.64,2,price_above_trend_ema,no,no_trade,paused after 3 losses in a row
