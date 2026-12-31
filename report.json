@@ -1,32 +1,32 @@
 {
- "generated_utc": "2026-12-31 16:28",
+ "generated_utc": "2026-12-31 16:29",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2026-12-31 16:28",
+   "last_run_utc": "2026-12-31 16:29",
    "runs_24h": 1303,
    "entries_24h": 1,
    "errors_24h": 0,
-   "closed_trades": 33,
-   "win_pct": 30,
-   "total_pct_after_fees": -27.2,
-   "open": "long",
-   "closed_today": 1,
-   "result_today_pct": 2.57,
+   "closed_trades": 34,
+   "win_pct": 29,
+   "total_pct_after_fees": -29.65,
+   "open": null,
+   "closed_today": 2,
+   "result_today_pct": 0.12,
    "entries_today": 1,
    "last_trades_pct": [
-    -1.22,
     -0.49,
     -2.46,
     -2.55,
-    2.57
+    2.57,
+    -2.45
    ]
   },
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2026-12-31 16:27",
+   "last_run_utc": "2026-12-31 16:28",
    "runs_24h": 1303,
    "entries_24h": 0,
    "errors_24h": 1303,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-31 16:27",
+   "last_run_utc": "2026-12-31 16:28",
    "runs_24h": 1303,
    "entries_24h": 0,
    "errors_24h": 1303,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2026-12-31 16:28",
+   "last_run_utc": "2026-12-31 16:29",
    "runs_24h": 1303,
    "entries_24h": 0,
    "errors_24h": 1303,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2026-12-31 16:28",
+   "last_run_utc": "2026-12-31 16:29",
    "runs_24h": 1303,
    "entries_24h": 0,
    "errors_24h": 1303,
@@ -136,6 +136,6 @@
   }
  ],
  "account": {
-  "AlpacaCrypto": "2026-12-31 16:28 UTC AlpacaCrypto: balance 877.97, equity 965.02, free 877.97"
+  "AlpacaCrypto": "2026-12-31 16:27 UTC AlpacaCrypto: balance 877.97, equity 965.06, free 877.97"
  }
 }

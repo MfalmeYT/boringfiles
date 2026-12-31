@@ -652,3 +652,4 @@ time_utc,market,action,order_id,decision_price,fill_price,move_pct,fill_qty,posi
 2026-12-30 05:16,Bitcoin 15m,buy,fab64fc9-15cc-4c81-9909-6f87c6b421e5,48663.2,48676.2,0.0267,0.000906044,,45,filled,conf 5
 2026-12-31 00:21,Bitcoin 15m,sell,69263465-72d7-407f-b84e-c25e2c61dd12,50157.059,50136.56,-0.0409,0.000903778,0.000903778,,filled,TAKE PROFIT (3.0%)
 2026-12-31 00:22,Bitcoin 15m,buy,121e14d6-ebc6-44a4-b9cb-7fe31c6c4e2d,50222.92,50253.9,0.0617,0.000878005,,45,filled,conf 4
+2026-12-31 16:29,Bitcoin 15m,sell,c3c2b634-9a1f-48b6-8097-8d514f47d5f0,49245.096,49206.023,-0.0793,0.000875809,0.000875809,,filled,STOP LOSS (-2.0%)
