@@ -57578,3 +57578,4 @@ time_utc,price,score,failing_checks,position,action,note
 2027-01-01 00:24,49347.9,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.6%
 2027-01-01 00:25,49363.89,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.6%
 2027-01-01 00:26,49376.5,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.5%
+2027-01-01 00:27,49380.87,1,fast_above_slow|price_above_trend_ema,yes,holding,-0.5%
