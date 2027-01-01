@@ -1,4 +1,4 @@
-# Bot report (generated 2027-01-01 00:09 UTC)
+# Bot report (generated 2027-01-01 00:10 UTC)
 
 ## Settings (read from trader.py)
 - trading enabled: True; shorting enabled: True; max open positions: 3
@@ -13,11 +13,11 @@
 
 | market | last run UTC | runs | entries | errors | closed trades (all time) | win % | total % after fees | open |
 |---|---|---|---|---|---|---|---|---|
-| Bitcoin 15m | 01-01 00:09 | 1322 | 2 | 0 | 34 | 29 | -29.65 | yes |
-| USD/JPY | 01-01 00:09 | 1322 | 0 | 1322 | 98 | 31 | -1.42 |  |
-| GBP/USD | 01-01 00:09 | 1322 | 0 | 1322 | 95 | 36 | -0.29 |  |
-| EUR/USD | 01-01 00:09 | 1322 | 0 | 1322 | 93 | 41 | +0.95 |  |
-| EUR/GBP | 01-01 00:09 | 1322 | 0 | 1322 | 90 | 29 | -1.22 |  |
+| Bitcoin 15m | 01-01 00:10 | 1322 | 2 | 0 | 34 | 29 | -29.65 | yes |
+| USD/JPY | 01-01 00:10 | 1322 | 0 | 1322 | 98 | 31 | -1.42 |  |
+| GBP/USD | 01-01 00:10 | 1322 | 0 | 1322 | 95 | 36 | -0.29 |  |
+| EUR/USD | 01-01 00:10 | 1322 | 0 | 1322 | 93 | 41 | +0.95 |  |
+| EUR/GBP | 01-01 00:10 | 1322 | 0 | 1322 | 90 | 29 | -1.22 |  |
 
 ## Raw log files (full history, one row per run)
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/bot_log_btc15.csv
@@ -33,7 +33,7 @@
 - x1322 EUR/GBP: OANDA position 401 [req #]: {"errorMessage":"Insufficient authorization to perform request."}
 
 ## OANDA 401 errors, last 24h
-- count: 5288; request IDs for OANDA support: 79602146865906453, 97616545632210335, 79602147373556655, 115630944672164651, 115630944923913155, 115630945158874023, 61587749880519011, 97616547230732776, 115630945981263205, 97616547973336031
+- count: 5288; request IDs for OANDA support: 97616545632210335, 79602147373556655, 115630944672164651, 115630944923913155, 115630945158874023, 61587749880519011, 97616547230732776, 115630945981263205, 115630946228817269, 115630946723923870
 
 ## Latest closed trades
 - Bitcoin 15m: long -0.49%
@@ -94,18 +94,18 @@
 - https://raw.githubusercontent.com/MfalmeYT/boringfiles/main/report.json
 
 ## Latest log rows
-- Bitcoin 15m 01-01 00:06 price 49318.72 holding -0.6%
 - Bitcoin 15m 01-01 00:07 price 49346.49 holding -0.6%
-- Bitcoin 15m 01-01 00:09 price 49357.83 holding -0.6%
-- USD/JPY 01-01 00:06 price  error OANDA position 401 [req 61587750111245583]: {"errorMessage":"Insufficient authorization to
+- Bitcoin 15m 01-01 00:08 price 49366.5 holding -0.5%
+- Bitcoin 15m 01-01 00:10 price 49366.17 holding -0.6%
 - USD/JPY 01-01 00:07 price  error OANDA position 401 [req 115630945876366253]: {"errorMessage":"Insufficient authorization t
-- USD/JPY 01-01 00:09 price  error OANDA position 401 [req 97616547868449698]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 01-01 00:06 price  error OANDA position 401 [req 97616547163603385]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 01-01 00:08 price  error OANDA position 401 [req 79602149106270362]: {"errorMessage":"Insufficient authorization to
+- USD/JPY 01-01 00:10 price  error OANDA position 401 [req 115630946619028426]: {"errorMessage":"Insufficient authorization t
 - GBP/USD 01-01 00:07 price  error OANDA position 401 [req 97616547406946037]: {"errorMessage":"Insufficient authorization to
-- GBP/USD 01-01 00:09 price  error OANDA position 401 [req 61587750883127988]: {"errorMessage":"Insufficient authorization to
-- EUR/USD 01-01 00:06 price  error OANDA position 401 [req 115630945708528884]: {"errorMessage":"Insufficient authorization t
+- GBP/USD 01-01 00:08 price  error OANDA position 401 [req 79602149139834514]: {"errorMessage":"Insufficient authorization to
+- GBP/USD 01-01 00:10 price  error OANDA position 401 [req 79602149634901269]: {"errorMessage":"Insufficient authorization to
 - EUR/USD 01-01 00:07 price  error OANDA position 401 [req 115630945947695500]: {"errorMessage":"Insufficient authorization t
-- EUR/USD 01-01 00:09 price  error OANDA position 401 [req 79602149429317986]: {"errorMessage":"Insufficient authorization to
-- EUR/GBP 01-01 00:06 price  error OANDA position 401 [req 97616547230732776]: {"errorMessage":"Insufficient authorization to
+- EUR/USD 01-01 00:08 price  error OANDA position 401 [req 115630946195250357]: {"errorMessage":"Insufficient authorization t
+- EUR/USD 01-01 00:10 price  error OANDA position 401 [req 79602149668466108]: {"errorMessage":"Insufficient authorization to
 - EUR/GBP 01-01 00:07 price  error OANDA position 401 [req 115630945981263205]: {"errorMessage":"Insufficient authorization t
-- EUR/GBP 01-01 00:09 price  error OANDA position 401 [req 97616547973336031]: {"errorMessage":"Insufficient authorization to
+- EUR/GBP 01-01 00:08 price  error OANDA position 401 [req 115630946228817269]: {"errorMessage":"Insufficient authorization t
+- EUR/GBP 01-01 00:10 price  error OANDA position 401 [req 115630946723923870]: {"errorMessage":"Insufficient authorization t
