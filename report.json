@@ -1,10 +1,10 @@
 {
- "generated_utc": "2027-01-01 15:31",
+ "generated_utc": "2027-01-01 15:32",
  "markets": [
   {
    "market": "Bitcoin 15m",
    "enabled": true,
-   "last_run_utc": "2027-01-01 15:31",
+   "last_run_utc": "2027-01-01 15:32",
    "runs_24h": 1371,
    "entries_24h": 1,
    "errors_24h": 0,
@@ -26,10 +26,10 @@
   {
    "market": "USD/JPY",
    "enabled": true,
-   "last_run_utc": "2027-01-01 15:30",
-   "runs_24h": 1370,
+   "last_run_utc": "2027-01-01 15:31",
+   "runs_24h": 1371,
    "entries_24h": 0,
-   "errors_24h": 1370,
+   "errors_24h": 1371,
    "closed_trades": 98,
    "win_pct": 31,
    "total_pct_after_fees": -1.42,
@@ -48,7 +48,7 @@
   {
    "market": "GBP/USD",
    "enabled": true,
-   "last_run_utc": "2027-01-01 15:30",
+   "last_run_utc": "2027-01-01 15:31",
    "runs_24h": 1371,
    "entries_24h": 0,
    "errors_24h": 1371,
@@ -70,7 +70,7 @@
   {
    "market": "EUR/USD",
    "enabled": true,
-   "last_run_utc": "2027-01-01 15:30",
+   "last_run_utc": "2027-01-01 15:32",
    "runs_24h": 1371,
    "entries_24h": 0,
    "errors_24h": 1371,
@@ -92,7 +92,7 @@
   {
    "market": "EUR/GBP",
    "enabled": true,
-   "last_run_utc": "2027-01-01 15:31",
+   "last_run_utc": "2027-01-01 15:32",
    "runs_24h": 1371,
    "entries_24h": 0,
    "errors_24h": 1371,
@@ -112,12 +112,12 @@
    ]
   }
  ],
- "oanda_401_24h": 5483,
+ "oanda_401_24h": 5484,
  "errors_24h": [
   {
    "market": "USD/JPY",
    "text": "OANDA position 401 [req #]: {\"errorMessage\":\"Insufficient authorization to perform request.\"}",
-   "count": 1370
+   "count": 1371
   },
   {
    "market": "GBP/USD",
@@ -136,6 +136,6 @@
   }
  ],
  "account": {
-  "AlpacaCrypto": "2027-01-01 15:29 UTC AlpacaCrypto: balance 876.82, equity 963.95, free 876.82"
+  "AlpacaCrypto": "2027-01-01 15:30 UTC AlpacaCrypto: balance 876.82, equity 963.95, free 876.82"
  }
 }
