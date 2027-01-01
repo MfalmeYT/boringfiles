@@ -58532,3 +58532,4 @@ time_utc,price,score,failing_checks,position,action,note
 2027-01-01 16:54,49045.67,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.2%
 2027-01-01 16:55,49056.64,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.2%
 2027-01-01 16:56,49066.84,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.2%
+2027-01-01 16:57,49073.32,0,fast_above_slow|price_above_trend_ema|rsi_in_range,yes,holding,-1.1%
