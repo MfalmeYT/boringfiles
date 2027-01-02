@@ -59719,3 +59719,4 @@ time_utc,price,score,failing_checks,position,action,note
 2027-01-02 13:24,47029.49,1,fast_above_slow|price_above_trend_ema,no,no_trade,score below 2
 2027-01-02 13:25,47034.61,1,fast_above_slow|price_above_trend_ema,no,no_trade,score below 2
 2027-01-02 13:26,47032.75,1,fast_above_slow|price_above_trend_ema,no,no_trade,score below 2
+2027-01-02 13:28,47079.35,2,price_above_trend_ema,no,no_trade,1Hour trend not up
