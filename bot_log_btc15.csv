@@ -59000,3 +59000,4 @@ time_utc,price,score,failing_checks,position,action,note
 2027-01-02 01:02,46843.57,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2027-01-02 01:03,46794,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
 2027-01-02 01:04,46813.63,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
+2027-01-02 01:05,46869.99,0,fast_above_slow|price_above_trend_ema|rsi_in_range,no,no_trade,score below 2
